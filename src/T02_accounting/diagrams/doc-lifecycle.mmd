@@ -1,6 +1,6 @@
 flowchart LR
-  D["Draft"] -->|Submit| S["Submitted"]
-  S -->|Cancel| C["Cancelled"]
-  C -->|Amend| A["Draft copy<br/>(number -1)"]
-  A -->|Submit| S2["Submitted"]
+  D["Draft<br/><i>stored, not posted</i>"] -->|Submit| S["Submitted<br/><i>posted, locked</i>"]
+  S -->|Cancel| C["Cancelled<br/><i>postings reversed</i>"]
+  C -->|Amend| A["Amended copy<br/><i>number …-1</i>"]
+  A -->|Submit| S
   C -.->|"Delete (avoid!)"| X["Deleted"]
