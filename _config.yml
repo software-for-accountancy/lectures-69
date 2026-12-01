@@ -4,8 +4,10 @@ plugins:
 title: [SFA69]
 description: [Software for Accountancy 2569]
 exclude:
+  - erpnext_guide
   - erpnext_guide/outline/
   - node_modules/
   - vendor/
   - Gemfile
   - Gemfile.lock
+  - README_old.md
