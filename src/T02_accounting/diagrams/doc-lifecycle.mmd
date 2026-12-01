@@ -1,0 +1,6 @@
+flowchart LR
+  D["Draft"] -->|Submit| S["Submitted"]
+  S -->|Cancel| C["Cancelled"]
+  C -->|Amend| A["Draft copy<br/>(number -1)"]
+  A -->|Submit| S2["Submitted"]
+  C -.->|"Delete (avoid!)"| X["Deleted"]

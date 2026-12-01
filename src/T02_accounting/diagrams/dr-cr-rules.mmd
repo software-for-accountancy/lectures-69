@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph DR["Increase with DEBIT"]
+    direction TB
+    A["Assets<br/><small>Cash, Bank, Stock</small>"]
+    X["Expenses<br/><small>Rent, Salary</small>"]
+  end
+  subgraph CR["Increase with CREDIT"]
+    direction TB
+    L["Liabilities<br/><small>Loans, Creditors</small>"]
+    E["Equity<br/><small>Capital Stock</small>"]
+    I["Income<br/><small>Sales, Service</small>"]
+  end
+  DR ~~~ CR

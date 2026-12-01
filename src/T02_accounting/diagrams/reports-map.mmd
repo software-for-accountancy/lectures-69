@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph BSA["Balance Sheet accounts"]
+    direction TB
+    A["Assets"]
+    L["Liabilities"]
+    E["Equity"]
+  end
+  subgraph PLA["Profit and Loss accounts"]
+    direction TB
+    I["Income"]
+    X["Expenses"]
+  end
+  PLA --> PL["<b>Profit and Loss</b><br/>Income − Expenses"]
+  BSA --> BS["<b>Balance Sheet</b><br/>Assets = Liabilities + Equity"]
+  PL -->|"provisional<br/>profit / loss"| BS
+  BSA --> TB["<b>Trial Balance</b><br/>every account, Dr = Cr"]
+  PLA --> TB

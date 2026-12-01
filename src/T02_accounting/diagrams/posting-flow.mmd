@@ -1,0 +1,12 @@
+flowchart LR
+  JE["<b>Journal Entry</b><br/>(submitted)"]
+  GL["<b>General Ledger</b><br/>one line per Dr / Cr"]
+  CoA["<b>Chart of Accounts</b><br/>account balances"]
+  R1["Trial Balance"]
+  R2["Balance Sheet"]
+  R3["Profit and Loss"]
+  JE --> GL --> CoA
+  CoA --> R1
+  CoA --> R2
+  CoA --> R3
+  GL -.->|"Voucher No"| JE
