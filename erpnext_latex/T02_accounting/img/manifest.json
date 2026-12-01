@@ -1,0 +1,291 @@
+{
+  "accounts-sidebar": {
+    "title": "Opening the Chart of Accounts",
+    "caption": "\\textbf{Accounts} in the dock $\\rightarrow$ \\textbf{Chart of Accounts}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "coa-roots": {
+    "title": "The five root types",
+    "caption": "Every account belongs to one of five groups: \\badge{1} Assets, \\badge{2} Liabilities, \\badge{3} Equity, \\badge{4} Income and \\badge{5} Expenses.",
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "coa-expenses": {
+    "title": "Direct and indirect expenses",
+    "caption": "\\badge{1} Direct expenses are the cost of the goods you sell. \\badge{2} Indirect expenses are the cost of running the business: rent, salaries, utilities \\ldots",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-list": {
+    "title": "Journal Entry list",
+    "caption": "Accounts $\\rightarrow$ \\textbf{Journal Entry}. The list is empty. Click \\textbf{Add Journal Entry}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-new": {
+    "title": "New Journal Entry",
+    "caption": "A new Journal Entry. \\badge{1} Entry Type stays \\textbf{Journal Entry}, \\badge{2} the posting date is today, and \\badge{3} the debits and credits go into the accounts table.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "je-capital-rows": {
+    "title": "Investment: Capital Stock and Cash",
+    "caption": "\\badge{1} Credit \\textbf{Capital Stock} 30,000 (equity goes up). \\badge{2} Add a row for \\textbf{Cash}: \\badge{3} ERPNext fills in the debit that balances the entry.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "je-draft": {
+    "title": "Journal Entry draft",
+    "caption": "Saved as \\textbf{Draft}: nothing is posted yet. Click \\textbf{Submit} to post it.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-submit-confirm": {
+    "title": "Confirm submission",
+    "caption": "ERPNext asks you to confirm. A submitted entry can't be edited.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-submitted": {
+    "title": "Journal Entry submitted",
+    "caption": "The entry is \\textbf{Submitted} and now counts in the ledgers.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-activity": {
+    "title": "Comments and activity",
+    "caption": "At the bottom of every document: \\badge{1} add a comment for your colleagues, and \\badge{2} the activity log of who created, changed and submitted it.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "coa-equity": {
+    "title": "Adding an equity account",
+    "caption": "Click the \\badge{1} \\textbf{Equity} group, open its \\badge{2} \\textbf{\\ldots} menu and choose \\badge{3} \\textbf{Add Child}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "coa-new-john": {
+    "title": "New account: John",
+    "caption": "Name the account \\texttt{John} and set \\badge{2} \\textbf{Account Type} to \\textbf{Equity}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "je-john": {
+    "title": "Investment from John",
+    "caption": "John invests 20,000 more: \\badge{1} credit \\textbf{John}, \\badge{2} debit \\textbf{Cash}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "coa-balances": {
+    "title": "Chart of Accounts with balances",
+    "caption": "Back in the Chart of Accounts the balances are no longer zero: \\badge{1} Cash 50,000, \\badge{2} Capital Stock 30,000 and \\badge{3} John 20,000.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "gl": {
+    "title": "General Ledger",
+    "caption": "Search for \\textbf{General Ledger}. Every entry appears as a debit line and a credit line.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "gl-voucher": {
+    "title": "Voucher No column",
+    "caption": "Scroll right: \\textbf{Voucher No} links each line back to the document that posted it.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-john-gl-menu": {
+    "title": "Opening the ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-john-gl": {
+    "title": "Ledger of one Journal Entry",
+    "caption": "From a submitted document, the ledger opens filtered to that document only.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "gl-filter": {
+    "title": "The voucher filter",
+    "caption": "The \\badge{1} \\textbf{Voucher No} filter is why only two lines show. Clear it to see everything again.",
+    "labels": [
+      "1"
+    ]
+  },
+  "gl-export": {
+    "title": "Exporting a report",
+    "caption": "Every report can be exported: \\badge{1} the \\textbf{\\ldots} menu $\\rightarrow$ \\badge{2} \\textbf{Export} (Excel or CSV).",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "bs-1": {
+    "title": "Balance Sheet after the investments",
+    "caption": "Search for \\textbf{Balance Sheet}. \\badge{1} Total assets (the cash) equal \\badge{2} total equity (the investors' money). If a report looks out of date, click \\badge{3} Refresh.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "je-rent": {
+    "title": "Paying office rent",
+    "caption": "Office rent 500: \\badge{1} debit the expense \\textbf{Office Rent}, \\badge{2} credit \\textbf{Cash}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-salary": {
+    "title": "Paying a salary",
+    "caption": "Salary 200: \\badge{1} debit \\textbf{Salary}, \\badge{2} credit \\textbf{Cash}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "bs-2": {
+    "title": "Balance Sheet with a loss",
+    "caption": "After two expenses the balance sheet shows a \\badge{1} provisional loss of 700.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-service": {
+    "title": "Service income",
+    "caption": "A service sold for cash: \\badge{1} credit the income \\textbf{Service}, \\badge{2} debit \\textbf{Cash}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "bs-3": {
+    "title": "Balance Sheet with a profit",
+    "caption": "With the income the period now shows a \\badge{1} profit of 1,300.",
+    "labels": [
+      "1"
+    ]
+  },
+  "trial-balance": {
+    "title": "Trial Balance",
+    "caption": "\\textbf{Trial Balance}: opening balance, debits, credits and closing balance of every account.",
+    "labels": []
+  },
+  "pnl": {
+    "title": "Profit and Loss Statement",
+    "caption": "\\textbf{Profit and Loss Statement}: income minus expenses for the period.",
+    "labels": [
+      "1"
+    ]
+  },
+  "ar-empty": {
+    "title": "Accounts Receivable (empty)",
+    "caption": "\\textbf{Accounts Receivable} lists unpaid sales invoices by age. It is empty until Chapter 4.",
+    "labels": []
+  },
+  "je-cancel": {
+    "title": "Cancel button",
+    "caption": "Open the service income entry and click \\textbf{Cancel}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-cancelled": {
+    "title": "Cancelled entry",
+    "caption": "The entry is \\textbf{Cancelled}: it stays in the system but no longer counts. Click \\textbf{Amend} to make a corrected copy.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-amend": {
+    "title": "Amending the entry",
+    "caption": "The copy has the same lines. Change the amount on both lines to 2,500.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-amended-from": {
+    "title": "Amended From",
+    "caption": "The new entry remembers which cancelled entry it replaces (\\textbf{Amended From}).",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-menu-submitted": {
+    "title": "No Delete on a submitted entry",
+    "caption": "The \\textbf{\\ldots} menu of a submitted entry has no \\textbf{Delete}: submitted documents can only be cancelled.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "je-delete-linked": {
+    "title": "Delete All Documents",
+    "caption": "After cancelling, \\textbf{Delete} appears in the menu. The entry's ledger lines (GL Entries) point to it, so ERPNext offers to delete them too: \\badge{1} \\textbf{Delete All}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "accounts-settings-delete": {
+    "title": "Allowing deletion",
+    "caption": "Search for \\textbf{Accounts Settings} and tick \\textbf{Delete Accounting and Stock Ledger entries on deletion of transaction}. Save.",
+    "labels": [
+      "1"
+    ]
+  },
+  "je-list-after": {
+    "title": "Journal Entry list after the changes",
+    "caption": "The salary entry is gone. The cancelled service entry is still listed, next to its amended copy.",
+    "labels": []
+  },
+  "je-delete-refused": {
+    "title": "Deletion refused",
+    "caption": "Not allowed: deleting ledger lines is switched off in Accounts Settings.",
+    "labels": []
+  }
+}

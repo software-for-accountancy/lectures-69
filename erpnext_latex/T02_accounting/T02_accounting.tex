@@ -1,0 +1,424 @@
+\documentclass[12pt, a4paper]{article}
+
+% ── Shared preamble ───────────────────────────────────────────────────────────
+%   lecturenotes.sty and guide.sty live one folder up, in erpnext_latex/.
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{lecturenotes}
+\usepackage{guide}
+
+% Screenshot style: img = red boxes, img-spot = boxes + dimmed background
+\renewcommand{\imgdir}{img}
+
+% ── Document ──────────────────────────────────────────────────────────────────
+\begin{document}
+\loadcaptions
+
+\begin{center}
+  {\LARGE \textbf{Chapter 2: Accounting Basics}} \\[0.5em]
+  {\large ERPNext Step-by-Step Guide}
+\end{center}
+
+\vspace{1em}
+\hrule
+\vspace{1.5em}
+
+\tableofcontents
+\listoffigures
+\clearpage
+
+\noindent In this chapter we work directly with the accounting core of
+ERPNext. We look at the chart of accounts, record transactions by hand with
+\textbf{Journal Entries}, and follow them into the General Ledger, the Balance
+Sheet and the other financial reports. Finally, we learn how to fix a mistake:
+cancel, amend, and (only if you really must) delete.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{The Chart of Accounts}
+
+\begin{enumerate}[leftmargin=*]
+  \item Click \badge{1} \textbf{Accounts} in the dock, then \badge{2}
+        \textbf{Chart of Accounts} in the sidebar.
+\end{enumerate}
+\shot{accounts-sidebar}
+
+The chart of accounts is a tree. Your company's accounts sit under five root
+groups. ERPNext calls the first two \emph{Application of Funds} and
+\emph{Source of Funds}, the traditional names for assets and liabilities.
+\shot{coa-roots}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{lll}
+    \toprule
+    \textbf{Root type} & \textbf{Increases with} & \textbf{Shown in} \\
+    \midrule
+    Assets      & Debit  & Balance Sheet \\
+    Liabilities & Credit & Balance Sheet \\
+    Equity      & Credit & Balance Sheet \\
+    Income      & Credit & Profit and Loss \\
+    Expenses    & Debit  & Profit and Loss \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+Click a group to open it. Under \textbf{Expenses} you find two groups. ERPNext
+is built for companies that make or trade goods, so it separates the cost of
+the goods themselves from the cost of running the business. Income is split
+the same way.
+\shot{coa-expenses}
+
+\begin{notebox}
+  The chart you see was created from a template for your country when the
+  site was set up. Real companies often have hundreds of accounts. You can add
+  your own at any level, as we do in Section~\ref{sec:john}.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Your First Journal Entry}
+
+A \textbf{Journal Entry} records any transaction directly as debits and
+credits. Our first one: the company's investors put \textbf{30,000} in cash
+into the business.
+
+\begin{center}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Cash (asset)            & 30,000 &        \\
+    Capital Stock (equity)  &        & 30,000 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\begin{enumerate}[leftmargin=*]
+  \item In the Accounts sidebar click \textbf{Journal Entry}, then \badge{1}
+        \textbf{Add Journal Entry}.
+\end{enumerate}
+\shot{je-list}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Leave \badge{1} \textbf{Entry Type} as \emph{Journal Entry} and
+        \badge{2} the \textbf{Posting Date} as today. The lines go into
+        \badge{3} the \textbf{Accounting Entries} table.
+\end{enumerate}
+\shot{je-new}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item In row 1, type \texttt{Capital Stock} in \textbf{Account} and pick it
+        from the list; enter \texttt{30000} under \textbf{Credit}. Click
+        \textbf{Add row} and choose \texttt{Cash} in row 2. ERPNext fills in
+        \badge{3} the debit of 30,000 for you, so the entry balances.
+\end{enumerate}
+\shot{je-capital-rows}
+
+\begin{notebox}
+  You only need to type the name: \texttt{Cash} finds \texttt{Cash - IE}. The
+  suffix is your company's abbreviation (Chapter~1). ERPNext never lets you
+  save an entry whose debits and credits differ.
+\end{notebox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Save with \textbf{Ctrl+S}. The entry is now a \badge{1}
+        \textbf{Draft}: it is stored, but nothing is posted to the ledgers
+        yet. Click \badge{2} \textbf{Submit}.
+\end{enumerate}
+\shot{je-draft}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Confirm with \badge{1} \textbf{Yes}.
+\end{enumerate}
+\shot[0.7]{je-submit-confirm}
+\shot{je-submitted}
+
+\begin{notebox}
+  \textbf{Draft vs.\ submitted.} This two-step pattern is the same for every
+  business document in ERPNext. A clerk can key in drafts; a manager checks
+  and submits them. Only submitted documents affect the accounts, and a
+  submitted document can no longer be edited.
+\end{notebox}
+
+Scroll to the bottom of the entry. Every document has \badge{1} a comment box
+for your colleagues and \badge{2} an activity log that records who created,
+changed and submitted it.
+\shot{je-activity}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Add an Account for One Investor}
+\label{sec:john}
+
+Suppose we want to track one investor, John, separately. We add an account for
+him under Equity.
+
+\begin{enumerate}[leftmargin=*]
+  \item In the Chart of Accounts click the \badge{1} \textbf{Equity} group,
+        open its \badge{2} \textbf{\ldots} menu and choose \badge{3}
+        \textbf{Add Child}.
+\end{enumerate}
+\shot{coa-equity}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Enter \badge{1} \texttt{John} as the account name, set \badge{2}
+        \textbf{Account Type} to \textbf{Equity}, and click \badge{3}
+        \textbf{Create New}.
+\end{enumerate}
+\shot[0.7]{coa-new-john}
+
+\begin{warnbox}
+  Choose the \textbf{Account Type} carefully. Many fields only offer accounts
+  of a matching type (for example, tax fields only list \emph{Tax} accounts),
+  so an account with the wrong type may never show up where you need it.
+\end{warnbox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item John invests another \textbf{20,000}. Create a new Journal Entry:
+        \badge{1} credit \texttt{John} 20,000, \badge{2} debit \texttt{Cash}
+        20,000. Save and submit.
+\end{enumerate}
+\shot{je-john}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{See the Postings}
+
+\subsection{In the Chart of Accounts}
+
+Open the Chart of Accounts again and expand Assets and Equity. The balances
+are no longer zero.
+\shot{coa-balances}
+
+\subsection{In the General Ledger}
+
+The \textbf{General Ledger} lists every posting line. Search for
+\textbf{General Ledger}: each Journal Entry appears as \badge{1} a credit line
+and \badge{2} a debit line.
+\shot{gl}
+
+Scroll to the right. The \badge{1} \textbf{Voucher No} column links each line
+back to the document that created it; click it to jump there.
+\shot{gl-voucher}
+
+\subsection{From a document}
+
+You can also go the other way. On John's Journal Entry, choose \badge{1}
+\textbf{View} $\rightarrow$ \badge{2} \textbf{Ledger}.
+\shot{je-john-gl-menu}
+
+The General Ledger opens showing only this entry's lines.
+\shot{je-john-gl}
+
+\begin{warnbox}
+  The ledger is short because of \badge{1} the \textbf{Voucher No} filter
+  at the top. If a report shows less than you expect, check its filters
+  (company, dates, account, voucher) before anything else. Clear the filter
+  to see all postings again.
+\end{warnbox}
+\shot{gl-filter}
+
+\subsection{Export to Excel}
+
+Every report can be downloaded: \badge{1} the \textbf{\ldots} menu
+$\rightarrow$ \badge{2} \textbf{Export}. From there you can build pivot
+tables or anything else in Excel.
+\shot{gl-export}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{The Balance Sheet}
+
+Search for \textbf{Balance Sheet}. The summary cards at the top show
+\badge{1} total assets (our 50,000 in cash) and \badge{2} total equity (the
+investors' 50,000). They are equal, as they must be.
+\shot{bs-1}
+
+\begin{notebox}
+  Financial reports are calculated from many postings and may be cached. If a
+  report looks out of date, click \badge{3} the \textbf{Refresh} icon.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Expenses and Income}
+
+\subsection{Expenses}
+
+Record two expenses paid in cash, each as its own Journal Entry (save and
+submit each one):
+
+\begin{itemize}[leftmargin=*]
+  \item Office rent 500: \badge{1} debit \texttt{Office Rent}, \badge{2}
+        credit \texttt{Cash}.
+\end{itemize}
+\shot{je-rent}
+
+\begin{itemize}[leftmargin=*]
+  \item A salary of 200: \badge{1} debit \texttt{Salary}, \badge{2} credit
+        \texttt{Cash}.
+\end{itemize}
+\shot{je-salary}
+
+\begin{notebox}
+  To start the next entry without going back to the list, use the
+  \textbf{\ldots} menu $\rightarrow$ \textbf{New Journal Entry}
+  (\textbf{Ctrl+B}).
+\end{notebox}
+
+Open the Balance Sheet again. Assets went down by 700 while equity stayed the
+same; the difference shows as \badge{1} a \textbf{provisional loss} for the
+year.
+\shot{bs-2}
+
+\subsection{Income}
+
+Now we earn something: a service sold for 2,000 in cash. \badge{1} Credit the
+income account \texttt{Service}, \badge{2} debit \texttt{Cash}.
+\shot{je-service}
+
+\begin{notebox}
+  Income goes on the \textbf{credit} side and expenses on the \textbf{debit}
+  side, mirroring how equity behaves: income increases what the owners have,
+  expenses decrease it.
+\end{notebox}
+
+The Balance Sheet now shows \badge{1} a provisional \textbf{profit} of 1,300
+(2,000 income $-$ 700 expenses).
+\shot{bs-3}
+
+\begin{notebox}
+  A Journal Entry can post anything, which makes it flexible but easy to get
+  wrong. In daily work you rarely use it: invoices, payments and stock
+  documents create the ledger postings for you. The next chapters show how.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Other Financial Reports}
+
+All reports are in the Accounts sidebar under \textbf{Reports}, or one search
+away.
+
+The \textbf{Trial Balance} lists every account with its opening balance,
+debits, credits and closing balance. Total debits equal total credits.
+\shot{trial-balance}
+
+The \textbf{Profit and Loss Statement} shows income minus expenses for the
+period. \badge{1} Our service income is the only income so far.
+\shot{pnl}
+
+\textbf{Accounts Receivable} and \textbf{Accounts Payable} list unpaid sales
+and purchase invoices, grouped by how long they have been open (ageing). They
+stay empty until we start buying and selling.
+\shot{ar-empty}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Fixing Mistakes: Cancel, Amend, Delete}
+
+Submitted documents are your audit trail, so ERPNext does not let you edit or
+quietly remove them. Instead you \emph{cancel} and \emph{amend}.
+
+\subsection{Cancel and amend}
+
+Suppose the service income was really 2,500, not 2,000.
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the service income entry and click \badge{1} \textbf{Cancel}.
+        Confirm with \textbf{Yes}.
+\end{enumerate}
+\shot{je-cancel}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The entry is now \badge{1} \textbf{Cancelled}: it stays in the
+        system, but ERPNext reverses its postings. Click \badge{2}
+        \textbf{Amend}.
+\end{enumerate}
+\shot{je-cancelled}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Amend opens a copy of the cancelled entry. Change \badge{1} the credit
+        and \badge{2} the debit to \texttt{2500}. Save and submit.
+\end{enumerate}
+\shot{je-amend}
+
+The new entry gets the same number with \texttt{-1} added, and \badge{1}
+\textbf{Amended From} points back to the cancelled original, so anyone can see
+what was changed.
+\shot{je-amended-from}
+
+\subsection{Delete (avoid it)}
+
+Now suppose the salary entry should never have been recorded at all.
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the salary entry and click \badge{1} the \textbf{\ldots} menu.
+        There is \badge{2} no \textbf{Delete}: a submitted document can only
+        be cancelled.
+\end{enumerate}
+\shot{je-menu-submitted}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Cancel the entry. Now \textbf{Delete} appears in the \textbf{\ldots}
+        menu. Click it. ERPNext lists the ledger lines (\emph{GL Entries})
+        that belong to the entry and offers to delete them too:
+        \badge{1} \textbf{Delete All}.
+\end{enumerate}
+\shot[0.75]{je-delete-linked}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item ERPNext refuses: by default nobody may delete ledger lines.
+\end{enumerate}
+\shot[0.75]{je-delete-refused}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Only if you really must: search for \textbf{Accounts Settings}, tick
+        \badge{1} \textbf{Delete Accounting and Stock Ledger entries on
+        deletion of transaction}, and save. Then repeat
+        \textbf{Delete} $\rightarrow$ \textbf{Delete All}; this time it works.
+\end{enumerate}
+\shot{accounts-settings-delete}
+
+The salary entry is gone from the list. The cancelled service entry is still
+there next to its amended copy, exactly as an auditor would want.
+\shot{je-list-after}
+
+\begin{warnbox}
+  Go back to \textbf{Accounts Settings} and \textbf{untick} the option again.
+  Deleting removes evidence; cancelling keeps it. Only a System Manager can
+  change this setting, but even a manager should leave it off. The same
+  applies to stock documents, which also create stock ledger lines.
+\end{warnbox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Where We Ended}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lr}
+    \toprule
+    \textbf{Account} & \textbf{Balance} \\
+    \midrule
+    Cash           & 52,000 Dr \\
+    Capital Stock  & 30,000 Cr \\
+    John           & 20,000 Cr \\
+    Service        &  2,500 Cr \\
+    Office Rent    &    500 Dr \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+The next chapter starts from these balances.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Exercises}
+
+\begin{enumerate}
+  \item Record a bank loan of 10,000 received in cash (which account type
+        is the loan?), then a first repayment of 1,000. Check the Balance
+        Sheet after each entry.
+  \item Add an account \texttt{Electricity} under Indirect Expenses and post
+        a 300 electricity bill to it.
+  \item Enter one transaction with the wrong amount, then cancel and amend
+        it. Find both versions in the General Ledger. How does the cancelled
+        one appear?
+  \item Export the General Ledger to Excel and build a pivot table of
+        debits and credits per account.
+\end{enumerate}
+
+\end{document}

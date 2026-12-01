@@ -33,11 +33,8 @@ in ERPNext: the order, the supplier's bill, the payment, and the arrival of
 the goods. Along the way we look at what each document does to the
 accounting ledger and the stock ledger.
 
-\begin{notebox}
-  \textbf{How to read the screenshots.} Red boxes with numbers
-  (\badge{1}, \badge{2}, \dots) show where to click or what to look at.
-  The numbers in the text match the numbers in the picture.
-\end{notebox}
+We continue where Chapter~2 ended: the company has \textbf{52,000} in cash
+from its investors and its first service income, and no stock yet.
 
 % ══════════════════════════════════════════════════════════════════════════════
 \section{The Purchase Cycle}
@@ -262,7 +259,7 @@ It is cleared when the goods arrive (Section~\ref{sec:receipt}).
 % ══════════════════════════════════════════════════════════════════════════════
 \section{Pay the Supplier (Payment Entry)}
 
-You could open \textbf{Accounting} $\rightarrow$ \textbf{Payment Entry} and
+You could open \textbf{Accounts} $\rightarrow$ \textbf{Payment Entry} and
 fill everything in by hand, but it is faster and safer to start from the
 invoice.
 
@@ -348,7 +345,7 @@ to an asset:
 
 \subsection{The whole picture}
 
-Open \textbf{Accounting} $\rightarrow$ \textbf{Chart of Accounts} after the
+Open \textbf{Accounts} $\rightarrow$ \textbf{Chart of Accounts} after the
 full cycle:
 \shot[0.8]{coa}
 
@@ -356,7 +353,7 @@ full cycle:
   \item \badge{1} \textbf{Stock In Hand} holds the 5,000 of pens --- a real asset now.
   \item \badge{2} \textbf{Stock Received But Not Billed} is back to zero.
   \item \badge{3} \textbf{Creditors} is back to zero --- we owe nothing.
-  \item \badge{4} \textbf{Cash In Hand} went down by 5,000.
+  \item \badge{4} \textbf{Cash In Hand} went down by 5,000, from 52,000 to 47,000.
 \end{itemize}
 
 \begin{patternbox}
@@ -425,10 +422,46 @@ The Stock Ledger shows the two warehouses: accepted pencils go to
 \shot{pr3-sle}
 
 \begin{notebox}
-  In the accounting ledger the rejected pencils are still valued as stock ---
-  they are simply kept in a different warehouse. Writing them off, or returning
-  them to the supplier, is done with separate documents (see the Stock chapter).
+  Rejected goods are recorded at \textbf{zero value}: only the 950 accepted
+  pencils are added to \textbf{Stock In Hand}. We were billed for all 1,000,
+  so the 250 for the rejected pencils stays in \textbf{Stock Received But Not
+  Billed} until it is settled with the supplier (a return or a debit note).
+  If you want rejected goods valued too, tick \textbf{Set valuation rate for
+  rejected Materials} in \textbf{Buying Settings}.
 \end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Where We Ended}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}[t]{lr}
+    \toprule
+    \textbf{Account} & \textbf{Balance} \\
+    \midrule
+    Cash                           & 42,000 Dr \\
+    Stock In Hand                  &  9,750 Dr \\
+    Stock Received But Not Billed  &    250 Dr \\
+    Creditors                      &      0    \\
+    Capital Stock                  & 30,000 Cr \\
+    John                           & 20,000 Cr \\
+    Service                        &  2,500 Cr \\
+    Office Rent                    &    500 Dr \\
+    \bottomrule
+  \end{tabular}
+  \qquad
+  \begin{tabular}[t]{llr}
+    \toprule
+    \textbf{Item} & \textbf{Warehouse} & \textbf{Qty} \\
+    \midrule
+    Pen    & Stores            & 500 \\
+    Pencil & Stores            & 950 \\
+    Pencil & rejected warehouse &  50 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+The next chapter sells some of these pens and pencils.
 
 % ══════════════════════════════════════════════════════════════════════════════
 \section{Exercises}

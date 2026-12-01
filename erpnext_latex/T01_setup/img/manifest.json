@@ -1,0 +1,199 @@
+{
+  "apps-chooser": {
+    "title": "App chooser",
+    "caption": "After logging in you see the installed apps. Click \\textbf{ERPNext}. (You land on the same page when you open the site's address without \\texttt{/app}.)",
+    "labels": [
+      "1"
+    ]
+  },
+  "desk-home": {
+    "title": "ERPNext desk: dock and sidebar",
+    "caption": "The ERPNext desk. \\badge{1} The dock on the far left lists the modules (Setup, Accounts, Selling, Buying, Stock \\ldots). \\badge{2} The sidebar shows the pages of the module you are in.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "desk-accounts": {
+    "title": "Accounts module",
+    "caption": "Click a module in the dock, e.g.\\ \\textbf{Accounts}, and the sidebar changes to that module's pages.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "search": {
+    "title": "Search (Ctrl+K)",
+    "caption": "Press \\textbf{Ctrl+K} (or click the search icon in the dock) and type what you are looking for. Pick \\textbf{Open Chart of Accounts} to jump straight there.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "search-result": {
+    "title": "Chart of Accounts opened from search",
+    "caption": "The search took you directly to the Chart of Accounts. The guide often says ``search for \\ldots'' --- this is what it means.",
+    "labels": []
+  },
+  "user-menu": {
+    "title": "User menu",
+    "caption": "Click your avatar at the bottom of the dock and choose \\textbf{My Settings}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "my-settings": {
+    "title": "My Settings",
+    "caption": "My Settings opens on your profile. Click \\textbf{Change Password}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "change-password": {
+    "title": "Change Password dialog",
+    "caption": "Type the new password. \\badge{2} Leave \\textbf{Logout From All Devices} unticked if you want to stay logged in here. Then click \\textbf{Change Password}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "login-new-password": {
+    "title": "Testing the new password",
+    "caption": "Test the new password in a private (incognito) window, so you don't have to log out of your main window.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "login-success": {
+    "title": "Logged in",
+    "caption": "Logged in with the new password.",
+    "labels": []
+  },
+  "login-before": {
+    "title": "Default login page",
+    "caption": "The default login page shows the Frappe logo, the same on every site.",
+    "labels": [
+      "1"
+    ]
+  },
+  "website-settings": {
+    "title": "Website Settings",
+    "caption": "Search for \\textbf{Website Settings}. In the \\textbf{Login Page} section, click \\textbf{Attach} under \\textbf{App Logo}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "logo-upload": {
+    "title": "Uploading the logo",
+    "caption": "Choose your logo image (PNG, square works best). \\badge{1} Untick \\textbf{Private}: the login page is seen by people who are not logged in, so the logo must be public. Then click \\textbf{Upload}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "website-settings-saved": {
+    "title": "Logo attached",
+    "caption": "The logo is attached. Save the settings (\\textbf{Ctrl+S}).",
+    "labels": [
+      "1"
+    ]
+  },
+  "login-after": {
+    "title": "Login page with your logo",
+    "caption": "Open the login page in a private window: your logo now identifies your site.",
+    "labels": [
+      "1"
+    ]
+  },
+  "setup-company-link": {
+    "title": "Opening the company",
+    "caption": "\\textbf{Setup} $\\rightarrow$ \\textbf{Company}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "company-details": {
+    "title": "Company details",
+    "caption": "The company created when the site was set up. \\badge{1} The abbreviation is added to account names (e.g.\\ \\texttt{Cash - IE}). \\badge{4} Fill in your Tax ID for printed documents. Every document and every ledger entry belongs to a company.",
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "company-accounts": {
+    "title": "Company default accounts",
+    "caption": "The \\textbf{Accounts} tab holds the company's default accounts (receivable, payable, cash, round off \\ldots) that documents use automatically.",
+    "labels": [
+      "1"
+    ]
+  },
+  "fiscal-year-list": {
+    "title": "Fiscal Year list",
+    "caption": "Search for \\textbf{Fiscal Year}. Postings are only allowed on dates inside a fiscal year.",
+    "labels": [
+      "1"
+    ]
+  },
+  "fiscal-year": {
+    "title": "Fiscal year 2026-2027",
+    "caption": "The Thai fiscal year runs from 1 October to 30 September.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "user-list": {
+    "title": "User list",
+    "caption": "Search for \\textbf{User} and click \\textbf{Add User}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "user-new": {
+    "title": "New user",
+    "caption": "Enter the email and first name. Untick \\textbf{Send Welcome Email} (the class site has no email server) and save.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "user-no-roles": {
+    "title": "No Roles Specified",
+    "caption": "A user without roles can't do anything, so ERPNext asks you to add some. Click \\textbf{Add Roles}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "user-roles": {
+    "title": "Assigning roles",
+    "caption": "On \\textbf{Roles \\& Permissions}, tick the roles this person needs --- here \\textbf{Accounts Manager} and \\textbf{Accounts User}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "user-password-menu": {
+    "title": "Password menu",
+    "caption": "Give the new user a first password: \\textbf{Password} $\\rightarrow$ \\textbf{Change Password}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "user-set-password": {
+    "title": "Setting the user's password",
+    "caption": "The same dialog as for your own password. Tell the person their password; they can change it later under My Settings.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  }
+}

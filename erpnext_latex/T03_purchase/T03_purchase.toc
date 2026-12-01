@@ -12,4 +12,5 @@
 \contentsline {subsection}{\numberline {7.1}Create the supplier from the order}{26}{subsection.7.1}%
 \contentsline {subsection}{\numberline {7.2}Partial receipt}{26}{subsection.7.2}%
 \contentsline {subsection}{\numberline {7.3}Rejected goods}{27}{subsection.7.3}%
-\contentsline {section}{\numberline {8}Exercises}{30}{section.8}%
+\contentsline {section}{\numberline {8}Where We Ended}{30}{section.8}%
+\contentsline {section}{\numberline {9}Exercises}{30}{section.9}%

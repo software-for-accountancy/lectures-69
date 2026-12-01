@@ -2,7 +2,7 @@ PWD /home/nnnpooh/lectures-69/erpnext_latex/T03_purchase
 INPUT /usr/local/texlive/2026/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT T03_purchase.tex
+INPUT /home/nnnpooh/lectures-69/erpnext_latex/T03_purchase/T03_purchase.tex
 OUTPUT T03_purchase.log
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/local/texlive/2026/texmf-dist/tex/latex/base/article.cls
@@ -326,15 +326,14 @@ OUTPUT T03_purchase.toc
 INPUT ./T03_purchase.lof
 INPUT ./T03_purchase.lof
 INPUT T03_purchase.lof
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmtt12.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr10.tfm
 INPUT /usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 OUTPUT T03_purchase.lof
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmssbx10.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti12.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmssbx10.tfm
 INPUT ./img/buying-workspace.png
 INPUT ./img/buying-workspace.png
 INPUT ./img/buying-workspace.png
@@ -345,6 +344,7 @@ INPUT ./img/supplier-list.png
 INPUT ./img/supplier-list.png
 INPUT ./img/supplier-list.png
 INPUT ./img/supplier-list.png
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmtt12.tfm
 INPUT ./img/supplier-quick-entry.png
 INPUT ./img/supplier-quick-entry.png
 INPUT ./img/supplier-quick-entry.png

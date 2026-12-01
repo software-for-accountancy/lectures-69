@@ -1,0 +1,18 @@
+\contentsline {section}{\numberline {1}The Chart of Accounts}{3}{section.1}%
+\contentsline {section}{\numberline {2}Your First Journal Entry}{4}{section.2}%
+\contentsline {section}{\numberline {3}Add an Account for One Investor}{7}{section.3}%
+\contentsline {section}{\numberline {4}See the Postings}{9}{section.4}%
+\contentsline {subsection}{\numberline {4.1}In the Chart of Accounts}{9}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}In the General Ledger}{10}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}From a document}{11}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Export to Excel}{12}{subsection.4.4}%
+\contentsline {section}{\numberline {5}The Balance Sheet}{12}{section.5}%
+\contentsline {section}{\numberline {6}Expenses and Income}{13}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Expenses}{13}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Income}{14}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Other Financial Reports}{15}{section.7}%
+\contentsline {section}{\numberline {8}Fixing Mistakes: Cancel, Amend, Delete}{17}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Cancel and amend}{17}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Delete (avoid it)}{19}{subsection.8.2}%
+\contentsline {section}{\numberline {9}Where We Ended}{22}{section.9}%
+\contentsline {section}{\numberline {10}Exercises}{22}{section.10}%

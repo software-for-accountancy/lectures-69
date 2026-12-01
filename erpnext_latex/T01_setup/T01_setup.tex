@@ -1,0 +1,286 @@
+\documentclass[12pt, a4paper]{article}
+
+% ── Shared preamble ───────────────────────────────────────────────────────────
+%   lecturenotes.sty and guide.sty live one folder up, in erpnext_latex/.
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{lecturenotes}
+\usepackage{guide}
+
+% Screenshot style: img = red boxes, img-spot = boxes + dimmed background
+\renewcommand{\imgdir}{img}
+
+% ── Document ──────────────────────────────────────────────────────────────────
+\begin{document}
+\loadcaptions
+
+\begin{center}
+  {\LARGE \textbf{Chapter 1: Setting Up}} \\[0.5em]
+  {\large ERPNext Step-by-Step Guide}
+\end{center}
+
+\vspace{1em}
+\hrule
+\vspace{1.5em}
+
+\tableofcontents
+\listoffigures
+\clearpage
+
+\noindent Before we record any business data, we get to know the ERPNext
+screen, secure the site with our own password, and make the login page
+recognisable with a logo. Then we look at two pieces of setup that every
+transaction depends on: the \textbf{company} and the \textbf{fiscal year}.
+Finally, we add a second user for a colleague.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Finding Your Way Around}
+
+ERPNext has many screens, and the first challenge is knowing where to go.
+Each site runs several \emph{apps} on the same framework (Frappe): ERPNext
+itself, Frappe HR, and the Framework settings.
+
+\begin{enumerate}[leftmargin=*]
+  \item After logging in you see the app chooser. Click \badge{1}
+        \textbf{ERPNext}.
+\end{enumerate}
+\shot{apps-chooser}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item This is the \emph{desk}, where all the work happens. It has two
+        navigation areas: \badge{1} the \textbf{dock} on the far left, with one
+        icon per module, and \badge{2} the \textbf{sidebar}, with the pages of
+        the module you are in. ERPNext opens on \textbf{Setup}.
+\end{enumerate}
+\shot{desk-home}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Click \badge{1} \textbf{Accounts} in the dock. The \badge{2} sidebar
+        now lists the accounting pages: Chart of Accounts, invoices, payments,
+        journal entries, reports and so on. Hover over a dock icon to see its name.
+\end{enumerate}
+\shot{desk-accounts}
+
+\subsection*{The search bar}
+
+Clicking through modules gets slow once you know what you want. Press
+\textbf{Ctrl+K} anywhere in the desk, \badge{1} type the name of a page,
+document or report, and pick \badge{2} the result.
+\shot{search}
+\shot{search-result}
+
+\begin{notebox}
+  From here on the guide often says \emph{search for \ldots}, e.g.\
+  ``search for \textbf{Journal Entry}''. It means: press Ctrl+K, type the
+  name, and press Enter.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Change Your Password}
+
+Your site came with a password your instructor gave you. Change it first, so
+nobody else can log in to your site.
+
+\begin{enumerate}[leftmargin=*]
+  \item Click \badge{1} your avatar at the bottom of the dock and choose
+        \badge{2} \textbf{My Settings}.
+\end{enumerate}
+\shot{user-menu}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item My Settings opens on your profile. Click \badge{1}
+        \textbf{Change Password}.
+\end{enumerate}
+\shot[0.8]{my-settings}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Type the \badge{1} new password. \badge{2} \textbf{Logout From All
+        Devices} is ticked by default; untick it if you want to stay logged in
+        in this window. Click \badge{3} \textbf{Change Password}.
+\end{enumerate}
+\shot[0.75]{change-password}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Check that the new password works \emph{without} logging out: open a
+        private window (Chrome: \textbf{Ctrl+Shift+N}; Edge: InPrivate), go to
+        your site's address and log in with \badge{1} the new password.
+\end{enumerate}
+\shot[0.6]{login-new-password}
+\shot{login-success}
+
+\begin{notebox}
+  A private (incognito) window shares no cookies with your normal window, so
+  the site treats it as a brand-new visitor. It is the quickest way to test a
+  login, the login page, or what another user sees.
+\end{notebox}
+
+\begin{warnbox}
+  Write the new password down somewhere safe. If you forget it, ask your
+  instructor to reset it.
+\end{warnbox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Put Your Logo on the Login Page}
+
+Every ERPNext site starts with the same login page. Adding your own logo
+makes it obvious which site you are on --- useful when you work with several
+sites, and a warning sign for anyone who lands on yours by mistake.
+\shot[0.6]{login-before}
+
+\begin{enumerate}[leftmargin=*]
+  \item Search for \textbf{Website Settings}. On the \textbf{Home} tab, in the
+        \textbf{Login Page} section, click \badge{1} \textbf{Attach} under
+        \textbf{App Logo}.
+\end{enumerate}
+\shot{website-settings}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Drop your image into the upload dialog. A square PNG works best.
+        \badge{1} Untick \textbf{Private}, then click \badge{2} \textbf{Upload}.
+\end{enumerate}
+\shot[0.75]{logo-upload}
+
+\begin{warnbox}
+  Files uploaded to ERPNext are \textbf{Private} by default: only logged-in
+  users can open them. The login page is shown to people who are \emph{not}
+  logged in yet, so a private logo appears as a broken image. Untick
+  \textbf{Private} for the logo. Keep invoices and other business documents
+  private.
+\end{warnbox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The logo is now attached. Save with \textbf{Ctrl+S}.
+\end{enumerate}
+\shot{website-settings-saved}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Open the login page in a private window to check.
+\end{enumerate}
+\shot[0.6]{login-after}
+
+\begin{notebox}
+  Website Settings also has an \textbf{App Name} field. Older versions of
+  ERPNext showed it on the login page; version 16 always shows ``Sign In'',
+  so the logo is what identifies your site.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{The Company}
+
+Every document and every ledger entry in ERPNext belongs to a
+\textbf{company}. Your company was created when the site was set up.
+
+\begin{enumerate}[leftmargin=*]
+  \item Click \badge{1} \textbf{Setup} in the dock, then \badge{2}
+        \textbf{Company} in the sidebar.
+\end{enumerate}
+\shot{setup-company-link}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Look at the \textbf{Details} tab:
+        \begin{itemize}[nosep]
+          \item \badge{1} \textbf{Abbr} --- the abbreviation is appended to
+                every account name, e.g.\ \texttt{Cash - IE}. That is how
+                accounts of different companies stay apart.
+          \item \badge{2} \textbf{Default Currency} and \badge{3}
+                \textbf{Country} --- set during setup; the country decided
+                the chart of accounts and tax templates you received.
+          \item \badge{4} \textbf{Tax ID} --- fill this in if your printed
+                documents should show it.
+        \end{itemize}
+\end{enumerate}
+\shot{company-details}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Open the \badge{1} \textbf{Accounts} tab. These default accounts are
+        what ERPNext uses automatically when you create invoices and
+        payments --- for example \textbf{Default Cash Account} and
+        \textbf{Default Income Account}.
+\end{enumerate}
+\shot{company-accounts}
+
+\begin{notebox}
+  ERPNext supports several companies on one site --- common when a group has
+  separate companies for manufacturing and for sales. Each company has its own
+  chart of accounts, ledgers and balance sheet. In this course we use one company.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{The Fiscal Year}
+
+ERPNext only accepts postings dated inside a \textbf{fiscal year}. Search for
+\textbf{Fiscal Year}: there is one, \badge{1} \texttt{2026-2027}.
+\shot{fiscal-year-list}
+
+Open it. The year runs from \badge{1} \textbf{1 October 2026} to \badge{2}
+\textbf{30 September 2027} --- the Thai fiscal year. Every transaction in this
+guide falls inside it.
+\shot{fiscal-year}
+
+\begin{notebox}
+  Many countries use the calendar year (1 January -- 31 December) instead.
+  When a fiscal year ends, you add the next one here (\textbf{Add Fiscal
+  Year}) \emph{before} posting anything dated in the new year; otherwise
+  ERPNext refuses the document with a ``not in any active Fiscal Year'' error.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Add a User (Optional)}
+
+ERPNext is built for many people working on the same data, each seeing only
+what their job needs. Let us add a login for an accountant.
+
+\begin{enumerate}[leftmargin=*]
+  \item Search for \textbf{User} and click \badge{1} \textbf{Add User}.
+\end{enumerate}
+\shot{user-list}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Enter the \badge{1} \textbf{Email} \texttt{accountant@example.com} and
+        the \badge{2} \textbf{First Name} \texttt{Accountant}. Untick \badge{3}
+        \textbf{Send Welcome Email} --- your site has no email server, so we
+        set the password ourselves. Save.
+\end{enumerate}
+\shot{user-new}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item ERPNext warns that the user has no roles. Click \badge{1}
+        \textbf{Add Roles}.
+\end{enumerate}
+\shot[0.75]{user-no-roles}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item On \badge{1} \textbf{Roles \& Permissions}, tick \badge{2}
+        \textbf{Accounts Manager} and \badge{3} \textbf{Accounts User}, then save.
+\end{enumerate}
+\shot{user-roles}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Give the user a first password: \badge{1} \textbf{Password}
+        $\rightarrow$ \badge{2} \textbf{Change Password}.
+\end{enumerate}
+\shot{user-password-menu}
+\shot[0.75]{user-set-password}
+
+\begin{notebox}
+  \textbf{Roles} decide which modules and documents a user can work with.
+  An Accounts User can create invoices and payments; an Accounts Manager can
+  also change accounting settings. For finer control --- e.g.\ one user may
+  only see one company --- ERPNext has \textbf{User Permissions}. With an
+  email server set up, ERPNext would instead email the new user a link to set
+  their own password.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Exercises}
+
+\begin{enumerate}
+  \item Change your password again and log in from a different browser.
+  \item Log in as \texttt{accountant@example.com} in a private window. Which
+        modules appear in the dock? Compare with your own login.
+  \item Create a user with only the \textbf{Sales User} role and check what
+        they can see.
+\end{enumerate}
+
+\end{document}

@@ -35,18 +35,40 @@
 
 % captions written by erpnext_guide/capture/erpguide.py
 \newcommand{\shotcap}[2]{\expandafter\def\csname shotcap@#1\endcsname{#2}}
+% short title for the list of figures (optional; falls back to the caption)
+\newcommand{\shottitle}[2]{\expandafter\def\csname shottitle@#1\endcsname{#2}}
 \newcommand{\loadcaptions}{\InputIfFileExists{\imgdir/captions.tex}{}{%
   \PackageWarning{guide}{\imgdir/captions.tex not found — run the capture script}}}
 
+% Same look as \rimg (lecturenotes.sty), plus a short caption for the list of figures.
+\newcommand{\guide@fig}[4]{% width, path, short, long
+  \begin{figure}[H]
+    \centering
+    \begin{tikzpicture}
+      \node[draw=none, rounded corners=\addcorner, inner sep=0pt, clip] (image) {%
+        \includegraphics[width=#1\textwidth]{#2}%
+      };
+      \draw[gray, line width=1pt, rounded corners=\addcorner]
+      (image.south west) rectangle (image.north east);
+    \end{tikzpicture}
+    \caption[#3]{#4}
+  \end{figure}%
+}
+
 \newcommand{\shot}[2][0.95]{%
   \ifcsname shotcap@#2\endcsname
-    \rimg[#1]{\imgdir/#2.png}{\csname shotcap@#2\endcsname}%
+    \ifcsname shottitle@#2\endcsname
+      \guide@fig{#1}{\imgdir/#2.png}{\csname shottitle@#2\endcsname}{\csname shotcap@#2\endcsname}%
+    \else
+      \rimg[#1]{\imgdir/#2.png}{\csname shotcap@#2\endcsname}%
+    \fi
   \else
     \rimg[#1]{\imgdir/#2.png}{\textcolor{red}{[missing caption: #2]}}%
   \fi
 }
 
-\newcommand{\badge}[1]{%
+% robust: captions (moving arguments, list of figures) may contain \badge
+\DeclareRobustCommand{\badge}[1]{%
   \tikz[baseline=(b.base)]\node[circle, fill=badgered, text=white, inner sep=0.9pt,
     minimum size=1.15em, font=\footnotesize\bfseries\sffamily] (b) {#1};%
 }

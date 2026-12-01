@@ -1,7 +1,7 @@
 # Chapter 03 — Purchase (outline)
 
 Source: `_transciptions/sa69_03_ERPNext - Purchase.en.txt`
-Start snapshot: `2026_12_01_fresh`  →  End snapshot: `after_03_purchase`
+Start snapshot: `T02_C08_cancel_amend_delete`  →  End snapshot: `T03_C08_partial_and_rejected` (= T04a START)
 
 The transcript opens with cancel / amend / delete of a Journal Entry and the
 "delete linked transactions" setting. That belongs to Chapter 02 (Accounting)
