@@ -9,6 +9,8 @@
 
 # Accounting Module
 
+- [HTML Slides](./src/T02_accounting/T02.html)
+- [PDF Slides](./src/T02_accounting/T02.pdf)
 - [Guide](erpnext_latex\T02_accounting\T02_accounting.pdf)
 
 # Purchase Module
