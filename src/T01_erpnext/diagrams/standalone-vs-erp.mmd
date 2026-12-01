@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph S["Standalone software"]
+    direction TB
+    A1[Accounting app] --- D1[(DB)]
+    A2[POS / Sales app] --- D2[(DB)]
+    A3[Stock spreadsheet] --- D3[(File)]
+    A2 -. "re-key / export" .-> A1
+    A3 -. "re-key / export" .-> A1
+  end
+  subgraph E["ERP"]
+    direction TB
+    B1[Accounting] --- DB[(One shared<br/>database)]
+    B2[Sales] --- DB
+    B3[Inventory] --- DB
+  end
+  S ~~~ E
+  classDef db fill:#D57E7E,stroke:#fff,color:#1b1b1b
+  class DB db

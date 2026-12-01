@@ -1,0 +1,15 @@
+block-beta
+  columns 5
+  Q["Quotation"] SO["Sales Order"] DN["Delivery Note"] SI["Sales Invoice"] PE["Payment Entry"]
+  space:5
+  space:2 SL[("Stock Ledger")] space GL[("General Ledger")]
+  Q --> SO
+  SO --> DN
+  DN --> SI
+  SI --> PE
+  DN --> SL
+  DN --> GL
+  SI --> GL
+  PE --> GL
+  classDef led fill:#D57E7E,stroke:#fff,color:#1b1b1b
+  class SL,GL led

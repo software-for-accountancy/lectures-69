@@ -1,0 +1,16 @@
+block-beta
+  columns 6
+  MR["Material Request"] RFQ["Request for Quotation"] PO["Purchase Order"] PR["Purchase Receipt"] PI["Purchase Invoice"] PE["Payment Entry"]
+  space:6
+  space:3 SL[("Stock Ledger")] space GL[("General Ledger")]
+  MR --> RFQ
+  RFQ --> PO
+  PO --> PR
+  PR --> PI
+  PI --> PE
+  PR --> SL
+  PR --> GL
+  PI --> GL
+  PE --> GL
+  classDef led fill:#D57E7E,stroke:#fff,color:#1b1b1b
+  class SL,GL led
