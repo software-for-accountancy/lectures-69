@@ -1,0 +1,573 @@
+\documentclass[12pt, a4paper]{article}
+
+% ── Shared preamble ───────────────────────────────────────────────────────────
+%   lecturenotes.sty and guide.sty live one folder up, in erpnext_latex/.
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{lecturenotes}
+\usepackage{guide}
+
+% Screenshot style: img = red boxes, img-spot = boxes + dimmed background
+\renewcommand{\imgdir}{img}
+
+% ── Document ──────────────────────────────────────────────────────────────────
+\begin{document}
+\loadcaptions
+
+\begin{center}
+  {\LARGE \textbf{Chapter 4b: Taxes, Charges, POS and Cost Centers}} \\[0.5em]
+  {\large ERPNext Step-by-Step Guide}
+\end{center}
+
+\vspace{1em}
+\hrule
+\vspace{1.5em}
+
+\tableofcontents
+\listoffigures
+\clearpage
+
+\noindent Real invoices carry more than the price of the goods: value added
+tax, withholding tax, shipping. In this chapter we add them to sales and
+purchases and see where each one lands in the ledger. Then we sell over the
+counter with the \textbf{Point of Sale}, and finally we use \textbf{cost
+centers} to see how one part of the business is doing.
+
+We continue where Chapter~4a ended, with the customer \texttt{Pen Shop} and the
+supplier \texttt{Pen Factory}.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{VAT on a Sale}
+
+In Thailand a VAT-registered business adds 7\% VAT to its sales and passes it
+on to the government. The VAT you collect is not your income: it is a debt.
+
+Open the Chart of Accounts: \badge{2} \textbf{VAT} sits under \badge{1}
+\textbf{Duties and Taxes}, in the liabilities.
+\shot[0.8]{coa-vat}
+
+\begin{enumerate}[leftmargin=*]
+  \item Create a Sales Order for Pen Shop: 1 pen at 100. Scroll to
+        \textbf{Sales Taxes and Charges} and add a row: \badge{1} Type
+        \textbf{On Net Total}, \badge{2} Account Head \texttt{VAT}, \badge{3}
+        Rate \texttt{7}.
+\end{enumerate}
+\shot{so-vat-row}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The \badge{1} taxes (7) are added on top: the \badge{2} grand total
+        is 107. Save and submit.
+\end{enumerate}
+\shot{so-vat-total}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Create the Sales Invoice from the order and submit it. Its
+        Accounting Ledger:
+\end{enumerate}
+\shot{si-vat-gl-menu}
+\shot{si-vat-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Debtors (asset)     & 107 & \\
+    Sales (income)      &     & 100 \\
+    VAT (liability)     &     &   7 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+The customer owes us 107, but only 100 is our income; the 7 is owed to the
+government. Finish the cycle as usual: receive the payment (107) and deliver
+the pen.
+
+\begin{notebox}
+  Some countries use a \emph{sales tax} charged only to the final consumer
+  instead of VAT. ERPNext handles both the same way: as a row in the taxes
+  table pointing to a liability account.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Prices That Already Include VAT}
+
+Shops often quote prices \emph{including} VAT: the customer pays exactly 100.
+
+\begin{enumerate}[leftmargin=*]
+  \item On a new order with the VAT row, click the pencil icon of the tax row
+        and tick \badge{1} \textbf{Is this Tax included in Basic Rate?}.
+\end{enumerate}
+\shot{vat-included-check}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The VAT is now taken out of the price: \badge{1} 6.54 of VAT, and
+        the \badge{2} total stays 100.
+\end{enumerate}
+\shot{vat-included-totals}
+
+\begin{notebox}
+  In class we typed \texttt{100*100/107} into the Rate field instead. Fields
+  accept simple arithmetic, so that works too, but the checkbox keeps the
+  price list clean and does the calculation for every item. Small rounding
+  differences go to the \textbf{Round Off} account.
+\end{notebox}
+
+We don't need this order, so leave it without saving.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Tax Templates}
+
+Typing the VAT row on every order is slow and error-prone. A \textbf{tax
+template} stores it once.
+
+\begin{enumerate}[leftmargin=*]
+  \item Search for \textbf{Sales Taxes and Charges Template}. The setup
+        wizard already created \badge{1} \textbf{Thailand Tax}.
+\end{enumerate}
+\shot{tax-template-list}
+
+It holds \badge{1} exactly the row we typed by hand.
+\shot{tax-template}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item On a new order, choose \badge{1} \textbf{Sales Taxes and Charges
+        Template} \texttt{Thailand Tax}: \badge{2} the rows are filled in.
+        Save, submit and finish the cycle (invoice, payment, delivery).
+\end{enumerate}
+\shot{so-template}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{VAT on a Purchase}
+
+When we buy from a VAT-registered supplier, we pay VAT too --- and we can
+claim it back against the VAT we collected.
+
+\begin{enumerate}[leftmargin=*]
+  \item Create a Purchase Order for Pen Factory (1 pen at 100) and choose
+        \badge{1} the \textbf{Purchase Taxes and Charges Template}
+        \texttt{Thailand Tax}. \badge{2} We pay 107. Submit, then create and
+        submit the Purchase Invoice.
+\end{enumerate}
+\shot{po-template}
+\shot{pi-vat-gl-menu}
+\shot{pi-vat-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Stock Received But Not Billed & 100 & \\
+    VAT                           &   7 & \\
+    Creditors                     &     & 107 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+On a sale VAT is a \emph{credit} (we owe it); on a purchase it is a
+\emph{debit} (it is owed back to us). Both use the same account. Pay the
+supplier and receive the pen to complete the cycle.
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Open the \textbf{General Ledger} and filter by \badge{1}
+        \textbf{Account} \texttt{VAT}. The balance is the VAT you owe for the
+        period.
+\end{enumerate}
+\shot{gl-vat}
+
+\begin{notebox}
+  Many companies send this list (or the export) to their accountant, who
+  prepares the monthly VAT return. In stock ERPNext, sales and purchase VAT
+  share one account; separate accounts or a localisation app can keep them
+  apart for the return.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Withholding Tax}
+
+When a company pays for certain services, it must \emph{withhold} part of
+the payment and pay it to the Revenue Department on the supplier's behalf. In
+Thailand the rate for most services is 3\%. Example: a cleaning company does
+the monthly cleaning for 5,000; we pay them 4,850 and owe the government 150.
+
+\subsection{Setting up}
+
+\begin{enumerate}[leftmargin=*]
+  \item In the Chart of Accounts, under \textbf{Duties and Taxes}, add the
+        account \badge{1} \texttt{WHT Payable} with \badge{2}
+        \textbf{Account Type} \texttt{Tax}. Also add \texttt{Cleaning Expense}
+        under \textbf{Indirect Expenses}.
+\end{enumerate}
+\shot[0.7]{wht-account}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Create the item \badge{1} \texttt{Cleaning Service} in \badge{2}
+        \texttt{Services} and untick \badge{3} \textbf{Maintain Stock}: a
+        service never sits in a warehouse.
+\end{enumerate}
+\shot{item-service}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Save, then on the \textbf{Accounting} tab open the company row and
+        set \badge{1} \textbf{Default Expense Account} to
+        \texttt{Cleaning Expense}.
+\end{enumerate}
+\shot{item-service-expense}
+
+\begin{warnbox}
+  Without a default expense account the cost falls back to a company default
+  --- in class it ended up on \emph{Marketing Expenses}. Always set it for
+  service items.
+\end{warnbox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Search for \textbf{Tax Withholding Category} and create
+        \badge{1} \texttt{WHT 3\% Services}: \badge{2} a rate of 3 valid
+        for the fiscal year (1 Oct 2026 -- 30 Sep 2027) and \badge{3} the
+        account \texttt{WHT Payable}.
+\end{enumerate}
+\shot{wht-category}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Create the supplier \texttt{Clean Co.} and, on its \badge{1}
+        \textbf{Tax} tab, set \badge{2} \textbf{Tax Withholding Category}.
+\end{enumerate}
+\shot{supplier-wht}
+
+\subsection{Paying with withholding}
+
+\begin{enumerate}[leftmargin=*]
+  \item Create a Purchase Order for Clean Co. (Cleaning Service, 1 $\times$
+        5,000), submit it, and create the Purchase Invoice. \badge{1}
+        \textbf{Consider for Tax Withholding} is ticked because of the
+        supplier's category.
+\end{enumerate}
+\shot{pi-wht}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item After saving, \badge{1} the withholding appears in the taxes table
+        as a deduction of 150. The invoice total is 4,850. Submit.
+\end{enumerate}
+\shot{pi-wht-taxes}
+\shot{pi-wht-gl-menu}
+\shot{pi-wht-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Cleaning Expense  & 5,000 & \\
+    Creditors         &       & 4,850 \\
+    WHT Payable       &       &   150 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Create the payment from the invoice: \badge{1} 4,850.
+\end{enumerate}
+\shot{pe-wht}
+
+The General Ledger filtered by \texttt{WHT Payable} shows the 150 we owe the
+government until we file and pay it.
+\shot{gl-wht}
+
+\begin{warnbox}
+  You may see people add a ``$-3\%$'' row to the taxes table instead. The
+  numbers come out the same, but nothing reminds anyone to add it, and
+  ERPNext doesn't know it is withholding. The Tax Withholding Category
+  attaches the rule to the supplier once.
+\end{warnbox}
+
+\subsection{One rule, three implementations}
+
+The same legal requirement can be built in different ways:
+
+\begin{center}
+  \small
+  \renewcommand{\arraystretch}{1.3}
+  \begin{tabular}{p{2.6cm}p{3.3cm}p{3.6cm}p{3.6cm}}
+    \toprule
+    & \textbf{Manual $-3\%$ row} & \textbf{Tax Withholding Category} (stock ERPNext)
+    & \textbf{Localisation app} (e.g.\ erpnext\_thailand) \\
+    \midrule
+    Rate decided by & whoever types it & the supplier & the item / type of income \\
+    Deducted on     & PO / invoice      & invoice (or payment) & payment \\
+    Automatic       & no                & yes                  & suggested at payment \\
+    Paperwork       & ---               & withholding entries  & WHT certificate (form 50 Tawi), PND forms \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+The stock feature was designed around India's TDS, where the rate depends on
+the supplier. Thai rules tie the rate to the \emph{type of income} (rent 5\%,
+services 3\%, transport 1\%, \ldots) and deduct it at payment, which is why a
+Thai localisation app exists. ERPNext gives general building blocks; local law
+decides which fit, and localisation apps fill the gaps. What exists for your
+country?
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Shipping Charges}
+
+\begin{enumerate}[leftmargin=*]
+  \item On a Sales Order with the Thailand Tax template, add a second row:
+        Type \textbf{Actual} (a fixed amount), Account Head \texttt{Service},
+        Amount 50.
+\end{enumerate}
+\shot{so-shipping-row}
+
+\begin{notebox}
+  Shipping that \emph{we charge the customer} is income, so it goes to an
+  income account such as \texttt{Service}. The account \emph{Freight and
+  Forwarding Charges} is an expense, for shipping that we pay.
+\end{notebox}
+
+Submit the order and its invoice. The ledger shows \badge{1} the 50 credited
+to \texttt{Service}.
+\shot{si-shipping-gl-menu}
+\shot{si-shipping-gl}
+
+\subsection{Shipping Rule}
+
+\begin{enumerate}[leftmargin=*]
+  \item Search for \textbf{Shipping Rule} and create \badge{1}
+        \texttt{Flat Rate}: \badge{2} type \texttt{Selling}, \badge{3}
+        calculated \texttt{Fixed}, \badge{4} amount 50, \badge{5} account
+        \texttt{Service}.
+\end{enumerate}
+\shot{shipping-rule}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item On an order, choose \badge{1} \textbf{Shipping Rule}: \badge{2} the
+        charge is added for you.
+\end{enumerate}
+\shot{so-shipping-rule}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Point of Sale}
+
+Order, invoice, payment and delivery note for every walk-in customer would be
+far too slow for a shop. The \textbf{Point of Sale} (POS) does all four in one
+click.
+
+\subsection{Setting up the till}
+
+\begin{enumerate}[leftmargin=*]
+  \item Create a customer \texttt{Walk-in Customer} (type Individual).
+  \item The till looks prices up in a price list. Pencils have never been
+        sold, so search for \textbf{Item Price} and give \badge{1}
+        \texttt{Pencil} in \badge{2} \texttt{Standard Selling} a \badge{3}
+        rate of 8.
+\end{enumerate}
+\shot{item-price}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Search for \textbf{POS Profile}: \badge{1} name the till
+        \texttt{Cashier 1}, \badge{2} sell from \texttt{Stores}, \badge{3}
+        default customer \texttt{Walk-in Customer}.
+\end{enumerate}
+\shot{pos-profile}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item On the \textbf{Accounting} tab: \badge{1} payment method
+        \texttt{Cash}, marked as default.
+\end{enumerate}
+\shot{pos-profile-config}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item On \textbf{POS Configurations}: \badge{1} the users allowed to use
+        this till. Without this, nobody can open it.
+\end{enumerate}
+\shot{pos-profile-users}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Back on \textbf{Accounting}: \badge{1} \textbf{Write Off Account}
+        \texttt{Write Off} and \badge{2} cost center \texttt{Main}. Save.
+\end{enumerate}
+\shot{pos-profile-writeoff}
+
+\subsection{Open, sell, close}
+
+\begin{enumerate}[leftmargin=*]
+  \item At the start of the day (or shift), search for \textbf{POS Opening
+        Entry}: \badge{1} the profile, \badge{2} the cashier and \badge{3}
+        the cash in the drawer (5,000). Submit.
+\end{enumerate}
+\shot{pos-opening}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Search for \textbf{Point of Sale}. Items on the left, the cart on
+        the right; the walk-in customer is already chosen.
+\end{enumerate}
+\shot{pos-page}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Click an item to add it to the cart (click again for more). Sell 2
+        pens, \textbf{Checkout}, \textbf{Complete Order} and confirm. The
+        receipt appears; click \badge{1} \textbf{New Order}.
+\end{enumerate}
+\shot{pos-receipt}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A second customer buys 3 pencils and a pen:
+\end{enumerate}
+\shot{pos-cart}
+\shot{pos-payment}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item At the end of the day: \textbf{\ldots} $\rightarrow$ \textbf{Close
+        the POS}. Enter the cash you counted. Here it is 100 short, and
+        \badge{1} the \textbf{Difference} column shows it. Submit.
+\end{enumerate}
+\shot{pos-closing}
+
+\subsection{What happened behind the scenes}
+
+Each POS sale is an ordinary Sales Invoice with \badge{1} \textbf{Include
+Payment (POS)} and \badge{2} \textbf{Update Stock} ticked: one document is
+the invoice, the payment and the delivery.
+\shot{pos-invoice}
+\shot{pos-invoice-gl-menu}
+\shot{pos-invoice-gl}
+
+\begin{notebox}
+  The same trick imports online sales: for each marketplace order create one
+  Sales Invoice with Include Payment and Update Stock, and income, cash and
+  stock stay in sync.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Cost Centers}
+
+Accounts say \emph{what} the money is for. A \textbf{cost center} says
+\emph{which part of the business} it belongs to --- a department, a branch,
+a product line --- without creating extra accounts.
+
+\begin{enumerate}[leftmargin=*]
+  \item In ERPNext 16 cost centers are hidden on documents until you switch
+        them on: search for \textbf{Accounts Settings}, tick \badge{1}
+        \textbf{Enable Accounting Dimensions} and save.
+\end{enumerate}
+\shot{enable-dimensions}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Search for \textbf{Chart of Cost Centers}, select the company group,
+        \textbf{\ldots} $\rightarrow$ \textbf{Add Child} and create \badge{1}
+        \texttt{Department 1}.
+\end{enumerate}
+\shot[0.7]{cc-new}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Create a Purchase Order for 10 pens at 100. Open the
+        \textbf{Accounting Dimensions} section and set \badge{1}
+        \textbf{Cost Center} \texttt{Department 1}.
+\end{enumerate}
+\shot{po-cost-center}
+
+\begin{warnbox}
+  The header's cost center is not enough. Every \textbf{item row} has its own
+  cost center, and the row decides where income, cost of goods sold and stock
+  are posted. In ERPNext 16 new rows take the company default (\texttt{Main})
+  and do not follow the header. On the order, the invoice and the delivery
+  note, open each item row (pencil icon) $\rightarrow$ \textbf{Accounting
+  Dimensions} and set \textbf{Cost Center} there too.
+\end{warnbox}
+
+Complete the purchase (invoice, payment, receipt). Then sell 10 pens to Pen
+Shop at 15 each, with \texttt{Department 1} on the header and on the item
+rows of the order, the invoice and the delivery note.
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Open the \textbf{Profit and Loss Statement} and filter by \badge{1}
+        \textbf{Cost Center} \texttt{Department 1}.
+\end{enumerate}
+\shot{pnl-cost-center}
+
+You might expect a loss: the department bought pens at 100 and sold them at
+15. Instead it shows a profit of 50. The reason is \textbf{FIFO}
+(first in, first out): the 10 pens that left the warehouse were valued at the
+price of the \emph{oldest} pens in stock, 10 each. The expensive pens are
+still on the shelf, in Stock In Hand. Cost centers show you this without any
+extra accounts.
+
+\begin{notebox}
+  \textbf{Project} is a second built-in dimension, for temporary work (a
+  product launch, an R\&D effort). Every financial report can filter by cost
+  center and by project.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Period Closing Voucher}
+
+At the end of the fiscal year, a \textbf{Period Closing Voucher} moves the
+year's profit or loss from the income and expense accounts into \badge{2} an
+equity account such as \texttt{Retained Earnings}.
+\shot{pcv}
+
+\begin{warnbox}
+  Don't submit it on your class site. Once a year is closed, ERPNext refuses
+  new postings in it --- and every chapter of this guide posts in 2026-2027.
+  If you submit one by mistake, cancel it.
+\end{warnbox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Where We Ended}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}[t]{lr}
+    \toprule
+    \textbf{Account} & \textbf{Balance} \\
+    \midrule
+    Cash                           & 39,248 Dr \\
+    Debtors                        &    600 Dr \\
+    Stock In Hand                  &  9,325 Dr \\
+    Stock Received But Not Billed  &    250 Dr \\
+    VAT                            &     14 Cr \\
+    WHT Payable                    &    150 Cr \\
+    Capital Stock                  & 30,000 Cr \\
+    John                           & 20,000 Cr \\
+    Sales                          &  3,734 Cr \\
+    Service                        &  2,550 Cr \\
+    Cost of Goods Sold             &  1,525 Dr \\
+    Cleaning Expense               &  5,000 Dr \\
+    Office Rent                    &    500 Dr \\
+    \bottomrule
+  \end{tabular}
+  \qquad
+  \begin{tabular}[t]{llr}
+    \toprule
+    \textbf{Item} & \textbf{Warehouse} & \textbf{Qty} \\
+    \midrule
+    Pen    & Stores             & 360 \\
+    Pencil & Stores             & 947 \\
+    Pencil & rejected warehouse &  50 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+New this chapter: VAT of 14 owed to the government (two sales, one purchase),
+150 of withholding to pay over, the POS profile \texttt{Cashier 1}, and
+accounting dimensions switched on with the cost center \texttt{Department 1}.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Exercises}
+
+\begin{enumerate}
+  \item Sell 10 pencils with VAT and the Flat Rate shipping rule. Write down
+        the ledger lines before you look.
+  \item Pay another service supplier with withholding: create a supplier
+        with the WHT 3\% category and a 2,000 invoice.
+  \item Create \texttt{Department 2}, run a sale through it, and compare the
+        two departments in the Profit and Loss Statement.
+  \item Open the POS again tomorrow: create a new Opening Entry and sell
+        something.
+\end{enumerate}
+
+\end{document}

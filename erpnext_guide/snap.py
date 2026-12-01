@@ -5,6 +5,7 @@ Snapshot names are T<topic>_C<checkpoint>_<name>, e.g.
     T00_C01_fresh                 freshly set-up site
     T03_C01_supplier              topic 03 (Purchase), after section 1
     T03_C08_partial_and_rejected  last checkpoint of topic 03 = start of the next topic
+    T04a_C01_stock                sub-topic 04a (topic given as the string "04a")
 
 A chapter script saves one checkpoint per section, so any section can be
 re-run from the checkpoint before it.
@@ -53,23 +54,28 @@ def _one(folder: Path, pattern: str) -> Path | None:
     return Path(hits[-1]) if hits else None
 
 
-def name(topic: int, cp: int, slug: str) -> str:
-    return f"T{topic:02d}_C{cp:02d}_{slug}"
+def tag(topic: int | str) -> str:
+    """3 → 'T03'; a sub-topic is given as a string: '04a' → 'T04a'."""
+    return f"T{topic:02d}" if isinstance(topic, int) else f"T{topic}"
 
 
-def checkpoints(topic: int) -> list[str]:
+def name(topic: int | str, cp: int, slug: str) -> str:
+    return f"{tag(topic)}_C{cp:02d}_{slug}"
+
+
+def checkpoints(topic: int | str) -> list[str]:
     """All checkpoints of a topic, in order."""
-    return sorted(d.name for d in BACKUPS.glob(f"T{topic:02d}_C*") if d.is_dir())
+    return sorted(d.name for d in BACKUPS.glob(f"{tag(topic)}_C*") if d.is_dir())
 
 
-def checkpoint(topic: int, cp: int) -> str:
-    hits = [n for n in checkpoints(topic) if n.startswith(f"T{topic:02d}_C{cp:02d}_")]
+def checkpoint(topic: int | str, cp: int) -> str:
+    hits = [n for n in checkpoints(topic) if n.startswith(f"{tag(topic)}_C{cp:02d}_")]
     if not hits:
-        sys.exit(f"no checkpoint C{cp:02d} for topic {topic:02d}; have: {checkpoints(topic)}")
+        sys.exit(f"no checkpoint C{cp:02d} for {tag(topic)}; have: {checkpoints(topic)}")
     return hits[0]
 
 
-def clear(topic: int) -> None:
+def clear(topic: int | str) -> None:
     """Delete every checkpoint of a topic (before a full re-run)."""
     for n in checkpoints(topic):
         shutil.rmtree(BACKUPS / n)

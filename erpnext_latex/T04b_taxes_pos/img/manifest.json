@@ -1,0 +1,381 @@
+{
+  "coa-vat": {
+    "title": "The VAT account",
+    "caption": "VAT collected from customers is owed to the government, so \\badge{2} \\textbf{VAT} sits under \\badge{1} \\textbf{Duties and Taxes} in the liabilities.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so-vat-row": {
+    "title": "Adding VAT by hand",
+    "caption": "In \\textbf{Sales Taxes and Charges} add a row: \\badge{1} Type \\textbf{On Net Total}, \\badge{2} Account Head \\textbf{VAT}, \\badge{3} Rate 7.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "so-vat-total": {
+    "title": "Totals with VAT",
+    "caption": "The VAT (7) is added on top: the customer pays a grand total of 107.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-vat-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-vat-gl": {
+    "title": "Sales Invoice with VAT: ledger",
+    "caption": "\\textbf{Debtors} 107 is split into \\textbf{Sales} 100 (our income) and \\textbf{VAT} 7, which we owe to the government.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "vat-included-check": {
+    "title": "Price includes VAT",
+    "caption": "Open the tax row (pencil icon) and tick \\textbf{Is this Tax included in Basic Rate?}: the item price of 100 now already contains the VAT.",
+    "labels": [
+      "1"
+    ]
+  },
+  "vat-included-totals": {
+    "title": "Totals with VAT included",
+    "caption": "The VAT row now shows \\badge{1} 6.54 of VAT inside the price, and \\badge{2} the total stays 100 (93.46 net + 6.54 VAT).",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "tax-template-list": {
+    "title": "Sales tax templates",
+    "caption": "Search for \\textbf{Sales Taxes and Charges Template}. The setup wizard created \\textbf{Thailand Tax} for us.",
+    "labels": [
+      "1"
+    ]
+  },
+  "tax-template": {
+    "title": "The Thailand Tax template",
+    "caption": "The template holds the same row we typed by hand: VAT 7\\% on net total.",
+    "labels": [
+      "1"
+    ]
+  },
+  "so-template": {
+    "title": "Using the template",
+    "caption": "On a new order, pick \\badge{1} \\textbf{Sales Taxes and Charges Template}: \\badge{2} the tax rows are filled in for you.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "po-template": {
+    "title": "VAT on a purchase",
+    "caption": "Buying works the same way: pick the \\textbf{Purchase Taxes and Charges Template}. We pay 107 for a 100 pen.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pi-vat-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pi-vat-gl": {
+    "title": "Purchase Invoice with VAT: ledger",
+    "caption": "On a purchase the \\textbf{VAT} is a \\emph{debit}: the government owes it back to us (it offsets the VAT we collected on sales).",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "gl-vat": {
+    "title": "General Ledger filtered by VAT",
+    "caption": "The General Ledger filtered by \\badge{1} the \\textbf{VAT} account: credits from sales, a debit from the purchase. The balance is what we owe the government this period.",
+    "labels": [
+      "1"
+    ]
+  },
+  "wht-account": {
+    "title": "New account: WHT Payable",
+    "caption": "Under \\textbf{Duties and Taxes} add the account \\texttt{WHT Payable} with \\badge{2} Account Type \\textbf{Tax}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "item-service": {
+    "title": "A non-stock item",
+    "caption": "A service is an item too, but \\badge{3} \\textbf{Maintain Stock} is unticked: it never enters a warehouse.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "item-service-expense": {
+    "title": "Expense account of the service",
+    "caption": "On the \\textbf{Accounting} tab set the \\textbf{Default Expense Account} to \\texttt{Cleaning Expense}, so the cost lands in the right account.",
+    "labels": [
+      "1"
+    ]
+  },
+  "wht-category": {
+    "title": "Tax Withholding Category",
+    "caption": "Search for \\textbf{Tax Withholding Category}: \\badge{1} a name, \\badge{2} the rate (3\\%) and the dates it applies, \\badge{3} the account the withheld tax goes to.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "supplier-wht": {
+    "title": "Supplier with withholding",
+    "caption": "On the supplier's \\textbf{Tax} tab choose the \\textbf{Tax Withholding Category}. Every invoice from this supplier now withholds 3\\%.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pi-wht": {
+    "title": "Consider for Tax Withholding",
+    "caption": "On the Purchase Invoice, \\textbf{Consider for Tax Withholding} is ticked because the supplier has a withholding category.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pi-wht-taxes": {
+    "title": "Withholding in the taxes table",
+    "caption": "After saving, the withholding appears as a deduction of 150 (3\\% of 5,000).",
+    "labels": [
+      "1"
+    ]
+  },
+  "pi-wht-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pi-wht-gl": {
+    "title": "Purchase Invoice with withholding: ledger",
+    "caption": "The full 5,000 is our expense; we owe the supplier only 4,850 and the government 150.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "pe-wht": {
+    "title": "Paying the supplier",
+    "caption": "We pay the supplier 4,850.",
+    "labels": [
+      "1"
+    ]
+  },
+  "gl-wht": {
+    "title": "General Ledger filtered by WHT Payable",
+    "caption": "The 150 we withheld is owed to the Revenue Department until we file and pay it.",
+    "labels": []
+  },
+  "so-shipping-row": {
+    "title": "A shipping charge",
+    "caption": "Add a second row: Type \\textbf{Actual} (a fixed amount), Account Head \\textbf{Service} (income), Amount 50.",
+    "labels": [
+      "1"
+    ]
+  },
+  "si-shipping-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-shipping-gl": {
+    "title": "Shipping in the ledger",
+    "caption": "The 50 shipping charge is credited to \\textbf{Service}: it is income for us.",
+    "labels": [
+      "1"
+    ]
+  },
+  "shipping-rule": {
+    "title": "Shipping Rule",
+    "caption": "Search for \\textbf{Shipping Rule}: a selling rule with a fixed amount of 50, credited to \\textbf{Service}.",
+    "labels": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "so-shipping-rule": {
+    "title": "Using the shipping rule",
+    "caption": "Choose the \\badge{1} \\textbf{Shipping Rule} on an order and the charge is \\badge{2} added for you.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "item-price": {
+    "title": "Item Price",
+    "caption": "The till looks prices up in a price list. Pencils have never been sold, so search for \\textbf{Item Price} and give them a selling price.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "pos-profile": {
+    "title": "POS Profile",
+    "caption": "Search for \\textbf{POS Profile}: \\badge{1} a name for the till, \\badge{2} the warehouse it sells from and \\badge{3} the default customer.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "pos-profile-config": {
+    "title": "POS payment methods",
+    "caption": "The payment methods the till accepts, with \\textbf{Cash} as the default.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pos-profile-users": {
+    "title": "POS users",
+    "caption": "The users allowed to work at this till. Without this, nobody can open it.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pos-profile-writeoff": {
+    "title": "POS write-off account",
+    "caption": "On the \\textbf{Accounting} tab: differences in the cash drawer go to the \\textbf{Write Off} account.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pos-opening": {
+    "title": "POS Opening Entry",
+    "caption": "Each morning (or shift) open the till: search for \\textbf{POS Opening Entry}, choose the profile and cashier, and \\badge{3} the cash you start with (5,000).",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "pos-page": {
+    "title": "The Point of Sale screen",
+    "caption": "Search for \\textbf{Point of Sale}. Items on the left, the cart on the right.",
+    "labels": []
+  },
+  "pos-receipt": {
+    "title": "The receipt",
+    "caption": "After the sale ERPNext shows the receipt: the invoice is \\textbf{Paid}. Print it if you like, then \\textbf{New Order} for the next customer.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pos-cart": {
+    "title": "A cart",
+    "caption": "Click items to add them to the cart. The walk-in customer is selected by default.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pos-payment": {
+    "title": "Paying at the till",
+    "caption": "At checkout choose the payment method and click \\textbf{Complete Order}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pos-closing": {
+    "title": "POS Closing Entry",
+    "caption": "At the end of the day close the till: enter the cash you counted. Here it is 100 less than expected, and the \\textbf{Difference} column shows the shortfall for the manager to follow up.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pos-invoice": {
+    "title": "The invoice behind a POS sale",
+    "caption": "Each POS sale is an ordinary Sales Invoice with \\textbf{Include Payment (POS)} and \\textbf{Update Stock} ticked: one document does the invoice, the payment and the delivery.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pos-invoice-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pos-invoice-gl": {
+    "title": "POS invoice: ledger",
+    "caption": "One document, all the postings: cash in, sales income, and the cost of the goods sold.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "cc-new": {
+    "title": "New cost center",
+    "caption": "Search for \\textbf{Chart of Cost Centers}, select the company group, \\textbf{\\ldots} $\\rightarrow$ \\textbf{Add Child}, and name it \\texttt{Department 1}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "enable-dimensions": {
+    "title": "Enable Accounting Dimensions",
+    "caption": "Cost centers and projects are hidden on documents until you switch them on: search for \\textbf{Accounts Settings}, tick \\textbf{Enable Accounting Dimensions} and save.",
+    "labels": [
+      "1"
+    ]
+  },
+  "po-cost-center": {
+    "title": "Tagging a Purchase Order",
+    "caption": "Open \\textbf{Accounting Dimensions} and set the \\textbf{Cost Center}. Check the item rows too: they decide where income and costs are posted.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pnl-cost-center": {
+    "title": "Profit and Loss for one cost center",
+    "caption": "The \\textbf{Profit and Loss Statement} filtered by \\badge{1} \\texttt{Department 1}: income 150, cost of goods sold 100. The pens sold were valued at the \\emph{oldest} stock price (FIFO), not at the 100 the department just paid.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pcv": {
+    "title": "Period Closing Voucher",
+    "caption": "At year end a \\textbf{Period Closing Voucher} moves the profit or loss into \\badge{2} an equity account such as Retained Earnings. Don't submit it on your class site.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  }
+}

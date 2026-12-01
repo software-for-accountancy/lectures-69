@@ -1,7 +1,8 @@
 # Chapter 04b — Taxes, charges, POS and cost centers (outline)
 
 Source: `_transciptions/sa69_04_ERPNext - Sales.en.txt` (second half)
-Start snapshot: last `T04a_C..`  →  End snapshot: last `T04b_C..` (= T05 START)
+Start snapshot: `T04a_C08_return`  →  End snapshot: `T04b_C09_period_closing` (= T05 START)
+Script: `erpnext_guide/capture/T04b_taxes_pos.py` (captured on v16.61)
 
 Everything here is stock ERPNext (no localisation app).
 
@@ -145,8 +146,32 @@ localisation apps fill the gaps. Ask students what exists for their country.
 - Pay another service supplier with withholding.
 - Create Department 2, run a sale through it, compare the two in P&L.
 
-## Checkpoints (planned)
-`T04b_C01_vat_sales`, `T04b_C02_vat_included`, `T04b_C03_tax_template`,
-`T04b_C04_vat_purchase`, `T04b_C05_withholding`, `T04b_C06_shipping`,
-`T04b_C07_pos`, `T04b_C08_cost_center`
-(section 9 leaves nothing behind).
+## Checkpoints
+`T04b_C01_vat_sales`, `T04b_C02_vat_included`, `T04b_C03_tax_template`, `T04b_C04_vat_purchase`,
+`T04b_C05_withholding`, `T04b_C06_shipping`, `T04b_C07_pos`, `T04b_C08_cost_center`,
+`T04b_C09_period_closing`
+
+## What v16 actually does (found during capture)
+- Tax Withholding Category needs a record **Name** besides Category Name; rates and
+  accounts tables are required. On the Purchase Invoice the deduction shows as an
+  "Actual" row to WHT Payable (−150); invoice total 4,850.
+- Item **Default Expense Account** is in the Item Defaults row editor (Accounting tab).
+- POS: POS Settings → Invoice Type defaults to **Sales Invoice**. POS Profile fields are
+  spread over tabs (payment methods on Accounting, Applicable for Users on POS
+  Configurations). Complete Order asks "Permanently Submit?"; the receipt has
+  **New Order**. The Closing Entry records the cash difference (−100) in its
+  Difference column; no Write Off GL posting was created.
+- Cost centers: **Accounts Settings → Enable Accounting Dimensions** must be ticked
+  (off by default; hides Cost Center/Project sections). The header cost center does
+  **not** propagate to item rows (new rows take `Main`), and rows decide where income,
+  COGS and stock post → set the cost center on each item row of SO, SI and DN.
+  Department P&L shows a **profit of 50** (income 150, COGS 100) because FIFO values
+  the sold pens at the oldest cost (10), not the 100 just paid.
+- Period Closing Voucher shown unsaved (fiscal year, Retained Earnings).
+
+## End state (verified)
+Cash 39,248 Dr; Debtors 600 Dr; Stock In Hand 9,325 Dr; SRBNB 250 Dr; VAT 14 Cr;
+WHT Payable 150 Cr; Capital Stock 30,000 Cr; John 20,000 Cr; Sales 3,734 Cr;
+Service 2,550 Cr; COGS 1,525 Dr; Cleaning Expense 5,000 Dr; Office Rent 500 Dr.
+Stock: Pen 360, Pencil 947 (Stores), Pencil 50 (rejected).
+Accounting dimensions enabled; POS profile Cashier 1; cost center Department 1.

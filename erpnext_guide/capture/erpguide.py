@@ -501,7 +501,7 @@ def section_slug(fn) -> str:
     return re.sub(r"^s\d+[a-z]?_", "", fn.__name__)
 
 
-def run_chapter(topic: int, chapter: str, start: str, sections: list, argv: list[str]):
+def run_chapter(topic: int | str, chapter: str, start: str, sections: list, argv: list[str]):
     """Run a chapter's sections and save a checkpoint after each one.
 
     start: snapshot the chapter begins from (e.g. "T00_C01_fresh").

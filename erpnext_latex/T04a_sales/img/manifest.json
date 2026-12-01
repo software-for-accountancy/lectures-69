@@ -1,0 +1,442 @@
+{
+  "stock-summary-search": {
+    "title": "Searching for Stock Summary",
+    "caption": "Before selling, check what is in the warehouse: search for \\textbf{Stock Summary}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "stock-summary": {
+    "title": "Stock Summary",
+    "caption": "Stock Summary: 500 pens and 950 pencils in \\textbf{Stores}, plus the 50 rejected pencils from Chapter 3 in their own warehouse.",
+    "labels": []
+  },
+  "stock-balance-generate": {
+    "title": "Stock Balance: a background report",
+    "caption": "Search for \\textbf{Stock Balance}. It is a \\emph{background report}: it can take a while on a big system, so ERPNext builds it on request. Click \\textbf{Generate New Report}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "stock-balance": {
+    "title": "Stock Balance: valuation rate",
+    "caption": "The \\textbf{Stock Balance} report shows each item per warehouse with its \\badge{2} \\textbf{Valuation Rate}, the average cost. A pen cost us 10, so we sell above that.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "selling-sidebar": {
+    "title": "Opening Sales Order",
+    "caption": "\\textbf{Selling} in the dock $\\rightarrow$ \\textbf{Sales Order}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so-create-customer": {
+    "title": "New customer from the Customer field",
+    "caption": "The customer doesn't exist yet. Type the name and pick \\textbf{Create a new Customer}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "customer-quick-entry": {
+    "title": "New customer",
+    "caption": "Quick entry for the customer: a name and the customer type are enough.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "so-header": {
+    "title": "Sales Order: customer and delivery date",
+    "caption": "The customer and the date we promise to deliver.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so-items": {
+    "title": "Sales Order items",
+    "caption": "100 pens at 20 each: the amount is 2,000.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "so-submitted": {
+    "title": "Sales Order submitted",
+    "caption": "The submitted Sales Order is \\textbf{To Deliver and Bill}. It changes no ledger yet.",
+    "labels": [
+      "1"
+    ]
+  },
+  "so-create-si": {
+    "title": "Creating the Sales Invoice",
+    "caption": "From the Sales Order choose \\textbf{Create} $\\rightarrow$ \\textbf{Sales Invoice}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-filled": {
+    "title": "Sales Invoice filled in",
+    "caption": "Customer and items are copied from the order.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-submitted": {
+    "title": "Sales Invoice submitted",
+    "caption": "The submitted invoice is \\textbf{Unpaid}: the customer owes us 2,000.",
+    "labels": [
+      "1"
+    ]
+  },
+  "si-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-gl": {
+    "title": "Sales Invoice: ledger entries",
+    "caption": "Ledger entries of the Sales Invoice: \\textbf{Debtors} is debited, \\textbf{Sales} is credited.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-create-payment": {
+    "title": "Receiving the payment",
+    "caption": "From the Sales Invoice choose \\textbf{Create} $\\rightarrow$ \\textbf{Payment}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pe-receive": {
+    "title": "Payment Entry: Receive",
+    "caption": "This time the \\textbf{Payment Type} is \\textbf{Receive}: money comes in. Choose Cash.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "pe-receive-amount": {
+    "title": "Payment Entry: amount",
+    "caption": "The amount comes from the invoice.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pe-receive-gl-menu": {
+    "title": "Opening the ledger",
+    "caption": "Click \\textbf{Ledger}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pe-receive-gl": {
+    "title": "Payment Entry: ledger entries",
+    "caption": "Ledger of the payment: \\textbf{Cash} is debited, \\textbf{Debtors} is credited.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so-create-dn": {
+    "title": "Creating the Delivery Note",
+    "caption": "Back on the Sales Order: \\textbf{Create} $\\rightarrow$ \\textbf{Delivery Note}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-items": {
+    "title": "Delivery Note items",
+    "caption": "Check the quantity and the warehouse the goods leave from.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-submitted": {
+    "title": "Delivery Note submitted",
+    "caption": "The submitted Delivery Note.",
+    "labels": [
+      "1"
+    ]
+  },
+  "dn-sle-menu": {
+    "title": "Opening the stock ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Stock Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-sle": {
+    "title": "Delivery Note: stock ledger",
+    "caption": "Stock Ledger: 100 pens left the Stores warehouse, valued at 10 each.",
+    "labels": []
+  },
+  "dn-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-gl": {
+    "title": "Delivery Note: ledger entries",
+    "caption": "Accounting ledger of the delivery: \\textbf{Cost of Goods Sold} is debited, \\textbf{Stock In Hand} is credited by 1,000.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so-completed": {
+    "title": "Sales Order completed",
+    "caption": "Billed, paid and delivered: the Sales Order is \\textbf{Completed}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "so2-update-items-btn": {
+    "title": "Update Items",
+    "caption": "A submitted Sales Order can still be changed with \\textbf{Update Items} --- as long as nothing has been billed or delivered.",
+    "labels": [
+      "1"
+    ]
+  },
+  "so2-update-items": {
+    "title": "Changing the quantity",
+    "caption": "Change the quantity to 55 and click \\textbf{Update}. No cancel and amend needed.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si2-partial": {
+    "title": "Invoicing part of the order",
+    "caption": "Bill only 30 of the 55 pens for now.",
+    "labels": [
+      "1"
+    ]
+  },
+  "so2-partly-billed": {
+    "title": "Sales Order partly billed",
+    "caption": "The order knows that only part of it has been billed.",
+    "labels": [
+      "1"
+    ]
+  },
+  "si3-rest": {
+    "title": "Invoicing the rest",
+    "caption": "A second invoice from the same order is pre-filled with the 25 pens not yet billed.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pe-partial": {
+    "title": "Paying part of an invoice",
+    "caption": "The customer pays only 400 of the 500 now. Change \\textbf{Paid Amount}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "si3-partly-paid": {
+    "title": "Invoice partly paid",
+    "caption": "The invoice is \\textbf{Partly Paid}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pe-rest": {
+    "title": "Paying the rest",
+    "caption": "The next payment is pre-filled with the 100 still outstanding.",
+    "labels": [
+      "1"
+    ]
+  },
+  "so2-to-deliver": {
+    "title": "Partly delivered",
+    "caption": "Fully billed, but only 30 of 55 delivered: the order is still \\textbf{To Deliver}. \\badge{2} \\textbf{Connections} lists every document made from this order.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so2-connections": {
+    "title": "Connections tab",
+    "caption": "Two invoices, one delivery note --- and the payments are linked to the invoices.",
+    "labels": []
+  },
+  "si-list": {
+    "title": "Sales Invoice list",
+    "caption": "The Sales Invoice list shows each invoice's status: Paid or Unpaid.",
+    "labels": []
+  },
+  "ar": {
+    "title": "Accounts Receivable",
+    "caption": "\\textbf{Accounts Receivable}: the first invoice of the second order (600) is still open, with its age in days.",
+    "labels": [
+      "1"
+    ]
+  },
+  "dn-create-return": {
+    "title": "Creating a Sales Return",
+    "caption": "The customer brings back 5 pens. On the first Delivery Note: \\textbf{Create} $\\rightarrow$ \\textbf{Sales Return}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-return-items": {
+    "title": "Return quantity",
+    "caption": "A Sales Return is a Delivery Note with a \\textbf{negative} quantity. Change it to $-5$.",
+    "labels": [
+      "1"
+    ]
+  },
+  "dn-return-sle-menu": {
+    "title": "Opening the stock ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Stock Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-return-sle": {
+    "title": "Sales Return: stock ledger",
+    "caption": "Stock Ledger: 5 pens came back into Stores.",
+    "labels": []
+  },
+  "dn-return-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-return-gl": {
+    "title": "Sales Return: ledger entries",
+    "caption": "The reverse of a delivery: \\textbf{Stock In Hand} is debited and \\textbf{Cost of Goods Sold} credited by 50.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "si-create-credit-note": {
+    "title": "Creating a Credit Note",
+    "caption": "The money side: on the original Sales Invoice, \\textbf{Create} $\\rightarrow$ \\textbf{Return / Credit Note}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "cn-header": {
+    "title": "Credit Note",
+    "caption": "A Credit Note is a Sales Invoice with \\textbf{Is Return (Credit Note)} ticked. \\badge{2} \\textbf{Return Against} links it to the original invoice.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "cn-items": {
+    "title": "Credit Note quantity",
+    "caption": "Credit for the 5 returned pens ($-5 \\times 20 = -100$).",
+    "labels": [
+      "1"
+    ]
+  },
+  "cn-message": {
+    "title": "Update Outstanding for Self",
+    "caption": "ERPNext explains: with \\textbf{Update Outstanding for Self} ticked, the credit note keeps its own balance ($-100$) instead of reducing the original invoice, and you can use \\textbf{Payment Reconciliation} to apply it later.",
+    "labels": []
+  },
+  "cn-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "cn-gl": {
+    "title": "Credit Note: ledger entries",
+    "caption": "The credit note reverses part of the sale: \\textbf{Sales} is debited, \\textbf{Debtors} credited by 100. Pen Shop now has 100 of credit with us.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "recon-get": {
+    "title": "Payment Reconciliation",
+    "caption": "Search for \\textbf{Payment Reconciliation}. Choose the customer and click \\textbf{Get Unreconciled Entries}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "recon-entries": {
+    "title": "Unreconciled entries",
+    "caption": "\\badge{1} Open invoices on one side, \\badge{2} unused credits (our credit note) on the other.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "recon-allocation": {
+    "title": "Allocating the credit",
+    "caption": "Click \\textbf{Allocate}, check the \\badge{1} allocation (100 of the credit against the new invoice) and click \\badge{2} \\textbf{Reconcile}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pe-after-credit": {
+    "title": "Paying the rest after the credit",
+    "caption": "The invoice was 200; after the 100 credit the payment is pre-filled with 100.",
+    "labels": [
+      "1"
+    ]
+  },
+  "recon-ticked": {
+    "title": "Choosing what to match",
+    "caption": "Tick \\badge{1} the new invoice (not the older unpaid one) and \\badge{2} the credit note.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "so1-close": {
+    "title": "Closing an order",
+    "caption": "After the return the first order is \\badge{1} \\textbf{To Deliver} again: 5 pens came back. We won't send them again, so \\badge{2} \\textbf{Status} $\\rightarrow$ \\badge{3} \\textbf{Close}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "so1-closed": {
+    "title": "Order closed",
+    "caption": "The order is \\textbf{Closed}: nothing more is expected from it.",
+    "labels": [
+      "1"
+    ]
+  }
+}

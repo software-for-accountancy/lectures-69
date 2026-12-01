@@ -1,0 +1,18 @@
+\contentsline {section}{\numberline {1}VAT on a Sale}{3}{section.1}%
+\contentsline {section}{\numberline {2}Prices That Already Include VAT}{5}{section.2}%
+\contentsline {section}{\numberline {3}Tax Templates}{7}{section.3}%
+\contentsline {section}{\numberline {4}VAT on a Purchase}{8}{section.4}%
+\contentsline {section}{\numberline {5}Withholding Tax}{10}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Setting up}{11}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Paying with withholding}{14}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}One rule, three implementations}{16}{subsection.5.3}%
+\contentsline {section}{\numberline {6}Shipping Charges}{17}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Shipping Rule}{18}{subsection.6.1}%
+\contentsline {section}{\numberline {7}Point of Sale}{19}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Setting up the till}{19}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Open, sell, close}{22}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}What happened behind the scenes}{25}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Cost Centers}{27}{section.8}%
+\contentsline {section}{\numberline {9}Period Closing Voucher}{29}{section.9}%
+\contentsline {section}{\numberline {10}Where We Ended}{30}{section.10}%
+\contentsline {section}{\numberline {11}Exercises}{31}{section.11}%

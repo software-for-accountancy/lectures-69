@@ -1,0 +1,19 @@
+\contentsline {section}{\numberline {1}The Sales Cycle}{4}{section.1}%
+\contentsline {section}{\numberline {2}What Do We Have, and What Did It Cost?}{4}{section.2}%
+\contentsline {section}{\numberline {3}Create a Sales Order}{6}{section.3}%
+\contentsline {section}{\numberline {4}Bill the Customer (Sales Invoice)}{9}{section.4}%
+\contentsline {section}{\numberline {5}Receive the Payment (Payment Entry)}{12}{section.5}%
+\contentsline {section}{\numberline {6}Deliver the Goods (Delivery Note)}{14}{section.6}%
+\contentsline {section}{\numberline {7}When It Isn't All at Once}{17}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Change a submitted order}{17}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Bill in two parts}{18}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Pay in instalments}{19}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Deliver in parts}{21}{subsection.7.4}%
+\contentsline {section}{\numberline {8}Who Still Owes Us?}{22}{section.8}%
+\contentsline {section}{\numberline {9}Returns and Credit Notes}{24}{section.9}%
+\contentsline {subsection}{\numberline {9.1}The goods: Sales Return}{24}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}The money: Credit Note}{26}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Use the credit on the next sale}{29}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Close the first order}{33}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Where We Ended}{34}{section.10}%
+\contentsline {section}{\numberline {11}Exercises}{34}{section.11}%

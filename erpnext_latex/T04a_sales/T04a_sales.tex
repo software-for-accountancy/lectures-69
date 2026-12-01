@@ -1,0 +1,554 @@
+\documentclass[12pt, a4paper]{article}
+
+% ── Shared preamble ───────────────────────────────────────────────────────────
+%   lecturenotes.sty and guide.sty live one folder up, in erpnext_latex/.
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{lecturenotes}
+\usepackage{guide}
+
+% Screenshot style: img = red boxes, img-spot = boxes + dimmed background
+\renewcommand{\imgdir}{img}
+
+% ── Document ──────────────────────────────────────────────────────────────────
+\begin{document}
+\loadcaptions
+
+\begin{center}
+  {\LARGE \textbf{Chapter 4a: The Sales Cycle}} \\[0.5em]
+  {\large ERPNext Step-by-Step Guide}
+\end{center}
+
+\vspace{1em}
+\hrule
+\vspace{1.5em}
+
+\tableofcontents
+\listoffigures
+\clearpage
+
+\noindent In Chapter~3 we bought pens and pencils. Now we sell them. We record
+the order, the invoice, the customer's payment and the delivery, and follow
+each document into the ledgers. Then we handle the everyday complications:
+billing and delivering in parts, customers who pay in instalments, and goods
+that come back.
+
+We continue where Chapter~3 ended: 500 pens and 950 pencils in the
+\texttt{Stores} warehouse, and 42,000 in cash.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{The Sales Cycle}
+
+The sales cycle mirrors the purchase cycle. It starts with a \textbf{Sales
+Order} and splits into a \emph{financial path} (invoice and payment) and a
+\emph{goods path} (delivery).
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+      doc/.style={draw=mainblue, fill=boxbg, rounded corners=4pt, thick,
+                  minimum width=3.6cm, minimum height=1cm, align=center, font=\small\bfseries},
+      arr/.style={-{Stealth[length=3mm]}, thick, mainblue},
+      lab/.style={font=\footnotesize\itshape, text=gray}]
+    \node[doc] (so) {Sales Order};
+    \node[doc, right=1.8cm of so, yshift=1cm]  (si) {Sales Invoice};
+    \node[doc, right=1.4cm of si]             (pe) {Payment Entry};
+    \node[doc, right=1.8cm of so, yshift=-1cm] (dn) {Delivery Note};
+    \draw[arr] (so.east) -- ++(0.6,0) |- (si.west);
+    \draw[arr] (si) -- (pe);
+    \draw[arr] (so.east) -- ++(0.6,0) |- (dn.west);
+    \node[lab, above=0.05cm of si] {financial path};
+    \node[lab, below=0.05cm of dn] {goods path};
+  \end{tikzpicture}
+  \caption{The sales cycle. The names in the boxes are the ERPNext document names.}
+\end{figure}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{p{3.2cm}p{6.4cm}c}
+    \toprule
+    \textbf{Document} & \textbf{Meaning} & \textbf{Ledgers?} \\
+    \midrule
+    Sales Order    & We agree to sell goods to a customer at a price. & --- \\
+    Sales Invoice  & We bill the customer; they now owe us money.     & Accounting \\
+    Payment Entry  & The customer pays us.                            & Accounting \\
+    Delivery Note  & The goods leave our warehouse.                   & Accounting + Stock \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\begin{notebox}
+  A sale usually starts earlier with a \textbf{Quotation} prepared by the
+  sales team. Once the customer accepts it, it becomes a Sales Order. We skip
+  the quotation here to keep the cycle short.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{What Do We Have, and What Did It Cost?}
+
+You can't sell what you don't have, and you don't want to sell below cost.
+
+\begin{enumerate}[leftmargin=*]
+  \item Press \textbf{Ctrl+K}, type \badge{1} \texttt{Stock Summary} and
+        choose \badge{2} \textbf{Open Stock Summary}.
+\end{enumerate}
+\shot{stock-summary-search}
+
+The Stock Summary shows the quantity of each item in each warehouse.
+\shot{stock-summary}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item For the cost, search for \textbf{Stock Balance}. This is a
+        \emph{background report}: click \badge{1} \textbf{Generate New Report}
+        and wait a few seconds.
+\end{enumerate}
+\shot{stock-balance-generate}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Each row is one item in one warehouse. Scroll right to \badge{2}
+        \textbf{Valuation Rate}: what one unit cost us on average. A pen cost
+        10, so we sell it for 20.
+\end{enumerate}
+\shot{stock-balance}
+
+\begin{notebox}
+  The valuation rate includes everything that went into the stock: the
+  purchase price of every receipt (averaged when prices differ) and, later,
+  costs such as freight. The rejected pencils have a valuation of 0
+  (Chapter~3).
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Create a Sales Order}
+
+\begin{enumerate}[leftmargin=*]
+  \item Click \badge{1} \textbf{Selling} in the dock, then \badge{2}
+        \textbf{Sales Order}, and \textbf{Add Sales Order}.
+\end{enumerate}
+\shot{selling-sidebar}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Type \texttt{Pen Shop} into \badge{1} \textbf{Customer}. The customer
+        doesn't exist yet, so choose \badge{2} \textbf{Create a new Customer}.
+\end{enumerate}
+\shot{so-create-customer}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Enter the \badge{1} \textbf{Customer Name}, choose \badge{2}
+        \textbf{Customer Type} \texttt{Company}, and click \badge{3}
+        \textbf{Save}.
+\end{enumerate}
+\shot[0.7]{customer-quick-entry}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Back on the order, check \badge{1} the customer and set \badge{2}
+        \textbf{Delivery Date} to today.
+\end{enumerate}
+\shot{so-header}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item In the items table choose \texttt{Pen}, \badge{1} quantity 100 and
+        \badge{2} rate 20. The \badge{3} amount is 2,000.
+\end{enumerate}
+\shot{so-items}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Save and submit. The order is \badge{1} \textbf{To Deliver and
+        Bill}. Like a Purchase Order, a Sales Order changes no ledger.
+\end{enumerate}
+\shot{so-submitted}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Bill the Customer (Sales Invoice)}
+
+\begin{enumerate}[leftmargin=*]
+  \item On the Sales Order choose \badge{1} \textbf{Create} $\rightarrow$
+        \badge{2} \textbf{Sales Invoice}.
+\end{enumerate}
+\shot{so-create-si}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The \badge{1} customer and the \badge{2} items are copied from the
+        order. Save and submit.
+\end{enumerate}
+\shot{si-filled}
+\shot{si-submitted}
+
+Open \badge{1} \textbf{View} $\rightarrow$ \badge{2} \textbf{Accounting
+Ledger}:
+\shot{si-gl-menu}
+\shot{si-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Debtors (asset)  & 2,000 & \\
+    Sales (income)   &       & 2,000 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\textbf{Debtors} is an asset: the customer owes us 2,000. \textbf{Sales} is
+income, so it goes on the credit side.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Receive the Payment (Payment Entry)}
+
+\begin{enumerate}[leftmargin=*]
+  \item When the customer pays, open the Sales Invoice and choose \badge{1}
+        \textbf{Create} $\rightarrow$ \badge{2} \textbf{Payment}.
+\end{enumerate}
+\shot{si-create-payment}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The \badge{1} \textbf{Payment Type} is \textbf{Receive} (in
+        Chapter~3 it was \emph{Pay}). Choose \badge{2} \textbf{Mode of
+        Payment} \texttt{Cash}; the \badge{3} party is the customer.
+\end{enumerate}
+\shot{pe-receive}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The \badge{1} amount comes from the invoice. Save and submit.
+\end{enumerate}
+\shot{pe-receive-amount}
+
+Click \badge{1} \textbf{Ledger}:
+\shot{pe-receive-gl-menu}
+\shot{pe-receive-gl}
+
+\textbf{Cash} goes up and \textbf{Debtors} goes down: one asset turns into
+another. The invoice is now \textbf{Paid}.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Deliver the Goods (Delivery Note)}
+
+\begin{enumerate}[leftmargin=*]
+  \item Back on the Sales Order choose \badge{1} \textbf{Create}
+        $\rightarrow$ \badge{2} \textbf{Delivery Note}.
+\end{enumerate}
+\shot{so-create-dn}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Check \badge{1} the quantity and \badge{2} the warehouse the goods
+        leave from, then save and submit.
+\end{enumerate}
+\shot{dn-items}
+\shot{dn-submitted}
+
+A Delivery Note touches both ledgers. In the \textbf{Stock Ledger} 100 pens
+leave \texttt{Stores}:
+\shot{dn-sle-menu}
+\shot{dn-sle}
+
+and in the \textbf{Accounting Ledger} their cost moves from stock to an
+expense:
+\shot{dn-gl-menu}
+\shot{dn-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Cost of Goods Sold (expense) & 1,000 & \\
+    Stock In Hand (asset)        &       & 1,000 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+The cost is 100 pens $\times$ the valuation rate of 10, not the selling price.
+The order is now \badge{1} \textbf{Completed}.
+\shot{so-completed}
+
+\begin{patternbox}
+  \begin{tabular}{@{}ll@{}}
+    Sales Invoice: & Dr Debtors \qquad\quad\ \ Cr Sales \\
+    Payment Entry: & Dr Cash \qquad\qquad\ \ Cr Debtors \\
+    Delivery Note: & Dr Cost of Goods Sold \ Cr Stock In Hand \\
+  \end{tabular}
+
+  \smallskip
+  Income 2,000 $-$ cost of goods sold 1,000 $=$ a gross profit of
+  \textbf{1,000} on this sale.
+\end{patternbox}
+
+\begin{notebox}
+  An ERP keeps two ledgers side by side: the stock ledger (quantities) and
+  the accounting ledger (values). The Delivery Note updates both in one step,
+  using the valuation rate to put a value on the goods that leave.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{When It Isn't All at Once}
+
+Real customers change their minds, take goods in parts and pay in
+instalments. Create a second Sales Order for Pen Shop: 50 pens at 20. Save and
+submit it.
+
+\subsection{Change a submitted order}
+
+\begin{enumerate}[leftmargin=*]
+  \item The customer wants 55 instead. As long as nothing has been billed or
+        delivered, click \badge{1} \textbf{Update Items}.
+\end{enumerate}
+\shot{so2-update-items-btn}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Change \badge{1} the quantity to 55 and click \badge{2}
+        \textbf{Update}. No need to cancel and amend.
+\end{enumerate}
+\shot{so2-update-items}
+
+\subsection{Bill in two parts}
+
+\begin{enumerate}[leftmargin=*]
+  \item \textbf{Create} $\rightarrow$ \textbf{Sales Invoice}, but change
+        \badge{1} the quantity to 30. Save and submit (600).
+\end{enumerate}
+\shot{si2-partial}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The order remembers \badge{1} that it is only partly billed.
+\end{enumerate}
+\shot{so2-partly-billed}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A second \textbf{Create} $\rightarrow$ \textbf{Sales Invoice} is
+        pre-filled with \badge{1} the 25 pens not yet billed. Save and submit
+        (500).
+\end{enumerate}
+\shot{si3-rest}
+
+\subsection{Pay in instalments}
+
+\begin{enumerate}[leftmargin=*]
+  \item From the second invoice, \textbf{Create} $\rightarrow$
+        \textbf{Payment}. The customer pays only 400 now: change \badge{1}
+        \textbf{Paid Amount}. Save and submit.
+\end{enumerate}
+\shot{pe-partial}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The invoice is \badge{1} \textbf{Partly Paid}.
+\end{enumerate}
+\shot{si3-partly-paid}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item When the rest arrives, the next payment is pre-filled with \badge{1}
+        the 100 still outstanding. Save and submit.
+\end{enumerate}
+\shot{pe-rest}
+
+\subsection{Deliver in parts}
+
+From the order, \textbf{Create} $\rightarrow$ \textbf{Delivery Note} and
+change the quantity to 30. After submitting it, the order is fully billed but
+\badge{1} still \textbf{To Deliver}: 25 pens are still owed to the customer.
+The \badge{2} \textbf{Connections} tab lists every document made from the
+order.
+\shot{so2-to-deliver}
+\shot{so2-connections}
+
+\begin{notebox}
+  If you always split invoices the same way (say 50\% on order, 50\% on
+  delivery), set up a \textbf{Payment Terms Template} instead of changing
+  quantities by hand.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Who Still Owes Us?}
+
+The Sales Invoice list shows each invoice's status. The 600 invoice from the
+second order is still unpaid.
+\shot{si-list}
+
+The \textbf{Accounts Receivable} report (Accounts $\rightarrow$ Reports) lists
+every unpaid invoice \badge{1} with its age in days and ageing buckets (0--30,
+31--60, \ldots\ days). This is the report you use to chase customers.
+\shot{ar}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Returns and Credit Notes}
+
+Pen Shop brings back 5 pens from the first delivery. A return has two sides:
+the goods come back (\emph{Sales Return}) and the customer gets money or
+credit back (\emph{Credit Note}).
+
+\subsection{The goods: Sales Return}
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the first Delivery Note and choose \badge{1} \textbf{Create}
+        $\rightarrow$ \badge{2} \textbf{Sales Return}.
+\end{enumerate}
+\shot{dn-create-return}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A Sales Return is a Delivery Note with a \textbf{negative} quantity.
+        It starts at $-100$; change \badge{1} it to $-5$. Save and submit.
+\end{enumerate}
+\shot{dn-return-items}
+
+The Stock Ledger shows 5 pens coming back into \texttt{Stores}:
+\shot{dn-return-sle-menu}
+\shot{dn-return-sle}
+
+and the Accounting Ledger reverses the cost: \textbf{Stock In Hand} is
+debited and \textbf{Cost of Goods Sold} credited by 50.
+\shot{dn-return-gl-menu}
+\shot{dn-return-gl}
+
+\subsection{The money: Credit Note}
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the original Sales Invoice (2,000) and choose \badge{1}
+        \textbf{Create} $\rightarrow$ \badge{2} \textbf{Return / Credit
+        Note}.
+\end{enumerate}
+\shot{si-create-credit-note}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A Credit Note is a Sales Invoice with \badge{1} \textbf{Is Return
+        (Credit Note)} ticked; \badge{2} \textbf{Return Against} links it to
+        the original invoice.
+\end{enumerate}
+\shot{cn-header}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Change \badge{1} the quantity to $-5$ (a credit of 100). Leave
+        \textbf{Update Stock} unticked: the goods already came back with the
+        Sales Return. Save.
+\end{enumerate}
+\shot{cn-items}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item ERPNext explains what will happen to the money. The original invoice
+        is already paid, so the credit can't reduce it. With \textbf{Update
+        Outstanding for Self} ticked, the credit note keeps its own balance of
+        $-100$: Pen Shop has 100 of credit with us. Close the message and
+        submit.
+\end{enumerate}
+\shot[0.75]{cn-message}
+
+The ledger reverses part of the sale: \textbf{Sales} is debited and
+\textbf{Debtors} credited by 100.
+\shot{cn-gl-menu}
+\shot{cn-gl}
+
+\subsection{Use the credit on the next sale}
+
+Pen Shop orders 10 more pens. Create the Sales Order (10 pens at 20), submit
+it, then create and submit its Sales Invoice (200). We now match the credit
+against this new invoice.
+
+\begin{enumerate}[leftmargin=*]
+  \item Search for \textbf{Payment Reconciliation}. Choose \badge{1}
+        \textbf{Party Type} \texttt{Customer} and \badge{2} \textbf{Party}
+        \texttt{Pen Shop}, then click \badge{3} \textbf{Get Unreconciled
+        Entries}.
+\end{enumerate}
+\shot{recon-get}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item ERPNext lists \badge{1} the customer's open invoices and \badge{2}
+        their unused credits, including our credit note.
+\end{enumerate}
+\shot{recon-entries}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Tick \badge{1} the new 200 invoice --- not the older 600 one --- and
+        \badge{2} the credit note.
+\end{enumerate}
+\shot{recon-ticked}
+
+\begin{warnbox}
+  If you tick nothing, or every invoice, ERPNext allocates the credit to the
+  \emph{oldest} invoice first. Choose deliberately.
+\end{warnbox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Click \textbf{Allocate}, check \badge{1} the allocation (100 against
+        the new invoice) and click \badge{2} \textbf{Reconcile}.
+\end{enumerate}
+\shot{recon-allocation}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Now create the payment from the new invoice: it is pre-filled with
+        \badge{1} only 100. Save and submit, then deliver the 10 pens from the
+        order.
+\end{enumerate}
+\shot{pe-after-credit}
+
+\begin{notebox}
+  In class we did this by adding the credit note as a second row in the
+  Payment Entry's references. That works too, but Payment Reconciliation is
+  the tool built for it, and it shows exactly what is matched with what.
+\end{notebox}
+
+\subsection{Close the first order}
+
+\begin{enumerate}[leftmargin=*]
+  \item Because 5 pens came back, the first order is \badge{1} \textbf{To
+        Deliver} again. We won't send them again, so choose \badge{2}
+        \textbf{Status} $\rightarrow$ \badge{3} \textbf{Close}.
+\end{enumerate}
+\shot{so1-close}
+\shot{so1-closed}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Where We Ended}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}[t]{lr}
+    \toprule
+    \textbf{Account} & \textbf{Balance} \\
+    \midrule
+    Cash                           & 44,600 Dr \\
+    Debtors                        &    600 Dr \\
+    Stock In Hand                  &  8,400 Dr \\
+    Stock Received But Not Billed  &    250 Dr \\
+    Capital Stock                  & 30,000 Cr \\
+    John                           & 20,000 Cr \\
+    Sales                          &  3,200 Cr \\
+    Service                        &  2,500 Cr \\
+    Cost of Goods Sold             &  1,350 Dr \\
+    Office Rent                    &    500 Dr \\
+    \bottomrule
+  \end{tabular}
+  \qquad
+  \begin{tabular}[t]{llr}
+    \toprule
+    \textbf{Item} & \textbf{Warehouse} & \textbf{Qty} \\
+    \midrule
+    Pen    & Stores             & 365 \\
+    Pencil & Stores             & 950 \\
+    Pencil & rejected warehouse &  50 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+Open documents: the 600 invoice is unpaid, and the second Sales Order still
+has 25 pens to deliver. The next chapter adds taxes and other charges to
+sales and purchases.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Exercises}
+
+\begin{enumerate}
+  \item Sell 200 pencils to a new customer at 8 each. Invoice them in two
+        parts and receive the money in three payments.
+  \item Deliver the 25 pens still owed on the second order. Check the order's
+        status afterwards.
+  \item Pen Shop pays the open 600 invoice. Check that Accounts Receivable
+        is empty afterwards.
+  \item Return 2 pencils from your exercise customer and refund them in cash
+        instead of keeping a credit: from the credit note, create a Payment
+        Entry of type \textbf{Pay}.
+\end{enumerate}
+
+\end{document}

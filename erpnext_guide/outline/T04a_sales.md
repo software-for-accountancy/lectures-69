@@ -1,9 +1,10 @@
 # Chapter 04a — Sales cycle (outline)
 
 Source: `_transciptions/sa69_04_ERPNext - Sales.en.txt` (first ~40% + returns)
-Start snapshot: last `T03_C..`  →  End snapshot: last `T04a_C..` (= T04b START)
+Start snapshot: `T03_C08_partial_and_rejected`  →  End snapshot: `T04a_C08_return` (= T04b START)
+Script: `erpnext_guide/capture/T04a_sales.py` (captured on v16.61)
 
-Stock at start (from T03): Pen 500 @ ฿10; Pencil 950 accepted + 50 rejected.
+Stock at start (from T03): Pen 500 @ ฿10; Pencil 950 accepted + 50 rejected (valued at 0).
 
 ## 0. The sales cycle (diagram, no screenshot)
 - Mirror of the purchase cycle: Sales Order → (money) Sales Invoice →
@@ -89,7 +90,27 @@ Stock at start (from T03): Pen 500 @ ฿10; Pencil 950 accepted + 50 rejected.
 - Return part of a delivery and refund the customer in cash instead of
   keeping a credit (Payment Entry type Pay against the credit note).
 
-## Checkpoints (planned)
-`T04a_C01_sales_order`, `T04a_C02_sales_invoice`, `T04a_C03_payment`,
-`T04a_C04_delivery_note`, `T04a_C05_partial`, `T04a_C06_receivable`,
-`T04a_C07_return_credit_note`
+## Checkpoints
+`T04a_C01_stock`, `T04a_C02_sales_order`, `T04a_C03_sales_invoice`, `T04a_C04_payment`,
+`T04a_C05_delivery_note`, `T04a_C06_partial`, `T04a_C07_receivable`, `T04a_C08_return`
+
+## What v16 actually does (found during capture)
+- **Stock Balance** is a background report: click **Generate New Report**, wait.
+- **Report View / Outstanding column** dropped; the Sales Invoice list (status) and
+  Accounts Receivable cover "who owes us".
+- Credit note made from the **original Sales Invoice** (Create → Return / Credit Note),
+  Return Against set. On save/submit ERPNext shows a message about
+  **Update Outstanding for Self** (ticked by default): the credit note keeps its own
+  −100 balance and suggests Payment Reconciliation.
+- **Payment Reconciliation**: tick only the new invoice + the credit note; with
+  nothing/everything ticked the credit goes to the oldest invoice first.
+- After the Sales Return the first Sales Order is **To Deliver** again (returned qty
+  reduces delivered qty) → Status → **Close**.
+- Empty grid row: tabbing out of the last item cell adds a blank row (script removes it).
+
+## End state (verified)
+Cash 44,600 Dr; Debtors 600 Dr (invoice of 600 unpaid); Stock In Hand 8,400 Dr;
+SRBNB 250 Dr; Sales 3,200 Cr; COGS 1,350 Dr; Capital Stock 30,000 Cr; John 20,000 Cr;
+Service 2,500 Cr; Office Rent 500 Dr.
+Stock: Pen 365 (Stores), Pencil 950 (Stores), Pencil 50 (rejected, Finished Goods).
+Open: SO2 has 25 pens to deliver; SO1 closed; SO3 completed.
