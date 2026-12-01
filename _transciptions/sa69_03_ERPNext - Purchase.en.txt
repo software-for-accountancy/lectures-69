@@ -1,0 +1,1279 @@
+All right. Okay. So, let's uh let's
+continue, shall we? Okay. So, maybe I
+kind of forget to tell you one thing
+because I think might be important is
+that uh so it's might be possible that
+you want to cancel your entry, right?
+So, that's maybe we'll explore that
+option a little bit. Uh so let's say if
+I go back to my journal entry
+and let's say that you know some of them
+you want to fix it for some reasons
+right so uh the standard way of doing
+this is you cannot delete it ever like
+anything that creating here is a good
+evidence like even if you don't want it
+you should cancel it okay so let's try
+uh fixing something like this maybe my
+service the last entry that I had is
+wrong right so what I can do is I can
+cancel. So maybe you can try this uh
+this behavior just to see you know how
+how it's done. Cancel. Okay,
+there you go. Cancel. Okay, I mean so
+once you cancel then you can imagine
+that the uh the transaction it's there
+but it's not being included into the
+calculation of your ledger, right? Uh
+but as you can see that when you cancel
+uh there's another button called amen.
+So which is kind of nice because
+sometime you just want to change some
+number right. So let's let's amend it
+instead of just creating a new things
+right. So amend like this. Okay. And
+once you amend it it's going to uh copy
+the information that you that you had in
+the previous cancel documents. And maybe
+you can make some changes here like you
+know maybe your your income is no longer
+2,000 bucks. It can be maybe two 2500
+like this. Okay. You have to make it uh
+equal. Okay. And you can save and then
+submit. Okay.
+And again that that's uh that's a valid
+things to do, right? And if you were to
+go back into your list again, you can
+see that the cancel document is there.
+Okay. So if you go back here, you can
+see that there are cancel documents and
+there are new ones. And what's even
+cooler is that the two documents are
+actually linked to one another. So if
+you even go back to the cancel one,
+right? Maybe in the future you come back
+here and you click into the cancel
+documents, you can see that this one is
+Actually,
+no, no, no. Uh, this is not what I mean.
+What I mean is here, if you go to the
+new document right here, right, and you
+go to the bottom, you should see that
+it's actually it tells you that this
+document is amended from the old doc,
+the cancel document. So, that's what I
+mean. So, it's it does have some
+connection to it. So which is kind of
+nice because sometimes you want to kind
+of relate into like what is this one
+cancelled from right and uh that's
+another thing you can do.
+Okay. So uh that's the standard way of
+doing.
+So what what if you want to uh delete it
+right? We can try. We can try. Okay. So,
+first if I uh maybe I want to delete
+this one, right? Let's see what happen
+if I delete it. I I click here and I'm
+going to go to action and delete. And
+you can see that the action is there,
+right? So, what happen if I if I were to
+delete it?
+It's going to give me error. Okay. You
+cannot delete it. Okay. Why? It's saying
+that wait, you have to cancel first.
+Okay. So first the document that is
+submitted cannot be deleted without
+cancelling. Okay. So that's fine. We're
+going to cancel it because I just showed
+you that we can cancel the documents,
+right? Okay. So let's cancel this one.
+So I'm going to click here. So this one
+is the salary. I'm going to cancel.
+Yeah, I can certainly can, right? I can
+certainly cancel document. Okay.
+And once I cancelled it, I want to
+delete it because some for some reason
+this is uh you know the uh the secret or
+something. So delete.
+Okay. So you're going to be greeted with
+another uh error message saying that
+it's uh you cannot because uh the
+document is already linked with the GL
+entry. So general general ledger entry.
+Uh so this document is actually internal
+to the system. It's not something that
+you would create by yourself but for
+consistencies
+it does create something uh you know in
+a pair uh I guess in the system to kind
+of handle the transaction. So uh without
+dealing with this then this is all you
+can do. You only can cancel it. You can
+amend it and you can but you cannot
+delete it. I mean maybe this is a good
+thing right? you don't want to delete,
+you know, your evidence of something if
+you if if visibility is what you want,
+right? But if visibility is not what you
+want and you really really want to
+delete this one, there is a way and this
+is my super super tip to you, okay? Is
+how to delete document in this system.
+Okay, so I'm just going to show show you
+what to do. Okay, that's my secret.
+Okay, so we're going to go to uh
+uh settings. Oh, so we're going to go
+back to setting. Where is the setting?
+Right here. Settings. Okay. Uh, we're
+going to go to account settings.
+Settings and account settings.
+This is my super secret tips to you.
+Okay. Nobody knows about this. Okay.
+Account settings. And there is a button
+here uh options in here that says
+right here.
+So can you enable this option please?
+Okay.
+And I'm going to save and then I'm going
+to go back to my journal entry which I'm
+I'm going to type in here because it's
+faster. Okay.
+And now try deleting it. See what
+happened.
+Yes, you can. Okay. So, what happened is
+that uh there is a there's a option in
+check and usually uh those who uh only
+those who is system manager can change
+that option. So don't worry about you
+know your regular employee go back to
+change that option. Nope, they cannot.
+Okay. But you are the manager so that's
+why you can. Okay. Okay. So I mean I
+guess I would recommend just keep them
+keep that option disabled right because
+you know it's for for good reasons
+right.
+Okay. Uh this is going to happen uh
+similar in a similar way to stock uh
+once we go to the stock module there
+will be stock ledger in according um you
+know in similar to how the uh balance uh
+the the the general ledger is doing
+keeping track of things that are going
+out and going in but into the warehouse.
+Okay. Okay. So, you'll see the same
+thing. If uh if you were to delete the
+stock uh something the transaction with
+the stock, you got to tick that option
+out, too. Okay. So, right now, just to
+be uh completely safe, I'm going to go
+back to my settings and I'm going to,
+you know, disable uh uh disable that
+option. So, I go back to account setting
+and I want to set this thing uh to
+disable just to make sure. Okay.
+All right. So, uh we set up the you know
+accounts, right? We just uh inputting
+some uh general ledger uh journal entry
+just to have some transaction. But, but
+as as I was telling you, usually I don't
+touch journal entry that much. Okay? And
+you're going to see why. Okay? So, let's
+uh let's just uh move through the
+business uh activity. For example, if
+you want to be if you want to sell
+something, right? Maybe we can have the
+u uh the business that buy something
+from the supplier and sell them to the
+customer, okay? With profit, of course,
+right? So, let's uh let's take care of
+the purchasing stuff. We want to stock
+some products and then we can sell them
+later. Okay? So, this is going to be the
+purchase cycle. Okay? Uh and I already
+update my website. Okay? I already put
+it something in here because uh it went
+faster than I thought. So, uh, I just
+put something here. What? No. Okay. Let
+me fix them right now. Something wrong.
+All right. So, uh, we'll start from
+buying some things in, uh, through the,
+uh, I guess and locking it into the
+system. Okay. And, uh, I usually
+describe it as a flow because I guess
+for me, I look at the activity as the
+process flow, right? And uh when you
+make the purchase right usually uh and
+and I think this one will be more like a
+purchase in bulk through your supplier.
+This is not the retail uh purchase. It
+will be bulk uh is the uh bulk purchase.
+Okay. So usually you make a deal with
+the supplier right and then you uh and
+you make something uh I I and I guess
+you make something called the purchase
+order because you want you want to
+purchase something so you have to order
+it, right? uh so you I guess you can
+send this document to your supplier that
+you want something and that can be done
+you know using the system too okay the
+system can generate the purchase order
+for you so that you can send this to
+your supplier okay so I I usually call
+this as make a purchase deal okay and
+then once you order to your suppliers
+then uh there's two things going to
+happen uh the first thing is the
+financial path okay the financial path
+path is when you uh the supplier is
+going to send you the invoice. Okay?
+Because you need to pay him something
+but the process of paying is that you
+need to be uh you need to have some uh I
+guess um you you need to be liable for
+payment. Okay? And that is through the
+documents called the pay uh the purchase
+invoice. Okay. And then uh once you you
+know you're liable to pay the supplier,
+you should go and pay it, right? And
+then that's going to be another document
+that's uh that locked whenever you make
+the actual payment. Okay. And that's
+called the payment entry. Okay. So the
+name in blue is the name of the document
+in the ERP next system. Okay. Maybe it's
+it's should be pretty standard but it
+might have some twisted right. Uh it
+might be a little bit different from
+other systems, right? But you know the
+purchase order purchase invoice should
+be pretty standard. Okay. And once you
+go through the payment, you know, you
+are the supplier should send something
+to you. So once the the the uh once the
+product arrives, then you have to log
+into into your system that you receive
+uh the products, right? And that's
+called the purchase receipt. Okay, this
+part is kind of special because it
+affects your balance in terms of the
+general ledger because you're going to
+have more assets coming in, but it's
+going to affect your stock balance too
+because now in your inventory, you have
+something in your in your warehouse. So,
+this one's going to affect both ledgers,
+okay? As I will show you uh uh in a
+short time. Okay? All right. So, let's
+uh let's start the the purchase flow.
+So, we're going to start from the
+purchase order. Okay, just to keep in
+mind that there's actually even a step
+be uh you know on uh that that can
+happen before this one, right? The step
+that happened before the purchase order
+is called the quotation. Usually, that's
+more like if you want to deal in a more
+like formal way, you should have
+quotation from your supplier first,
+okay? Before you even make the purchase
+order. But that's going to be too much.
+So, I'm going to skip it, right?
+Uh the the system actually do support
+the quotation part too. Okay. All right.
+So purchase order. Um okay, let's go.
+I'm going to go to the purchase
+or buying actually. Okay. And I'm going
+to go to purchase order right here.
+Okay. Let's click on it.
+Okay. And then we're going to add
+purchase order.
+Okay. So right away you can you can you
+can see that you know in order to make a
+purchase order you need uh to input uh
+you need the some information in your
+system like supplier right you click on
+here then you can see that there's no
+supplier in here and this is one of the
+thing about the ERP system is that uh in
+order to do something you got to have
+some master data available and you're
+going to find it out in SAP too like
+you're going to have item available
+you're going to have supplier customer
+and all kind of things set up beforehand
+even even before you attempt to do
+anything in here and that's one of the
+first example okay so in the uh
+traditional ERP or in other software I
+believe you have to quit this page and
+go to make the supplier which I will do
+it just for once but I will show you a
+quicker way which is just adding here
+but let's just uh think about setting
+things up first okay so I'm going to go
+back to my buying
+okay And there is uh the link to the
+supplier right here. So let's uh let's
+create the supplier right now. Okay.
+Buying supplier. Okay. And I'm going to
+add the supplier right here. Okay. And
+as you can see that yeah, you have to
+add the name. So let's uh now you can
+imagine what you want to sell, right? I
+want to sell pen. Okay. So I'm really
+pen pen factory. Okay. You you can come
+up with anything you want. Okay. Doesn't
+matter.
+And you can also uh select if it's a
+company or individual I think. Yeah. Uh
+this one should not matter that much.
+Okay. You can select anything you want.
+Okay. And saved. Okay. And now you
+should see the name comes up. All right.
+And let's uh let's click into it to see
+what kind of information we can uh we
+can have in terms of this uh supplier.
+As you can see that um you know the
+things that we just enter it's this one
+right and then but then there are a lot
+more information and what you can see is
+that once you start to interact with
+this supplier there's going to be a
+dashboard in here and this one going to
+list all of the interactivity or
+documents that relates to this supplier.
+So it's kind of nice because uh once you
+start to have like a lot of information
+regarding to this one then you can you
+know jump around pretty pretty fast to
+see you know which order has this
+supplier on it uh do we have purchase
+receipt do we have invoice and things
+like that uh relating to this supplier.
+So this one is part particularly nice
+and also uh you know if you want to be
+even more specific you can even do this
+because uh if you want to have a
+specific account uh that default to this
+supplier only then you can set it in
+here. If it's the you know you have a
+payable account that you need this
+supplier name on the account uh just to
+make sure that you keep track of it then
+you can certainly add it in here. So, it
+allows you for, you know, quite uh
+customiz uh customizability. Okay. All
+right. So, we're going to leave things
+uh default for now. Okay. And I'm going
+to go back to buying since I already
+have suppliers, right? I can continue
+with my purchase order. Okay. Purchase
+order and click in here. Add new
+purchase order. And right now, if I
+click at my supplier, then yes, my pen
+factory comes up. Very good.
+Okay.
+And then uh the next one is required by.
+So when do you want your stuff to
+arrive? Okay. So you can you can put it
+this information here. So maybe I want
+it today. I'm a very uh I don't have
+patience. I need it now and I still buy
+it through the purchase order. That's
+kind of ironic. Okay. Uh and then uh
+this one is where you input what you
+want, right? in terms of your product,
+right? So, again, if you click in here,
+you're going to see that you don't have
+any master data in your system, like
+you're missing the item, right?
+But, um, one thing that I like about
+this one is that you can have this
+option where you can create the item on
+the fly. So, I'm going to create new
+item and I'll show you where it is
+later, right? Okay. Uh so uh usually
+when you do item you usually have item
+code and item name but right now just to
+be simple I'm going to I'm just going to
+put pens in here. Although in reality
+this should be your SKU. It's called
+stock keeping unit should be a code
+because your item name can be
+duplicated. It can have slightly
+different things that is hard to look at
+for for the computer. You should have
+the code. It's the best and you can use
+QR code for that. Okay. But right now,
+I'm going to just abuse the system and
+just put pen. It should be SKU like a
+code or something. Okay, for for for
+real.
+And then the group uh this one uh you
+can shoot choose whether it's just the
+products or raw materials. Uh I can
+choose this to be products because I buy
+things and I sell it right away. I don't
+produce things. If you if you're
+producing things, then you might want
+this to be raw materials and we we maybe
+we'll do that later. Okay. And that's
+all you need. Just saved it. Okay. And
+now you have your pen. Okay. And once
+you have your pen, then you can uh
+specify other information. For example,
+the required buy is already
+automatically input for you because I
+already put it up there. And also the
+quantity. So how many you want to buy,
+right? And again, this one you have to
+kind of deal with your supplier, right?
+You don't just do this out of the blue.
+You should or you can have the quotation
+first and you input this one in your
+purchase order. Okay? So maybe I want
+500 pens. Okay. Uh M is the unit of
+measure. So pen is count by pieces. So N
+OS is appropriate. It's numbers. So
+pieces,
+that's the right one. And the rate is
+the price for the pen. Okay. So again,
+this one usually you deal with the
+supplier, you get the quotation. So you
+know which uh how much this one cost per
+per unit of measure. Okay. So this one
+will be per piece. Okay, let's say 10 B
+which is uh yeah quite expensive right.
+So uh once you kind of click away from
+it then you can see that the this is the
+amount that you need to pay right and if
+you kind of uh scroll down you can see
+that it has some uh summary uh
+information. So just kind of check
+whether this is correct or not. Okay.
+And then uh we'll deal with tax later
+on. Okay. But right now just do simple
+purchase order. Okay. Saved.
+Okay. And submit.
+Okay. Again, same thing because you the
+document will always go to the draft
+states first. Okay. And then once you
+hit it, you can save. Okay. So, uh what
+you can do from here? Okay. So, I what I
+would imagine that you would want to
+send this to your supplier, right? So
+usually you want to email them this
+information and if you're if this system
+is connected through the email services
+very easy to do Gmail you can do that
+you can actually just email them like
+this. Okay so the system can actually
+send email from the the um the system
+right away but you have to configure
+your Gmail first. So or another way you
+can do is actually to print them out,
+right? You can kind of maybe you can see
+if you can do this print button, right?
+And then uh you can uh uh download the
+PDF right here and then email later
+something like that. So so this system
+will help you kind of generate the
+purchase order so you can send to your
+supplier and you already have the lock
+of you know the price and quantity and
+everything. So kind of first first step
+right to your uh purchase cycle right
+and again if you want to go in depth you
+can certainly customize the template up
+to your heart's desired you can do that
+but you got to have to know about web
+development HTML things like that
+because this one is using like CSS
+behind the hood because somebody know
+the web then they know CSS then now the
+the sky is your limit. Okay. All right.
+So, uh, let's say I have PDF, I send the
+the supplier, then I'm done with this
+purchase flow. Okay. The next thing
+that's going to happen is I have to pay
+him, right? But before I pay him, I have
+to be liable to pay. So, that's the
+that's the per the purpose of this
+purchase invoice, right? So, the the
+supplier will send you the invoice,
+right? So, so ERP is not going to
+automatically create the invoice for
+you, right? you have to input that
+information. So it's not magic or
+anything, right? So that's one of the
+part where I I was mentioning about you
+know if you want visibility it's
+actually more work like somebody needs
+to get the email from the supplier and
+input that information into the system.
+So so so the invoice can be recorded.
+Okay. So so let's let's imagine somebody
+the the supplier send me email of the
+invoice, right? I have to go back to my
+system and create it. Okay. So, that's
+going to be through buying and then it's
+going to be purchase invoiced.
+Okay. And again, it's empty, right? I
+can just create a new one. Okay. And
+this gets a little bit tedious, right?
+Because it looks like before, right?
+Supplier. If you scroll down, see where
+it's going to be item, right? So, wait,
+we just input that information just a
+second ago. Like, why can't we just get
+that information here, right? Yes, you
+can. Okay, so there are many ways. So,
+the first way that you can do is you can
+get item from purchase order. Okay, if
+you do this, uh you can click here.
+Okay, and then just get item. Okay. So,
+if you know which one you're going to
+choose, yeah, go ahead and uh get item
+from here. Everything filled in, right?
+You're done. If nothing changes, this is
+how you need to do. Get item from
+whatever purchase invite. Saved and
+submit. You're done. Okay. So, let's do
+that. And you can you can you you can
+you should double check, right? You
+know, uh okay. So, this is a pen 50 500
+pens whatever. Saved.
+And then submit. Okay. That's it.
+Okay. So, uh not too much clicking,
+right? Okay. But what's kind of cool
+about this system is that usually you
+have the uh the PDF document or whatever
+sending you from the supplier and you
+input this into the system. But maybe it
+might be nice if you can keep the
+original document from supplier along
+with this document too, right? And
+certainly you can. Okay, let's let me
+just imagine that I have uh you know the
+purchase invoice from my supplier. Let
+me just uh uh get a random PDF file from
+my from my uh laptop just just to show
+you. Okay.
+Okay. It's kind of hard where uh maybe
+which one is it.
+Okay. Just for some reason I have this
+file. So maybe this file is the uh the
+original documents.
+Where is it? Oh, nope. Okay. Not here.
+This one.
+ah okay doesn't matter what file it is
+but let's imagine that this is the file
+that I got from my email right it's the
+actual it's original documents right I
+create uh the invoice in here fine but
+then yeah what about this one you can
+certainly input this into the system
+right so I come here and I can always do
+this attachment okay and I can just drag
+it in here like this and then upload it
+Okay. And it's here. So, so the next
+time somebody open this purchase
+invoice, then you already have your
+original document along with it. So,
+what's happening here is that another
+thing that you're going to find when you
+have a lot of like PDF like this, then
+it's really hard to organize the
+documents and there actually a software
+called DMS
+document management system that that
+actually creating for this purpose. But
+then I think if you use another software
+it kind of defeat the purpose of ERP. So
+I think this kind of is kind of uh
+functionality is nice because you have
+the document management system along
+with your uh process uh with with your
+you know business process documents. So
+it kind of function in both way and I
+think this is the best place to keep
+this anyway right instead of you know
+somewhere in your folder in your Google
+drive or something. It's like nobody can
+find them as easily at this one. So you
+can try yourself if you want, right? In
+all of the documents that you use in
+this system, you can attach anything in
+here. Like even the journal entry that
+you just made, there's a attachment
+button. You can add anything into it.
+Usually like screen cap, photo, and
+things like that. Okay. So this this one
+I really like. I I really like it's uh
+pretty convenient. Okay. All right. So
+uh we uh we got the invoice, right? So
+what happened under the hood? I think
+this this part might be interested to
+you because you're accounting, right?
+Usually for me, I will skip for other
+students. But what happened here, right?
+If I I can I can inspect what's
+happening here by going to view and then
+accounting ledger. Right? So in all of
+this, I think we're going to take a look
+through all of this. Actually, this is
+how I learn accounting through just
+looking what it in at what the system is
+doing. So let's check it out and see if
+it makes sense. Okay.
+All right. So there's going to be two
+things happening, right? I I'm I got
+death, right? I need to pay my um
+suppliers, right? So what happened here?
+I got the uh debits into stock receive
+but not bill. Okay. And also I I got
+this entry into my creditor, right? So
+first the thing that makes sense I guess
+for me is that yeah, I got liability. So
+when my debt increase it go into the
+credit side that's something that I I
+read from a lot of places right so this
+one makes sense okay how about this one
+are you surprised or are you not
+surprised
+okay so uh before that let me go back to
+charge of account to see what is this
+right what where is this thing in the in
+terms of the uh the categories right
+charge of accounts
+Okay. Uh the places for these two is a
+creditor and then the stock received but
+not bill is both in liability.
+Uh one is in creditor and the other one
+is called stock. So actually what you're
+doing what the system is doing is it's
+creating uh the uh the transaction
+between these two accounts. Okay. the
+the top one is go for the credit sites
+and then this one for the debit sides.
+Okay, for me in my to my understanding I
+understand the first part the first part
+is clear because I read it everywhere
+right? If you got more debt to your li
+liability account go on the credit sites
+right but this one uh it's kind of I
+guess it's a way for it to buffer the
+value I guess for me that's how I
+understand it like this is more like a
+buffer area because you kind of need to
+take care of this later when you pay oh
+sorry you kind of you you need to take
+care of two things okay you need to you
+need to pay the supplier when you pay
+the supplier higher the cipher the
+creditor will get taken care of because
+your debt go down but then when you
+receive the material this part move to
+your asset
+because right now you don't have assets
+right but you are supposed to get the
+asset so this part is more like the
+supplier owe you the assets that's why
+it's here I guess I guess I as I was
+telling you I learned all of this
+through just looking at the software.
+So, but then you're going to see that
+once the material arrived, this part go
+into assets. Okay, that's how it works.
+Okay,
+&gt;&gt; this is not a real account.
+&gt;&gt; H
+&gt;&gt; this is not a real account.
+&gt;&gt; Not a real account
+&gt;&gt; for the system.
+Are we using this account?
+&gt;&gt; Uh uh
+&gt;&gt; the stuff that we did not receive yet
+&gt;&gt; this one, right?
+Um
+I'm uh okay. It I I'm not it it's not
+bank account or anything. It it's the
+asset that we are supposed to have but
+we don't have it yet.
+&gt;&gt; I guess
+&gt;&gt; we're not going to use this for any
+entry any journal entry.
+&gt;&gt; Uh well this one I mean technically if
+you want to to to uh record this entry
+in from the journal entry you can.
+There's nothing prevent you from doing
+that. you can but uh it's just that the
+purchase invoice did that for you
+automatically. It almost like it kind of
+create the journal entry automatically
+with this type of transaction. But I but
+I suppose if you want to be do it
+yourself then I don't know is it
+something that you would expect like if
+you say you owing somebody's money
+supplier money like maybe if you if you
+are doing thing differently I want to
+know because
+&gt;&gt; just that we don't record until we
+receive the product.
+&gt;&gt; Ah okay okay that's true. Okay maybe if
+I go through the the whole cycle maybe
+you can uh take a note to see if that's
+something that you expect or not. Okay.
+Um, okay. All right. So, that's that's a
+good question. Okay. All right. So, uh,
+moving on. Right. So, I'm going to take
+care of the financial part because I
+need to pay my supplier. Okay. And when
+I pay supplier, I have to pay him and I
+need to come back and record it in my
+system, right? ERP next is not going to
+do that for you automatically unless you
+set it up, which is hard, right? Payment
+is always hard. Okay? But let's imagine
+you pay the supplier, right? So I can
+make a payment. Okay. So again I can go
+back to my uh it's buying maybe actually
+the payment entry is actually in your
+accounting. It's kind of different.
+Okay. It's right here. Payment entry.
+Okay. But this is kind of get
+ridiculous, right? Like how like are we
+supposed to jump between different
+module? This doesn't make sense. So this
+is not what uh what you should do. What
+you should do is that you should stay in
+your purchase invoice. So, let me go
+back to my purchase invoice
+uh right here. Actually, nope. I have to
+do it here. Okay. And in my purchase
+invoice, right, I have to I have to pay
+so I can create payment entry. Okay.
+This is something that I will do from
+now on because it doesn't make sense to
+kind of jump back and forth between
+menus. But usually they it's designed so
+that once you create one document you
+can create another one by the button
+called create and then you can create
+many things. We we'll try other things
+later. Okay. But let's see I do payment.
+Okay.
+And this is this is again the same thing
+as as as as if I were to go back into
+accounting and go to payment entry and
+create new. But this one what's kind of
+nice is that it already filled in all
+your information for you. Actually, if
+you scroll down, this is what you need
+to pay. I to pay 5,000 B. Okay. So, that
+that's the that's the nice thing about
+creating that create button. Okay. The
+only thing you need to do is to tell
+them what is the mode of payment because
+this one's going to affect which account
+in your account balance uh in your
+charge of account get deducted or get uh
+I guess debit credited. Okay. So, right
+now if you choose other things uh it's
+going to ask you to set it up. So let
+now just do cash first. Okay? Because
+the other type of payment you need to
+associate them with the right account in
+your SH of of account first. Okay? But
+this one is already tied into your
+catch. So you can choose catch for now.
+And the rest you don't have to do
+anything much if that's all you need to
+do. Okay? But there are other things
+that you can set. Uh maybe we'll explore
+them later on. Okay. Uh sub uh you can
+uh save and submit again.
+Okay. And you know just for uh just for
+educational purpose let's look at what
+happened here again journal almost like
+journal entry. Okay. So ledger
+see as I was uh describing. So the uh
+the creditor part get taken care of by
+uh uh I mean the the payment is where
+the creditor citor part get taken care
+of. So your debt is actually decreased
+because it's go to the debit side,
+right? But then something that decrease
+come from your cash. Okay. So, so right
+now if I were to go back to my uh
+general ledger again or charge off
+account and I uh refresh one time,
+you're going to see that my liability
+is now taken care of, right? I don't
+have I don't have creditor balance
+anymore, right? But I still have
+something here again, right? This one's
+gone, right? But I still have this one.
+And that's what I was mentioning, right?
+This one is kind of like a buffer thing.
+Like to my understanding, it's like a
+buffer thing. When you have you got the
+the delivery, then this part is going to
+move up to your assets. Okay. But let
+let's see if that actually makes sense
+in your I guess in your um uh line of
+works. Okay. All right. So, we're done
+with payment, right? So, next thing
+we're going to have to receive your uh
+your products. Again, ERP next not going
+to do this for you. You have to receive
+the payment. Uh so, receive the products
+and then record it in the system. Okay?
+And you know, you don't have to type
+anything much, but you just have to be
+aware coming from right as you see the
+arrow. So, the arrows actually come from
+the purchase order. So maybe it's a good
+time to go back here and then come back
+here with the create button. Okay. So
+that that's what I'm going to do. So I'm
+going to go back to purchase order.
+Okay. Okay. Right now it's jumping a
+little bit, but if you have that mental
+picture, then you know where to go. That
+that's kind of uh the thing. Okay. So I
+go back to my purchase order and then I
+go into here and then I can create
+purchase receipt. So that's the only
+thing I need to do. Okay.
+And again, uh it looks the same, right?
+But then you know everything is filled
+in for you. Uh but this time you are
+actually uh dealing with the uh the
+actual goods. Okay. What are you
+accepting? I'm accepting pen for 500
+pieces. And here is where the the
+inventory parts coming in because
+usually you have to inspect your
+products and if you want to reject it's
+up to you and you don't have to accept
+all of it too. Uh you can you can accept
+maybe 400 and then the system will
+remind you later that you still have to
+accept more later. If you say that uh
+the product has defects and they need to
+deliver more then you can certainly
+accept less than 500. If you choose to
+reject here, that mean it's it's uh the
+cost will be uh treated as the expense
+later. Maybe we'll try that later to see
+what happen. But right now, we'll just
+do the happy path, meaning everything's
+perfect. Okay, let's do that. So, keep
+in mind we are we already accept stuff
+into our warehouse and then we record
+this transaction. Okay, I'm going to go
+save and I'm going to submit.
+Okay.
+So, as I was telling you, this one is a
+little special because it involve two
+ledgers. Uh, accounting ledger or
+general ledgers and also stock balance.
+That's why if you say if you click view,
+you're going to see there are two things
+in here. Stock ledger and then the
+accounting ledger. There are two
+ledgers. So, uh let let me just go back
+a little bit. Okay. So usually uh the uh
+the limitation of the accounting
+software is the lack of stock ledger.
+That's what I've seen very often. Okay.
+So uh the your accounting software can
+can can keep track of things that you
+buy. Like if you buy things your stuff
+the number increases. If you sell things
+your stuff decreases. It can do that but
+it doesn't keep them in the ledger. It
+just keep them as like a number. And
+that's the part that makes uh the uh the
+the inventory management kind of lacking
+and that's the part that's kind of
+separate the accounting software from
+the like the ERP system. Okay? Because
+I've seen this many time like if you use
+only accounting software and you want to
+change your stock number your accounting
+software would not allow it because
+there you have to if you want to
+increase something you got to buy it.
+you want to decrease something, you're
+going to sell it. But there's no option
+for you to just I don't know sometime I
+just lose my stock and then it's gone
+somewhere. It doesn't allow me to do
+that. And that's the part that's kind of
+a if you have the the full system with
+the stock ledger, you can do that in in
+a more I guess in a more professional
+way like you you just don't delete
+things like that, but you have another
+document that reconcile your stock
+balance and it goes into your expense in
+a way that you can track where it is
+like what happened things like that.
+Okay, we we'll go through that later if
+you have time. Okay, but let's just take
+care of the accounting ledger first to
+see what happened. Shall we?
+There you go. Okay. As you can see that
+right now it's uh it's the um it's the
+transfer or I guess it's the the play
+between the stock received but not bill.
+So this guy is in the uh liability as I
+was telling you. But that now this is
+stock in hand. This is the assets. Okay.
+So let's go check into our uh charge of
+account real quick to see what happened.
+I'm going to refresh them.
+Okay. And I'm going to go to my uh
+liability. Now my stock is gone. But
+then if I go to my assets, you're going
+to see that my asset has something
+called stock asset. Okay? Because yeah,
+we just received the the products,
+right? So we have assets increased by
+5,000, right? But then the stuff that we
+have in our liability is kind of goes
+down. Does it make sense? that is it is
+it okay if you're doing like this okay
+okay yeah so yes it's a little bit
+complicated and like if I would have to
+do this in my journal entry I would
+certainly make mistakes like this is too
+many things like too many transaction
+going on right again if you were to go
+to the the general ledger one more time
+and I would if I were to delete this
+voucher right here right right now it's
+only filtering the the transaction that
+relevance to this to this document if I
+were to delete it right now. You can see
+that where is why it's not it's not
+refreshing.
+Okay, hold on one more time.
+Wait, nope, it's not doing that. Uh some
+filtering something else or refresh. Ah,
+there you go. Sometime it's just kind of
+stuck here. Just refresh it. You know,
+even just a simple buying thing, right?
+You have about I don't know like this
+many things happening. So uh at some
+point I think stop stop using Excel
+would be a good choice. I mean I'm sure
+you know all of this right? Accounting
+software I will probably do something
+like this. But I guess for me if I have
+to do this myself no way I would not do
+this. Okay. So that's that's the part
+that I think um you know this thing kind
+of uh taking care of. Okay.
+And now once you start buying things
+then maybe your financial statements
+should make more sense. Now you should
+be able to pay someone right cash flow
+should have something non zero your
+trial balance so maybe you can explore
+that right so so from for now uh maybe
+you can help me purchase more things
+right you can certainly go a little bit
+more in detail like new suppliers new
+items or you can do uh you know I don't
+know uh more stuff and just see if uh
+you know the whole flow makes sense okay
+and now I'll go through them one more
+time just to show you uh kind of a recap
+of the the thing, right? But certainly
+we can go through more details like for
+example uh you might want to uh pay the
+supplier multiple times. You can have uh
+multiple uh multiple deliveries. Uh you
+can have returns and things like that.
+We we'll explore them later if we have
+time. Okay. But for now just uh see if
+you uh can go through the purchase cycle
+uh one more time. Okay.
+And I think I have uh I have the Nope.
+Nah, I have this guy right here. So
+maybe another kind of recap of what just
+happened. Okay. Uh one is a P. So as you
+might notice that, you know, there are
+there are four documents that we deal
+with, right? Purchase order, purchase
+invoice, payment entry, and then the
+purchase receipt. But there's only three
+documents in here that affect the uh the
+the the balance in our ledger. Okay. So
+the purchase order is the only one that
+doesn't affects anything. So feel free
+to create purchase order and feel free
+to change it or delete it or anything.
+It would not affect your accounting
+ledger. Okay. But once you get the
+purchase invoice and from now on it's
+actually affecting uh the balance. Okay.
+So I guess just to recap, you know, just
+for uh just to make sure. Okay. So
+purchase invoice will uh create the
+creditor and then the stock received but
+not bill. So it will have you know you
+will get you'll be in depth right but
+then you're supposed to get this thing.
+So this thing is actually in the
+liability uh accounts right. Uh so then
+when you do the payment you actually
+like for me I I imagine it's like moving
+things like but you know you actually
+kind of changing the value but I imagine
+that you're actually moving things from
+your bank account to the creditor to
+kind of switch things off right about to
+kind of nullify it and then when you
+receive your uh your products it's
+almost like you're moving this stuff to
+this here to the stock. I guess that's
+the way that I imagine it as an
+engineer. I try to see the movement of
+the transaction like this. But for you,
+maybe you have another way of looking at
+it. That's fine. As long as makes sense
+to you. Fine. Okay. So, uh feel free to
+try uh more. Okay? And if you have
+anything interesting, then we'll
+discuss. Okay? I'll give you some some
+minutes.
+Okay? So, uh just wrap things up. Okay?
+So, um I'm just going to try something
+uh something new and then see what
+happen cuz to me I I always uh want to
+see if I can make things a little more
+complicated like mimic the real life.
+So, let's say something let's say we buy
+something and then we we reject it. What
+happened? Okay. Uh I I never tried this
+before but maybe kind of fun to look at.
+Okay. Uh so the way that I would do this
+is again I'm going to start with
+purchase order. Okay. So uh purchase
+order. So usually if I remember the name
+I just type it in purchase order and I
+just add new purchase order. Uh and for
+just for kick I just creating new
+suppliers. I I will buy pencil this
+time. It's a pencil factory.
+Okay.
+Again uh and then required by this one
+today. Okay. And here you can do I can
+do another item. So I just say pencil.
+Oh,
+item group. It will be uh products and
+[snorts] and that one. Okay. And I want
+to buy maybe 1,000 pencil. That's cost
+me maybe uh five five bot each. Okay. So
+I pay 5,000 bot, right? Like that.
+Submit.
+Okay. So I maybe the first the the the
+financial part I would just keep it as a
+happy path but I I'm wondering like this
+is new to me. I want to see if I reject
+something what happened to the uh the
+ledger. Maybe kind of interesting to
+see. Okay. So I'm going to So right now
+again if I'm at the purchase order I can
+go anywhere because the purchase order
+is like the uh the master and then you
+can go to the re invoice or you can go
+to the receipt. So you can go anywhere
+you want. Right. So I'm going to go for
+the uh the the invoice first. Okay. So
+I'm going to create purchase invoiced.
+Okay. Again imagine that you got to have
+this original document from your
+supplier first, right? You're not just
+creating this from thin air. Okay. So uh
+again invoice good. Everything's good.
+I'll just save and I'm just submit it.
+Okay. And then you know I haven't paid
+now. I got death right. I got to pay my
+debt. So I'm going to go back. I'm going
+to go the other the other block to the
+payment. So, I'm going to create and
+then payment. Okay. I'm just going to
+keep things simple by doing cash. Okay.
+Uh again, I'm just checking. Okay. I'm
+paying 5,000 B. Okay. And then just save
+and submit. Okay. So, this is a happy
+path. Uh but things not never is going
+to go happy all the time. So maybe if I
+go back to my purchase order and when I
+purchase order.
+Okay.
+And right now you can see that there are
+ones that are completed the other one to
+receive because I already pay but I need
+to track when is the things arrived.
+Right. So I'm going to click here and
+then I'm going to create the purchase
+receipt. Okay. So, so for the receipt
+part, I think I might want to make a
+little bit more challenging. First, I
+want to accept less than what they're
+sending me. So, right now, I'm supposed
+to accept 1,000, but maybe there are
+defects. So, I only accept 900, right?
+What happened here? Okay, 900. I I can
+certainly do that. So, right. So, if I
+hit saved, okay, and I submit, I can
+certainly do that, right? What's going
+to happen is that the system is going to
+know uh first uh accounting what
+happened in the accounting right
+stop uh accounting ledger okay so right
+now instead of you know moving the value
+of 5,000 B right now I'm moving the
+value uh for uh 4500 B right so if I
+look at my uh ledger then I should see
+that I still have to to uh to get more
+stuff like the supplier needs to deliver
+me more, right? And you don't even have
+to do that to know this status because
+if I go back to my purchase order,
+okay,
+this one, you're going to see that I
+still have to received, right? I still
+have to receive more. I'm not done yet,
+right? And another thing that you can do
+is if you want to see like how much how
+much have you received so far, there are
+uh customization that you can do. For
+example, I can always go to this menu
+and there's this thing called list
+setting or this is kind of a more
+detail. Okay. So, I want to customize
+how I see my list. So, it's called list
+setting. And in here, I want to percent
+bill. Okay. Oh, sorry. Uh I want to see
+uh percent view and percent receive. So,
+right now, I think it should be okay if
+I hit save. Okay. Oh, actually it's
+already here. I didn't see it. Sorry.
+See, so right now if I were to look at
+this uh I would see that I haven't
+received you know a little bit more 10
+10 more% right I can certainly do that
+just to check the status right it's
+already there sorry I didn't see it I
+thought I have to uh display it uh
+additional in addition right okay so
+let's let me accept more okay so I'm
+going to go back to my purchase order
+and if I can I can also create more
+purchase receipt yeah and notice this
+behavior because I haven't received I
+miss I'm missing 100, right? The system
+already know that I still need 100. So
+that's why this amount is already uh got
+here automatically. So this is kind of
+nice help me kind of uh uh make less
+mistakes, right? But what happen if I
+reject it? Okay, I can reject things and
+see what happen. So I'm going to reject
+50 of them. Okay,
+50.
+Okay, save.
+Oh, you have to say rejected warehouse.
+Okay, so I have to tell the system where
+would I put the rejected item. Okay, so
+let's do that. Okay, uh this one is
+going to go into the stock inventory
+territory, but hopefully it's not too
+much. Okay, so I have to input where my
+reject warehouse is. Okay. So, uh we'll
+go to this later when we go to the
+inventory module, but you have the
+choice to create your own warehouse or
+you can use the one that's already there
+uh at the beginning. So, I want to
+choose something just random. Uh store
+would be something that I can do. Store
+is like a general warehouse and I hit
+save.
+Oh, okay. I have to accept and reject at
+the different warehouse. So, okay, let's
+do that. Um do finish good. whatever.
+Okay. And submit. Okay. Now I'm
+wondering, okay, where um what's the uh
+what's the ledger going to be? Okay. So
+now it doesn't Oh, it doesn't allow me
+to do this, right? Over limit.
+Ah okay. Okay. Uh what I made mistake is
+that I cannot accept 150. I need to make
+50 and 50 because I need total 100.
+Okay. The system is checking for me that
+the total 100 what what do I want to do
+with it? I want to accept 50 and reject
+50. Okay, that's what it means. So, I'm
+going to save and submit one more time.
+And there you go. Okay. And now I'm
+wondering what's going to happen in my
+uh in my ledger. This is for my own
+curiosity. Okay. Oh, sorry. Sorry. This
+one stock ledger, not the uh I need to
+do accounting ledger.
+H.
+Okay.
+Looks the same, right? 250 it goes for.
+Okay. So the stock so this one's gone
+and then it's go to my it goes to my
+assets again. Okay. So what's going to
+happen is that actually the same thing
+happened because I guess my my rejected
+item is still counted as the asset. So
+that's why I still have the movement of
+250 B. Right? So nothing nothing special
+happened. But actually the things that
+happen in here is more like you are you
+you have warehouse that have your
+accepted item and the rejected item.
+Okay. So that that's fine. Okay. I
+thought I thought that this item will be
+taken care as the expense but I guess
+I'll do that later. Okay. So uh in the
+end this one not not that different from
+what we talked so far. But in terms of
+the uh inventory management, we do have
+uh you know part of them go to the
+normal warehouse, the other one go to
+the rejected warehouse. So there is a
+difference in terms of the inventory
+module. Okay. Okay. So I always learn
+things from just kind of try things like
+this. So uh if you have any question I
+can always try for you. I I like to do
+that. Okay. and and you know like a lot
+of things uh I this thing is very
+complicated in terms of you can you can
+learn this for many years and always new
+things that you don't know about about
+ERP system it's always like that so yeah
+it's a good learning process but but if
+you know it it's quite powerful and you
+you I hope that you can uh start to
+appreciate some of this okay uh I guess
+we don't have we run out of time and
+we'll continue next time right see you
+thanks
+system

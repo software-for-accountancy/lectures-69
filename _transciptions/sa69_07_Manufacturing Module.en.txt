@@ -1,0 +1,754 @@
+Okay. All right. So, uh hopefully you're
+still with me and uh just uh just want
+to just recap uh
+visit lightly in into the manufacturing
+uh module. Okay. So, first thing that I
+want to show you is like manufacturing
+is actually stock. Okay. That that's a
+that's a thing that I want you to keep
+in mind like think about manufacturing.
+So, manufacturing is turning the raw
+materials into product. So it's actually
+the stock stock movement. It's actually
+you are taking the raw material out from
+your warehouse and suddenly the product
+appear into your warehouse. That's
+basically just what manufacturing is and
+okay you you might have some additional
+expense which we can take care of it sim
+similar to how we do it while we're
+transferring stock stuff. So I can even
+perform manufacturing without actually
+touching the manufacturing module with
+the stock uh stock movement. Okay, let
+me show you that. So uh I guess I want
+to show you maybe I I have the the
+factory that do envelopes. Okay. And for
+this I should uh tell show you this uh
+this diagram
+and again uh I don't have diagram with
+me. So I I'll post the link to diagram
+in here later on. Okay, if you want to
+revisit this diagram.
+Okay,
+and this you you've seen this before,
+but uh what I want to show you is this
+guy right here. Okay, so so let's say I
+am the uh envelope factory. I want to
+produce envelopes, right? This is the
+product I want to the envelopes is
+produced from the two type of raw
+materials. So one would be paper and the
+glue. Okay. And let's say just for
+simplicity, I have one paper and then
+two grams of glue that goes into
+envelopes, right? So, in order to do
+manufacturing, uh it's just it's just a
+stock module all over again. So, I'm
+going to go back to stock and I'm going
+to start creating my item. Okay. Again,
+I already have paper because, you know,
+I say it's a raw materials, right? Uh
+so, I'm going to add another one which
+is glue.
+Okay.
+Okay, I want to do okay glue
+001 or something. Okay, just make it a
+little bit more realistic. I don't know.
+And glue. Okay, and I'm going to make
+item groups to be raw materials. Okay,
+that's it. Okay. Uh oh, I and then the
+default unit uh how about grams? Okay.
+[clears throat]
+[snorts]
+All right. I'm going to save. And then
+that's it for my uh for my raw
+materials.
+Okay. And then next up, I want to do my
+product. Again, you have to create
+everything in advance. So, I'm going to
+create new item. And this one's going to
+be envelope.
+Okay. So
+envelope.
+So I've just tried to give it some code.
+That's all envelope. Okay. And my item
+group would be products and the default
+units is going to be you know uh piece
+which is appropriate. Okay.
+Right. So something like that. So right
+now uh I have my raw materials and my
+products ready for uh to go right.
+So the next thing I need to do is I need
+to make sure that I do have my raw
+materials in my warehouse. Okay. So I I
+I already have a lot of paper but I need
+to bring in the glue. Okay. You can do
+two ways. If you want to buy it, then
+you can go through the purchase cycle or
+if you you know you already have it then
+you can use stock entry to put to bring
+the materials in. Okay. So I'll just do
+the letter because it's uh less less
+click. Okay. So I'm going to go for
+stock entry.
+So stock entry is the ultimate things
+for stock movement management. Okay. So
+stock entry we have been doing a lot of
+things in here but I'm going to add in
+another uh receipt
+material receipt right and this one I'm
+going to bring in uh glue to my
+warehouse so I'm going to go to store
+and my item would be glue
+which is uh funny because glue O1 okay
+all right and the units I don't have any
+other units other than the the the grams
+right so I'm going to bring in maybe I
+don't 6,000
+and then uh the rate uh just the cost of
+what this is this is per per unit. Okay.
+So each gram how much does it cost each
+each grams? Uh maybe 0.1
+make sure it's so because my paper cost
+one uh per piece. So this one is uh uh
+0.1 B per grams. Okay. Something like
+that. Just make it you know a little
+more realistic.
+Okay. I hit submit. Okay. And right now
+I already have paper and I have glue in
+my uh in my store. So I'm ready to
+manufacture the envelopes. Okay. And
+again as you can see that in order to do
+this it just stop entry all over again
+because we want to make paper and glue
+disappear and the envelopes appearing in
+our uh warehouse. Right? So it's going
+to be stop entry
+but this time it's going to be repacked
+this one right here. Okay. So the
+concept of re so actually we are abusing
+this concept a little bit. So repack
+means that for example you buy things by
+a box you want to turn it in like pieces
+and you know in sometimes uh you might
+want to separate item SKU like even if
+it's the same item but come in different
+uh container then you you might want to
+have it in different SKU and to turn
+things you know from one SKU to the
+other one you use repad so that that's
+what this document is for. So that's
+what this mode is for. Okay. But we're
+going to abuse it a little bit because
+you can use this for manufacturing too.
+Okay. So I want to say that first things
+is got things that will disappear is
+going to be our raw materials. So that's
+going to be from the store and that's
+going to be
+paper. So paper is going to go it's
+going to be gone. Right? So paper.
+And then another thing that's going to
+be gone is the glue. So I'm going to say
+glue.
+So the thing that's going to be gone is
+going to come from the source warehouse.
+Okay. But the things that's going to
+appear on your product is going to be in
+the target warehouse. So I'm going to
+add another row. Let's say finished good
+maybe. So finished good is probably the
+appropriate uh place to put the the new
+the newly manufactured products in.
+Okay. So that's going to be my envelope.
+Okay. And that's basically the clock the
+crux of manufacturing raw material
+disappearing and you got the product on
+in your warehouse. That's it. Okay. And
+the next is you know uh what about the
+quantity right? So for now I have one
+paper and two grams of glue goes into
+one envelope. So so let let's say just
+uh one paper or maybe that's too many uh
+too too little. So I say 10 and then 20
+right in order to create 10 envelopes
+something like that.
+Okay. So right now it's a lot of manual
+calculation but as you can see that this
+is what happening right. So
+let's check this out. When I hit save,
+okay, when I hit save, you're going to
+see that the price for the envelopes is
+actually get calculated automatically.
+So this is the things that you know uh
+in addition to the quantity that the
+system going to take care, right? It
+also needs to take care of the price. So
+this is a price uh that comes from the
+raw materials because one paper and then
+two grams of glue equates to 1.2 Not too
+bad each, okay? Per units of uh of
+measure.
+Okay, so that's what it is. Okay, let's
+check this out. Like, you know, in the
+manufacturing uh process, there's always
+going to be loss. You're never going to
+produce the same amount that you want.
+So, let's say you make some mistake and
+you only produce eight envelopes. What's
+happening here? I can I can always put
+in eight, right? So, let's see if I do
+eight. What happened? Right? And then I
+hit save again.
+Then you can see that now my price has
+increased. So the things that you have
+to be concerned with manufacturing again
+it's like stock right how many how much
+it's going to how much how how many
+things are changing like the the amount
+this are changing and also what are the
+price or the cost of the things that are
+changing so that you don't break your
+accounting system. Again quite
+complicated right? Yeah.
+So uh so now you can simulate process
+loss too right something like that and
+even so
+even like in the manufacturing there
+usually you know other type of expenses
+like wages electricity and things like
+that we can even include this in here so
+you already did it with the with the
+transfer so let me just make sure that
+this one is more realistic by additional
+cost right I'm going to say that there
+are other things that involved in
+manufacturing
+rather than the raw material cost. And
+this one I'm going just say
+miscellaneous. Okay, just pick any
+expense account and I'll just say wage.
+So I'm hiring some guy to produce 10
+envelop for me. Maybe it cost me I don't
+know 10 B something like that.
+&gt;&gt; Yeah, this is still stock entry. But the
+thing that that but the mode that I'm
+using is called repacked
+this one. So this is the important one.
+square. So I just so but then we we're
+not using this in in uh in the actual uh
+process, okay? Because this one too
+manual like people we're going to you're
+going to make mistakes all the time. So
+we're going to eliminate the a lot of
+manual typing. But I just want you to
+understand that this is actually what's
+going on in the manufacturing uh module
+which is how do we how do we eliminate
+the raw material like how do we get the
+the product into our warehouse and how
+much is it going to be like the cost of
+it. Okay. So so right now I have uh you
+know I'm going to eliminate 10 paper 30
+grams of glue and the stuff that's going
+to appear is the product that's has
+eight pieces. Okay. And it's going to
+cost 150 for that. Okay. Including the
+additional cost which is uh another 10
+uh 10 B for the whole process. Okay. So
+let me submit and see what happened in
+terms of all the cost and everything.
+Okay. I'm going to save and submit.
+All right. So first check the stock
+ledger to see the movement of uh your
+stuff. Okay.
+Okay. And that's your manufacturing for
+you right the stuff goes out raw
+materials and then the stuff coming in
+which is your product right but the
+thing about this is that not only the
+number but the cost of it which is uh
+come from many factor right for example
+if you were to recall uh if I were to
+just consider the raw materials alone
+that will be 1.5 B somewhere around that
+that that number but if I check out the
+actual valuation of your of your
+envelope velop it's actually 2.75
+because that actually includes the
+weight that we just put in into our
+expense. Okay. And that's again your
+manufacturing module like manufacturing
+module essentially just help you do all
+of this without doing a lot of the
+manual typing like this. Okay. But
+essentially this is what they're doing.
+Okay.
+All right. So this is fine right? you
+can do stock but then this is going to
+create too many mistakes. So that's why
+when I go for the kind of like a
+semi-realistic way of dealing with
+manufacturing which which is going to
+include more templates but in the end
+when you do the operation it will be
+more streamline less manual typing.
+Okay. So first we're going to create
+what's called the bill of material. So
+this one's going to going to help me so
+that I don't have to calculate like how
+many how many paper do I need because
+this one's going to be basically the the
+recipe for for for for manufacturing.
+Okay. So we're going to go to our
+manufacturing module at last. Okay. And
+that's going to be BOM. So build off
+materials. Okay. So this this term is
+very common when you do deal with the
+factory stuff. Okay. All right. So I'm
+going to add the bomb boom
+and the item that I want is going to be
+envelopes. Okay. So envelope.
+Okay. And again uh so you can specify
+you know how much uh what what are the
+raw materials that you need to uh
+produce this many pieces of your
+envelopes. Okay. So right now I'm going
+say that if I want one envelopes I want
+to I need to have the raw materials as
+follow. So paper.
+Okay. So that's going to be one paper,
+right? That's s uh you can add it it to
+suit your needs. Okay. And then I'm
+going to add another row which is glue.
+And that's going to be uh oh sorry glue.
+Okay. And that's going to be 2 g. So so
+take a notice that the number has to be
+corresponding to the unit that you
+specify here. Although there's nothing
+for you to to do this, right? For paper,
+we have many units to available. So feel
+free to to choose the one that makes
+sense to you. But I'm going to shoot
+pieces for now. Okay? And again, the the
+system also estimate the price for you.
+Okay? So I already have the rates, but
+this number can change. Okay? Depending
+on your current stock price, the stock
+uh cost. So this one just for right now
+this is how much it cost but later on
+you can always update this number.
+There's a button for you to update the
+bomb price for uh if you if you're
+curious later. Okay. So uh this is the
+most basic thing you need. Although uh
+this one can go in depth in terms of
+operation. Uh if you need to have
+operation that have some certain expense
+to it you can certainly do so. But I'm
+just going to keep that for now because
+it's uh quite a lot uh uh right now.
+Let's just do save and submit. Okay.
+Okay. So with this bomb, it will help me
+calculate how much raw materials I need
+when I want to produce you know this
+many products. Okay. So that's eliminate
+the first thing I need to do like my
+calculation which is can which I can
+make mistakes on. Right. Okay. So the
+next stop is to do this. Okay. So before
+you even attempt to produce something uh
+it's typically nice uh it's typically
+recommend to create work order. You can
+think about work order in the same way
+as when you uh when you want to buy
+something you you create purchase order.
+When you want to sell something you
+create sales order like that. Like this
+order document doesn't do anything to
+the ledger but it help you track the
+status of whatever you're trying to do.
+So similar thing work order will help
+you track the status of your
+manufacturing. It doesn't really affect
+your stock ledger or accounting ledger
+at all but typically uh it it's
+recommended to create work order. Okay.
+So from boom we can create work order to
+produce something. Okay. Let's do just
+that shall we? So I'm going to go to
+bomb. Okay. Right. And I can create work
+order. Okay. Again, you can you can even
+create work order first and use the
+corresponding bomb later if you want.
+But right now, I'm going to create work
+order from view of material. And it's
+going to ask me like how many envelopes
+do I need to produce. So let's say 20.
+Okay. And then create.
+Okay. And now it's going to jump into
+another document called work order.
+Again, this one helps me organize, you
+know, my plan basically. So, it's just
+saying that I want to produce 20 pieces
+of envelopes. And for this, what do I
+need? Right? You just scroll down to see
+this one is being calculated right away.
+Right? I need this many uh this much raw
+material. Okay? So, that's that's good,
+right? I don't want to do math while I'm
+taking care of my a lot of things,
+right? Okay.
+And uh during the process uh
+manufacturing process you can also uh
+monitor this table to see the status of
+your raw materials. Okay. And also you
+can uh go into another tab connection
+tab to monitor how much things are being
+produced. Okay. Something like that. So
+along that line it helps you uh monitor
+your the status of your particular order
+uh more easily. Okay. So, I'm going to
+save. Okay.
+Oh, again this one. Okay. So, right now
+uh the system asked me to uh specify the
+work in progress. So, again, as I
+mentioning, right, uh it's typically uh
+uh I guess it's typically done when
+before you start manufacturing, you're
+going to move your raw material from the
+I guess the permanent place to kind of
+like the temporary warehouse called work
+in progress. And we just happen to have
+that particular name. So let's use them.
+Okay. This one work in progress. Okay.
+And maybe uh maybe we'll just specify
+another one which is the target
+warehouse. So this is where our products
+will will be placed at. So typically
+people use finished good as the target
+warehouse after manufacturing and then
+they'll transfer it to the more
+permanent place later. Okay. And that's
+about it that you need to do. So, I'm
+going to hit save and submit. Okay,
+there you go. Right. And see, the nice
+thing about work order is that it gives
+you kind of like the bird eye view of
+the status. Like here, it's not started.
+So, it's good for the uh manager to see,
+oh, this one's not started. This one
+started and things like that, right?
+So, let's start it. Okay. And if I go
+back here, you're gonna see that the
+work order from the work order itself,
+you can issue the start, the finish, and
+the return. Okay? And this you can see
+that what it's doing is actually going
+to create the stock entry. Again,
+manufacturing is just the stock
+management, right? It's going to create
+three type of stock entry with different
+mode. That's all it's doing. Okay? So
+the first thing is once you hit start
+it's going to do stock entry but with
+the type called manu material transfer
+from manufacturer. So it's as if you
+were to bring the uh the raw material
+from the permanent place to the
+temporary place and that's the signal
+for the start of manufacturing. Okay. So
+that that's how it's done. I'm actually
+curious to see what the other software
+is doing. Like this one I'm not sure.
+I'm not I haven't seen the other
+software yet. So if this one uh comes up
+then I'll uh I'll pay more attention.
+Okay. But for ERP next uh at least the
+start of the production is when the
+material the raw material is transferred
+to the to that work in progress
+warehouse. Okay. So I'm going to hit
+start and then so so right now just
+start the whole thing. Okay. 20. Okay.
+So I'm going to I'm going to this round
+I'm going to do 20 envelopes. So I'm
+going to click uh create
+and right away you will be transport
+into stock entry once again
+everything stop okay and then this one
+the type is going to be material
+transfer from manufacturer okay so once
+you submit this document that's the
+start of your production okay and again
+what are we transferring scroll down
+this is going to be your raw materials
+right you're going to transfer paper and
+glue from store to work in progress.
+Okay. So maybe I mean uh what I've seen
+from the the factory that I visit that
+use ERP neck is that they do this. So
+the production manager uh uh uh save
+this document like this. They hit save.
+Okay. And then once the the staff uh
+complete the the the transferring
+process, so they actually like bring the
+stuff into the the warehouse, they come
+in here and they hit submit. So that's
+the operation that I saw, the actual one
+that I saw. So yeah, so once you're done
+transferring, you hit submit like this.
+Okay. And that's the start of your
+production. Okay. So, if I were to go
+back to my work order, uh, and this is
+might be a good place to to have two
+tabs open because I I can keep track of
+my work order. Okay. So, I'm going to go
+to manufacturing and I'm going to go to
+work order
+and see right now it say in process.
+Okay. So, once you transfer your
+material, then that's the start of your
+uh manufacturer. Okay. Manufacturing.
+And again, I can see a couple things in
+here. For example, I can go down to the
+table and I can see that right now it's
+already being transferred. So this one
+is updated. Okay. So I want 20 and the
+20 amount is transfer for example. Okay.
+And another thing is connection here.
+You're going to see that I'm about to
+produce 20. So the yellow bar means
+things that I'm about to produce and the
+green bar is the thing that I already
+produced. Okay. So another thing that
+you can keep track on. All right. Okay.
+So the next step is you go ahead and do
+your production. Okay. Actually ERP next
+doesn't care what happened um during
+your production but ERP next care at the
+process where you're done. So when
+you're done you tell the system that
+you're done. Okay. And once you're done
+another again we're going to go back to
+stock entry again. This is just a stop
+movement all over again. Right. So I'm
+going to go back to my work order and
+this is the trick that I find quite uh
+quite convenient. So so right now you're
+in you know documents uh material stock
+entry documents right you want to go
+back to work order usually you have to
+go through maybe the search bar here you
+know but the quickest way that I found
+is you're going to have this link over
+here in your stock entry which is work
+order. So if you click here then you get
+transport back to the work order right
+away. So I found this link particularly
+useful for navigation. So I click here
+and I jump back into work order. Okay.
+And I can and then can now hit finish.
+Okay. So the ERP only care about when
+you start and when you finish during the
+process uh it doesn't care for now
+because right now you haven't told them
+what process you're doing, right? So it
+doesn't really care, you know. So I'm
+going to finish. Okay. And this one I'm
+saying that, you know, I'm gonna finish
+what I just uh what I uh promised for.
+Okay, so I'm gonna finish this one 20.
+So I create
+and again I jump back into another stock
+entry all over again, right? Same thing,
+same document but different mode. So
+this mode is called manufacture. Okay.
+And if you scroll down, you're going to
+see something that looks pretty
+familiar, which is this one looks like
+repack that we did before, right? Stuff
+that are going out and stuff that are
+going in, right? With the quantity and
+the and the cost of it. But notice that
+I don't have to type anything like
+everything. Type it in for me. That's
+the beauty of it, right? We don't want
+to make mistakes. But this is
+essentially repack document that we did
+uh during the first uh the first round,
+right?
+And again nothing preventing me from
+modifying this. For example, if I if I
+want to add additional cost, I can do
+that too right here. If I have anything
+else, right? If I have some loss in my
+process, I can say I don't have 20, I
+have 19, I can modify it here too. And
+then the price or the cost of my product
+will be adjusted accordingly. So this is
+just kind of like a template for you to
+help you get to the up to speed faster.
+But you have the power or flexibility to
+change any of this too. You can you can
+although for the first for the first
+pass I'm going just let it go so that
+you can see the happy path. Okay. So I'm
+going to hit save and submit.
+Okay. So if I were to submit this one
+then I go back to my work order and I
+refresh it then you will see that it's
+done. So all green right done. And if I
+go back to my production item and
+inspect my table, you can see that right
+now I have consumed all my uh all my raw
+materials. Okay. And again, if you don't
+consume all, then you have to return it.
+So that's another another task that you
+can do to so that's another one that um
+I have in here. So if you were to if you
+if you have something else left, you
+have raw material ref, then you can also
+return it. It's going to create another
+stock entry. Okay. So, let me let me
+show you just this part before we go.
+Okay. So, what happen if we don't
+consume everything, right? So, let's do
+that.
+Okay. So, I'm going to create another
+work order. So, I'm going to go to bomb
+again. Actually, let me show you this.
+I'm going to start from work order,
+which is more I think more common. So,
+uh right now I have one work order
+that's finished, right? I'm going to do
+another one. And this one I want to
+produce envelope once again. Envelope.
+Okay. And now it's going to bring me uh
+bring select my bomb right away because
+I only have one. Okay. So the default
+one and I'm going to produce maybe 30
+this time. Okay. And I have to select my
+work in progress warehouse. And also I
+think I should do target. Okay. And
+right now it tells me that I need uh
+this much raw materials. Okay, I can do
+that. Hit save and submit.
+Right. So, first first done. Okay. Uh
+next thing I'm going to hit start. So,
+this one is going to transport me again.
+I'm here right now. I'm at this work
+order right here. But I'm going to hit
+start to go to stock entry. Okay. So, I
+hit start and I'm going to produce 30.
+Okay. But here's the thing. I mean, you
+decide, you know, what's happening in
+reality, right? This is just a
+suggestion based on the bomb, right? So
+if I were to look at my stock entry and
+this one is called material transfer
+from manufacturer, I can always do this.
+Let's say that um oh let's say maybe I
+should I should transfer everything,
+right? So let's say the for the transfer
+I transfer 30 and 60. So I hit save,
+right? And submit.
+Okay, that's totally fine. Okay, next
+up, I'm going to come back to work order
+and hit finish to create the
+manufacturing uh documents. So, I go
+back to my work order. Sorry, this is a
+bit fast, but I'm running out of time.
+Sorry, I know this is fast, but I just
+want to show you that return part so it
+looks fast. Okay, so I'm going to say
+finish, right? And then I'm going to say
+this this part is for the the 30 pieces
+that I promised for. Okay, and here's
+the thing. This is the part where I
+where where like the the the con the the
+consumption part happening here. So the
+from the bomb I have to use this many uh
+raw materials right but I don't have to
+use all of them if in reality I only use
+25
+that's that's my that that's something
+that I they have to tell the system
+right that's something that has that
+happening. Okay so let's say I have 25
+paper right here. So I can hit save,
+right? And submit.
+I can do that. No problem. Right. If I
+go back to my work order, you can see
+that now it's uh
+right here. Now my uh my table has some
+information on it where I transfer 30
+but I consume 25. So I still have five
+paper left in my work in progress
+warehouse. Right? So, uh, what's usually
+happens, you have to return it back to
+the permanent storage. Okay. So, I'm
+going to hit another button called
+return. So, this button is only
+available when you you haven't consume
+all of your raw materials. So, I'm going
+to hit return components.
+And again, where did I got jumped into?
+Another stock entry. Again, it's always
+stock entry today, right? And this one
+it's uh it's again material transfer
+from manufacturer but it's actually
+reverse because I'm transferring things
+back. So from work in progress back into
+store with the quantity five. So notice
+that I don't have to type anything like
+everything's pretty much calculate for
+you unless you are changing the number
+like everything's going to kind of
+follow this p this pattern all the time.
+Okay. So it's pretty convenient that
+way. So hit save and submit.
+And now I'm done. Okay. So in in in the
+end, right, you're going to have a lot
+of transaction, right? If I go to my
+stock entry, right now it's going to get
+quite crazy. Let me show you this.
+Sorry. Uh stock ledger, sorry. Stock
+ledger.
+Okay. So what have we we what have we
+done so far today? Just today alone like
+this much, right? I just say like uh
+today is 20
+25th, right? No. Uh December this one.
+Yeah. So think about this. This is
+actually what happened today like since
+the beginning of the class. So that's
+quite a lot, right? So again, you know,
+when you do stock management, if you
+want to do it for real, that's a lot of
+things you need to take care of like all
+the all the movement, you know, all the
+price, the cost, the FIFO thing, and
+then units and things like that. So
+that's why you know when you when you
+when you use accounting software they
+don't have this feature because it's too
+much like when when the accounting
+software want to do stock there usually
+too many feature that they just cut it
+away because it's going to involve too
+many thing at anyway and that's the job
+for ERP like this is where ERP shines if
+you need this type of flexibility this
+is good okay
+this is quite an intense uh sessions I
+No. Okay. So, good job for staying with
+me. All right. Um anyway, uh I think
+this is good for now. If you want to do
+like light manufacturing, this is
+perfectly uh should be you should be
+that you should be okay with this uh
+type of process. Okay. And if you want
+anything more in depth, let me know uh
+uh next uh outside. Okay.

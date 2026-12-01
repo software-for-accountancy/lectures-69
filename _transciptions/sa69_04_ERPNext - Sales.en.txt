@@ -1,0 +1,3183 @@
+Good afternoon everyone. So welcome to
+another session for uh software for
+accountancy and uh you are with me. I am
+Nick Ran and we are diving in ERP next
+because uh I think that's uh open source
+ERP software that you can use for free.
+Although as I mentioned last time you
+know ERP software is usually pretty good
+you know all across but you know when
+when you pay for for for the license
+usually you pay for maintainability
+stability and things like that but as
+you will see you know toward the our
+time here that ERP next is you know even
+if it's free it's pretty uh featurerich
+and there's a lot of things that you can
+uh explore and and feel free to ask me
+if you want me to explore into something
+that pertain to your uh expertise you
+know because I'm uh I I want to know you
+know what what you are interested in in
+terms of the uh business sides or
+accounting side okay I'm from
+engineering side okay so today we're
+going to continue on the sales and
+purchase uh module okay last time we uh
+we did account uh a little bit of
+accounting module and then the purchase
+module uh and we uh go through this
+process right uh the process of purchase
+things but and usually you purchase
+thing from the supplier you purchase in
+bulk now this is not retail okay and it
+starts from the purchase order so as you
+can see from the the blue text that's
+the name of the documents in ERP next
+okay so the purchase order is almost
+like a deal okay it doesn't affect your
+accounting ledger yet but what happen
+next is going to affect your ledger ers
+uh starting from the I would say
+financial side would be to create the
+purchase invoice and then that affects
+your liability because you are liable to
+pay your supplier. Okay. And once you
+are liable to pay then you have to pay
+to actually make that payment and money
+going out from your asset and that is
+payment payment entry. Okay. But then
+you need to take care of receiving you
+know your uh your products your goods
+right and uh the re the the purchase
+receipt is uh doing that and purchase
+receipts is also going to uh reflect
+your assets too because once you receive
+your product the products become your
+assets but then the uh um I guess the
+the movement between the balance it
+coming from the liability side to the
+asset side with the account that come
+from material purchase but not bill
+which is uh something that we that I
+mentioned that you know it's a it's a
+it's like a buffer account that you can
+use to uh make the uh the double entry
+works for the uh for the material uh
+cost site. Okay. And today we're going
+to do the sales uh flow because once you
+purchase your goods into your inventory
+then you want to sell it. You want to
+make profit, right? and and you want to
+you want to sell for profit too. Okay,
+so let's let's do that. And you're going
+to notice that the sales uh cycle is
+pretty much the same uh very similar
+except that some of the uh uh directions
+are reversed, right? The money actually
+going out from you and you become the uh
+the creditor instead of the detor and
+things like that. Wait, you are Yeah. So
+you you have you have you uh somebody
+owe you money instead of you owing
+somebody money and things like that.
+Okay. So let me uh just go to the sale
+module. Okay. And again this picture is
+very similar. Okay. I just change a
+couple words and some direction. That's
+it. Okay. So we're going to start from
+making a deal. So this time you are
+offering your customer uh some uh the uh
+the price and the product. Okay. And and
+again if uh for the for the actual uh
+processes there are usually a quotation
+that happen on the left of the sales
+order. Okay. And usually the quotation
+is done by the uh the sales team and
+then once the tail sales team confirm
+the quotation then maybe the accountant
+or the sales again maybe the uh the
+sales department uh issue this sales
+order. Okay. So I I start with the sales
+order because it's shorten the the flows
+a little bit. Again this one is a deal
+meaning that it does not affect your
+ledgers or anything and you can cancel
+or update without affecting your your
+account or balances. Okay. And again
+once you make a deal then there are two
+ways uh the two path which is the
+financial parts. Uh the first one you're
+going to send your uh customer the
+invoice meaning that they have to pay
+you. So they become your um I guess uh
+depth right there's debtors so somebody
+who needs to pay you right and once uh
+they they got the sales invoice and they
+need to pay you and then once they pay
+you the money then you can locked in
+with the payment entry okay but the
+direction is kind of reversed now. Okay.
+And then uh once you uh I mean once they
+pay you then you need to deliver the
+goods and then uh that uh that document
+is called delivery note. Uh the the term
+it's a bit uh uh I guess strange uh for
+me it's I use it a lot. So I'm familiar
+with this but delivery note is the
+delivery uh I guess delivery documents.
+Okay. And again this one is going to
+affect your inventory and also the
+affect your assets too. Okay. We we'll
+go through uh this thing one by one,
+shall we? All right. So, if I go to my
+uh system, maybe the first thing is to
+check out, you know, what items we have
+at the moment cuz then if we don't have
+any items, then we cannot sell it,
+right? Okay. So, I'm going to go to my
+stock. Okay. Let's just just check our
+inventory first. Okay. As you can see
+right away that I have something in my
+uh in my warehouse because it has some
+value like I have stock values, right?
+And uh I guess the the we'll go through
+the stock module later on but right now
+I'm going to go for stock summary.
+Okay, stock summary will give you a
+quick glance over your uh stock um
+situations. Okay, so right now I have a
+pen and pencil in my uh warehouse. I
+have 500 pens and I have uh 950 pencil.
+Okay, so maybe I can sell that. Okay,
+you probably have something. If you
+don't have anything, you probably need
+to buy it because then I mean if you're
+selling something you don't have it I
+mean it works for the financial side but
+when you want to deliver the system will
+not allow you to uh submit that document
+because there's nothing in your
+warehouse. Okay. So another thing that
+we can check is, you know, how much does
+our stuff cost, right? Because we want
+to sell for profit, right? We don't want
+to sell for loss. So let's check it out.
+And ERP is especially good for that.
+Okay. Another thing I want you to go to
+is called the stock balance. Okay. So
+I'm going to go my to my stock. And then
+if there's a stock balance in here,
+right here, stock balance.
+Okay. So maybe I'll make it a little bit
+uh bigger. Okay. Stock balance uh stock
+balance is the report. So you need to
+generate new reports because it needs to
+calculate a lot of transaction. Okay.
+And right away if I calculate this I
+will see that I have uh I have three
+things. Actually I only have two things
+but my pencil is actually in a different
+warehouse. That's why it's uh separate
+into two rows. You might see something
+different from me but it's uh separate
+by the products and the location
+basically. Okay. And each location and
+products you can look into your uh the
+cost of it by going to valuation. So
+it's uh it's kind of truncated like this
+but the valuation is the the the the
+cost of your stock including everything
+that has been going on including you
+your uh your purchase from I don't know
+how many times with different prices it
+averages out if you have expenses and
+things like that everything goes into
+your valuation so essentially this is
+from the asset account so if you want to
+sh I mean if you input everything
+correctly you can be pretty pretty sure
+that you know this is something that you
+want to uh I mean I guess you can adjust
+your sales price accordingly right you
+want to sales for profit okay and maybe
+later on you know next time you go on
+stock module I'll show you that you know
+like if you have operation within your
+warehouse like moving things if it cost
+money then your valuation is going to
+start increasing like if you adding
+things uh adding your expense into the
+product you know and things like that
+you'll see that uh next time Okay. But
+right now, if I want to sell my pen, for
+example, or my the valuation right now
+is 10 bot. So, I want to sell more than
+10 bots. Okay. All right. So, let's go
+to uh sales cycle. We're going to go to
+uh selling and we're going to go to
+sales order. Okay. Again, you can type
+it if you want. You can type it in the
+search bar. It's also works the same
+way. Okay. So, right now it's empty. So,
+let's add the new order. Okay. So again
+you have to kind of uh visualize the
+fact that you already deal with the
+customer. So the master data need to be
+present right. So right now if I click
+at the customer I have no customer but
+you know in in reality you need to
+create that customer in your system
+first. Uh but you know you can go ahead
+and create it from from this uh from
+this interface too. So that's uh quite
+convenient. Okay. So, I'm going to say
+customer one or maybe I'll say I don't
+know uh yeah a brand pen uh pen customer
+one
+okay something like that right uh you
+can choose whether these are company and
+that that doesn't affect anything okay
+just choose particular uh then okay
+right so I got the customer so I uh
+delivery you can put it in here uh if
+you want uh this to be the default
+delivery date or you can put it in below
+uh if you want if you have a separate
+one for each product. I just choose
+today. Doesn't really matter. Okay. And
+we're going to skip down until the
+items. Okay. And this is where you'll
+specify the item you want to sell. So
+I'm do pen. Okay. And again uh I can the
+delivery date is already filled in uh
+automatically from the above
+specification. uh the quantity I
+actually I don't remember how how much I
+have. Oh, maybe like 950. I'll just fill
+100. Okay. And again, the rate. So, make
+sure that the rate is more than the the
+cost of your goods. Okay. So, uh I think
+I remember 10 B. So, I'm going to do 20.
+Okay. Something like that. Okay. You
+want to make profit, right? So, let's do
+that. Okay.
+And uh if you have multiple items uh you
+want you want to sell, go ahead and add
+uh multiple rows. Okay.
+Uh I'm just going to keep it like this.
+Okay.
+Uh usually if you see the red dots that
+means uh you have problem with your
+stock. So let me go check my stock real
+quick. So the system is kind of smart
+enough to check whether you have enough
+stuff or not. So I if I see red dots
+like this, maybe I'll check my stock to
+see if I uh remember the wrong
+information. So I'll go for stock
+summary.
+Just want to check whether I have it
+correctly or not. Right. So I have my
+pen. Okay. So 500. So that seems okay.
+So I'm not sure why it's uh it's a red
+dot right here. We'll see. We'll see.
+I'm not sure. But usually if it's red
+dot then that mean you don't have enough
+stock. But I do have enough stock unless
+I have I specify the wrong uh warehouse.
+Let me check. So I can uh
+so right now if I look into the detail
+of each item. So it's getting things
+from the store. So seems okay. Okay. So
+I'm just going to keep going because
+right now it's only the sales order. So
+it doesn't affect my balance or
+anything. So I'm going to get save and
+then I'm going to submit. Okay, like
+that. Okay, again once you uh generate
+this uh I mean once you submit this
+document, you can always print it out,
+right? For example, you print it like
+this, save it, send it to your customer
+and so that they can uh they know your
+agreements. Okay, I'll just I want to do
+this step. Okay, I was just going to go
+back.
+Okay, how do I go back? So go back to
+sales order. Okay. So, if I go to if I
+see my sales order right now, it's the
+deliver and bill again to uh two flows,
+right? So, I'm going to go for the one
+above first. Okay. So, I'm going to
+create something called sales invoice.
+Okay. Let's do just that. Okay. Uh the
+best way that I recommend is to go to
+your sales order that you want to
+generate the sales invoice from. Okay.
+And then you can create sales invoice
+like this.
+And this way your uh your the
+information will be populated
+automatically
+like this.
+Okay. So the pen customers okay and then
+uh there's a pins in here. Okay.
+Everything's good. All right. Usually if
+you don't change anything uh in the
+sales order then you should be able to
+save and then just submit it.
+Okay. All right. So maybe this is a good
+time for us to see you know what
+happened in terms of your accounting.
+Right. So in any document if there's
+something that affects your balance you
+can always view the accounting ledger.
+Check to see what it's doing. Okay. For
+a good exercise. Right. So right now uh
+it's creating uh the entry for depth and
+cells. Okay. So depth is your asset. So
+if if you have somebody owing you money,
+that's another asset. Okay? But then the
+sale is the income account. Okay? So as
+you probably know that when you have
+income, it goes on the credit sides,
+right? But then that means that that
+amount go on the debit side in the asset
+categories. Okay? So this one uh makes
+sense to me probably to you too, right?
+You guys are the expert. Okay. Okay. So,
+that's good. So, we're going to go back.
+Okay. And now we are done with this
+part, right? We have assets, but then we
+need to collect that money, right? So,
+uh so you go ahead and collect that
+money. Okay? The software will not do
+this for you, but once you collect the
+money, then you can uh you can log that
+into the system. Okay? Again, the best
+way is to just go from the sale invoice.
+If you see the arrow right this one and
+then generate the payment entry. Okay.
+So I'm going to go to sell invoice and
+create the payment uh it's called it's
+just called payments in here but the
+name of the document is called payment
+entry. Okay.
+All right. And again this one is very is
+similar to the purchase cycle except
+that now the type is now received. Okay.
+If you if you track from last if you
+were to recall from last time you know
+uh the payment is it's going to be pay
+okay so that's that's when I mentioned
+you know the the direction is reverse
+what
+oh how to go to payment entry okay I'm
+going to so usually I I I start from
+this flow so if you want to go from
+payment entry you go from the sale
+invoice of your choice okay how do you
+how do you go from sale invoice Maybe
+you can go from sales order. So maybe
+you can kind of link like this or if you
+know uh the the particular name you can
+type it in. Okay. So uh first way I'm
+going to go from sale invoice. Let me
+show you this.
+Okay. Uh I'm going to go to my sale
+invoice. Right now I I only have one so
+it's easy. So normally if you if you
+have a lot in here it's more difficult
+to find. Right now it's very easy. So
+I'm going just say this is my invoice.
+So the uh the middle box right I'm I'm
+going to create payment like this.
+Okay like that. And usually if you do
+this uh the you don't have to fill in
+for example this one automatically
+figure out to be received. You can
+receive the money and also you know the
+customer and also the invoice and then
+the amount is automatically filled in
+for you. Okay. So that's probably the
+best way to do. Okay. And you should
+check, you know, just make sure that,
+you know, this is what they actually
+pays you 2,000 BT for me. Okay. And uh
+again, uh the mode of payment uh maybe
+today we'll do we'll we'll we'll we'll
+configure this one uh a little bit uh
+you know further. But right now just
+keep it cash because we haven't set up
+the account for the other mode of
+payment yet. So it's the system going to
+yell at you. So let's do this. But we'll
+we'll configure that uh in in a in a
+short while. Okay. So saved and submit
+like that. Okay. Again you know we
+should check you know what happened in
+the account right. So right now you can
+look at the ledger. See if it makes
+sense. Okay. So right now it's uh I
+guess for me I viewed it as a transfer
+of money I guess. So it goes from depth
+to the catch. So both of them are
+assets. Okay. But it's just a different
+types of assets, right? So again, you
+just move your I guess your uh credits,
+right, into the the actual cash. Okay,
+that that's all it's doing. Okay, so
+hopefully that makes sense. The just
+just moving the asset things around,
+changing from depth into changing from
+credits into uh into the actual cash.
+Okay. So that's the uh that's called the
+I guess the the money side. Okay. And
+next stop, you know, you have to you
+have to actually deliver your goods,
+right? So let's do that. Okay. Again, uh
+if you want to go want to create the
+delivery note, which is the uh the blue
+this term right here, actual name of the
+document, I guess for me, I would go
+back to sales order because that's when
+the uh everything's kind of originates
+from. Okay. So, I'm going to go back to
+my sales order.
+Sales order.
+Okay. Like this. And again, as you see
+the status, it says to deliver. So yeah,
+let's do just that. Okay,
+again here I'm kind I can create uh
+delivery note like this.
+Okay, let me just click that.
+Okay, and if you go from sales order uh
+you don't need to change anything much
+right now. You you know the only thing
+you need to change is that are you
+actually delivering 100 or not, right?
+Sometime you may do it you know more
+than one time. So if you do it less than
+100 for me then the sales order will
+know that you do not you know deliver
+everything something like that. So you
+need to make sure that that's actually
+the the amount that leave your
+warehouse. Okay. Okay. So I'm going to
+hit save and then submit. Okay.
+And now I'm done with the uh I would say
+the the simplest uh sales uh sales uh
+flow because this is how this is what I
+call the happy path. Okay. Because this
+you know everything's perfect. Okay. All
+right. But before we go further let's
+look at what happened in our system
+behind the scene because you know when
+you deliver goods there are two things
+happening. So there are things that
+happen in your uh account ledger. So I'm
+going to view accounting ledger first.
+Okay.
+Like that. Okay. So let's see if that
+makes sense. Okay. First uh there is a
+movement between stocks in hand and cost
+of goods sold. Okay. If I remember
+correctly, the uh the stock in hand is
+the assets because you have assets in
+your warehouse, right? And once you
+deliver it out, it needs to go down. So
+it goes for the credit side right but
+then the uh the other one cost of goods
+sold is the direct expense okay because
+that's the expense right and that again
+if you have expense then that you know
+come from the the cost of your stock
+okay so it goes from asset into expense
+that's how it works okay
+but that is not the only thing that
+happened you Oh, because this is the
+accounting ledger. But you will soon uh
+visit this one very often next time
+because another thing that this one
+affects is called stock ledger. Okay,
+because I I as I was mentioning last
+time, right, ERP uh actually hold two
+type of ledgers. One is stock ledger,
+the other one is accounting ledger. And
+both of them allow you know uh high
+flexibility in uh in managing your money
+and your stuff that that's that's the uh
+that's the part. So it's more
+complicated than just the regular
+accounting software because because of
+that. Okay. So let's check what it is.
+Okay. Stock ledger.
+You know stock ledger it's just a
+movement of stuff in your warehouse.
+Right. So when you deliver something
+it you know it has negative you know it
+the shen is negative as you might see
+from me is uh minus 100 because you know
+100 pens leave my warehouse
+very very uh I guess very
+straightforward but once you start to
+combine this thing together between
+accounting ledger and stock ledger uh
+it's it can get quite pretty complicated
+uh as you will see in the manufacturing
+for example That's when things are
+coming out and go quite a lot. Okay. But
+for now, it's very simple, right? Just
+100 things leave my warehouse. So that's
+my stock ledger. Okay. And again, if you
+if you want to see your system uh as a
+whole, you can also delete uh this part.
+So right now, this part is specific to
+this uh delivery note. But if I were to
+delete this option or filter,
+then you can see why this is not doing.
+Oh, because it's this day. So maybe I'll
+just move it back uh just two weeks ago.
+Okay, as you can see that from last time
+because I just changed the date into uh
+two weeks ago to today. So that's why I
+see everything. You can see that you
+know the the act of buying things when
+when you receiving things using the
+purchase receipt the stock the stock
+balance or I would say the stock ledger
+you know also get the entry because
+these are the things that coming into my
+warehouse and when you deliver things
+then you have the things that leave your
+warehouse. Okay. Uh you know the number
+is one thing that you know the system
+keep track of. The other thing that the
+system keep tracks of is this guy right
+here the valuation too. Okay, valuation
+rate. Okay.
+uh you know if you if you go a little
+bit into the uh the inventory management
+you're going to see that if things are
+coming in uh the valuation is the price
+that you pay but when things are going
+out it's actually the cost of it but
+then you have to uh I guess determine
+from uh many uh from various option for
+example you you are you going to do uh
+first in first out or first in last out
+or expiry first and that's option is
+going to determine which valuation of
+which goods go out first and right now
+it's doing it is called first in first
+out uh people usually call it fo okay so
+uh if you buy things in different price
+the the price that happened first will
+go out first so that valuation when it
+goes out it's actually matter okay so
+there there are a little bit of uh kind
+of like the way that people configure
+all of this in detail. It's called stock
+management. Okay. Did you guys learn
+about this like FIFO and things like
+that? Okay. So, I don't want if you know
+that's good. Okay. Maybe you can uh help
+me check because every time when I do
+the system, I try to double check
+whether it makes sense or not. So, you
+can kind of detect something like this.
+Okay.
+All right. Okay.
+Okay. So uh in summary so I want to uh
+get a mental picture of what's uh what's
+happening here. Okay. So this is uh this
+is this is what I visualize as the
+movement of balance. Okay. So I have a
+asset category. So this is the account
+right uh and then I have expense and I
+have the income. So when you go through
+the sales cycle you're going to affect
+the account in different categories.
+Okay. So first uh it's gonna happen when
+you create the sales invoice. Okay. So
+right now let's say I uh I charge my
+customer 20 B. Okay. So when I create
+the sales invoice then that's going to
+be uh the entry is going to go to sales
+and depth. Okay. So the sale is the
+income. Okay. When the income got credit
+that means you got income and then the
+depth increases you got you know
+somebody need to pay you. Okay, that's
+sale invoice and then when you make
+payment uh the payment it just transfer
+of the same the asset into a different
+type of asset. So it go from your depth
+into your money. So uh as what I just
+did is called the cash but it can be
+anything can be bank account it can be
+anything but again you transfer uh the I
+guess the balance between different type
+of assets. Okay. Uh and then the next
+thing that we did is the delivery note.
+So delivery note is to move your stock
+which is the asset going into the
+expense. Okay. So that's the movement of
+things and hopefully if you sell things
+that are more than your cost then you
+get profit right? So hopefully that's
+the case right? Okay.
+Okay. So why don't we uh just uh create
+more sales uh for you so maybe you can
+create uh start selling more things okay
+just to get get just uh more practice
+okay before I uh move on okay so just
+you know go through the sales cycle one
+more time uh on your own to see if uh
+you can reproduce the what I just told
+you okay and feel free to experiment
+okay and that's the best way to learn
+okay just try try different things like
+site if it's like this does it and
+things like that. That will be the best
+way to go. Okay. So, I'll give you a
+couple minutes to uh try on your own.
+Okay. So, let me uh maybe show you a uh
+some of the deviations that could occur
+during the sales cycle because nobody
+definitely not every you know not every
+deal is going to be you know perfect or
+happy like this. Okay. So, one thing
+that can happen is uh let's say you do
+the sales order. So, let right now I'm
+just going to use the the search bar
+because it's faster. Okay. Uh usually if
+you don't see anything here, it would be
+probably because you had the filters on.
+So, usually you are interested in the
+sales order that's not complete. So,
+once it's complete, it usually hides it
+for you. So, if you want to see
+everything, you can just click the
+filter. So, uh, a a good trick that
+might might kind of throw you off at the
+beginning. Okay. All right. So, I'm
+going to create a new sales order,
+right? And then, uh, customer. So, maybe
+same same person. I'm going to sell pen
+again, right? But right now, I'm going
+to do uh maybe 50, right?
+And notice that, you know, when you sell
+it once, then the price of the uh of the
+goods actually recorded. Okay, I'll show
+you later where it is recorded. Okay. Uh
+say submit. Okay.
+Uh it's possible that when you generate
+sales order, you might want to change
+it. So, uh sales orders allows you to
+update things without cancelling because
+again, it doesn't affect your ledger.
+So, in your sales order, you can update
+your item as long as you haven't build
+it. If you start billing or generate
+your invoice, then you cannot update it
+anymore because it's uh now it's
+affecting your ledger. So right now I
+can just update things. So maybe I want
+to change this to uh 55. No problem. And
+you notice that I don't need to cancel
+too. Okay. So that's uh that's a nice
+thing about just you know stay at this
+stage. Okay. But once you're uh you know
+you're pretty much confirmed then you
+can start uh doing the sales invoice.
+Okay. Uh but right now maybe I want to
+build them two times. I don't want to
+build the customer just once, right? I
+can do maybe 30. I can do that too.
+Okay. So right now I change my number in
+my sales invoice to something lower than
+the original amount in my sales order.
+Okay. I can save. Okay. And submit. No
+problem. Okay. But what's going to
+happen if I if I do this, right? Let me
+go let me show you. If I go back to my
+sales order. Okay, which uh again uh
+another another quick quick uh
+navigation trip uh tricks is to use the
+connection tab because on you start to
+build thing build document from the
+other ones then they do have the
+connection uh linked. Okay. So I go to
+my connection in my sales invoice. I go
+to my sales order right away. And right
+now maybe you don't you see this as you
+can see that the amount bill is actually
+not uh completed because I haven't build
+my customer uh you know the complete
+amount right uh so right now it's manual
+okay so I build them 30 and then so if I
+want to build the the the other 25 I can
+also do that by another sales order okay
+so I can go back to my so uh sales order
+and I can create more invoice
+Okay, like this. Sell invoice. Okay, and
+then check this one out. So, the system
+already know that what I have left is
+25. So, it automatically pull up the
+rest of the amount. So, it's kind of
+convenient. Okay. And you certainly
+doesn't have to obey this number, right?
+You can just set it to be lower and it
+will just keep track of it. But yeah,
+maybe I want to build my customer two
+times. You can certainly do that. Okay.
+All right. Like that. Okay. Right now uh
+if I go back to my connection I can
+always go to my sales order and right
+now my uh the status only deliver and
+then if I go here then you can see that
+I have bill everything something like
+that and again notice that we do this
+manually but ERP next also allow for
+something called the uh what's it called
+the payment terms if you have to do this
+very often then you can set up a
+template where it automatically split
+between whatever 50/50 50 and will
+generate sales order for you uh
+automatically. Uh so so that's something
+that you know you can always like
+there's always something like this you
+can do manually and that's going to be a
+template for you to do it automatically
+in everything in this uh software. So,
+but yeah. All right. So, uh I bill,
+right? But then in terms of payment, I
+don't I don't have to pay I mean I guess
+my customer doesn't have to pay me once
+too. My my customer can do multiple
+payments uh if they choose to. So, let's
+let's try something like this. I'm going
+to go back to my sales order. Okay.
+And then uh sorry, sales order. Uh I'm
+going to go to my connection. And right
+now I can see that I have se two sale
+invoices. Okay, because you know it's if
+you go to the list then you can see you
+might see too many things but if you go
+from here it will filter out the the one
+that's relevant to your sale order. So
+it's kind of nice. Okay, if you can see
+the filter you can see that it's like
+sales order equal to the one that you're
+coming from. So it's uh it's a good uh
+navigation tricks for here. Okay. Again,
+there are two uh sales invoice. So, I'm
+just going to pick one. Okay. And here,
+uh this one is going to charge uh what?
+500 bucks. So, let's create the payment.
+Okay. From this invoice, right? So,
+normally if you don't do anything, it
+was just going to pull the total amount,
+which is 500 bucks, right? But you don't
+have to pay 500 bot. for some for some
+weird reason your customer just pay you
+400, you can certainly uh put that in.
+Okay. I'm going to submit. Okay. So,
+uh so keep in mind that this time the uh
+I guess the the payment is not
+completed. And if I go back to my sale
+invoice, you're going to see that it's
+partially paid. Okay. So, that's
+something uh know you can keep track of.
+And if I were to uh recall correctly,
+there are something like this. Uh wait,
+where is it? There's a there's a part
+where I have to see. So I I have to go
+to my sale invoice, right? And if I want
+to see maybe like a a bird eye view of,
+you know, the the amount of it, I can I
+think I have to go to uh list setting.
+So right now it's not showing uh the
+amount paid, right? So I can certainly
+toggle that. But there's a part where I
+can go to list setting and I think I can
+uh choose uh something's in here that uh
+that might show that. Okay.
+Status grand total. You see it? Okay.
+So, I don't see that uh I could be
+wrong. I could be wrong. I thought I can
+toggle that um that amount, but uh
+certainly maybe not here. So, I I'll
+I'll look that up. I'm sure there's a
+way to do. Okay. But it's not here. All
+right. But either way, if you want to
+complete the the uh the payment, then
+you can create another payment that
+links to this particular invoice. And
+again, uh the system knows that this is
+the remaining amount. So, it's already
+pulling one uh you know, 100 bucks into
+it. So, you can certainly do multiple
+payments per invoice. You can certainly
+do multiple invoice per sales order. So
+as you can see that that's kind of open
+for a more flexible way of dealing with
+your customers. Okay. Something like
+that.
+Okay. Uh and also the parts where you
+need to deliver also uh the same thing.
+For example, if I were to go back to my
+invoice or even sales order. Okay, I'm
+going to go back to my sales order. And
+the delivery the delivery part also can
+be you know create to be more uh more
+detailed. I can do delivery note, but
+this one I only deliver maybe 30. Okay,
+doesn't really matter. I can do that and
+submit. Okay, and again if I go back to
+my sales order,
+then uh I can see that I still need to
+deliver more. Okay. So, you can
+certainly uh you know make things more
+uh I guess more complicated to suit uh
+you know a more complicated sales uh
+activity on in in your side. Okay.
+Okay. And uh you know once we start to
+have invoice I think it might be good
+time to revisit the the uh the the
+reports that we I think I'm I've seen it
+the first time I visit this class right
+so as you can see that um the the
+accounting right if you expand it there
+are payable receivable and financial
+reports right uh again we can do go to
+receivable because we just created the
+invoice right you can check this one
+Okay. And particularly if you want to
+check who uh you know the invoice that
+hasn't been paid then I think this one
+probably is going to be the important
+one. So the reports of the account
+receivable. So that one reports the
+incomplete invoice if you rebuild it.
+Okay. So right now I have one invoice
+that um hasn't been completed and then
+it has the age value. So remember that
+things come from like when you do the uh
+the pa table like sorting things by the
+age. Uh same thing right but since all
+the data is available it's pull in the
+data for you. Okay similar thing with
+the account payable if you need to pay
+someone you want to check your uh
+purchase invoice then it's the other
+it's in the payable field. But right now
+if you if you already complete
+everything then it's going to be empty.
+Okay. So maybe you can try create your
+invoice uh and then see if it's uh you
+know showing up in your reports
+something like this. Okay.
+So feel free to uh to play around with
+the uh report uh receivable account
+payable also another report that uh
+tells you the you know payment of the
+purchase invoice that's not complete but
+right now mine is completed because last
+time I pay everything so I don't have I
+have nothing here okay and also once you
+start to sell something buy something
+then uh I think your balance sheet for
+example in your financial statement a
+report should should get more uh I guess
+gets more um more data and it should
+look uh somewhat uh I don't know should
+looks more that's something for you to
+to inspect maybe okay so you can check
+out your balance sheet to see if uh
+something makes sense or not like if you
+sell things you should get some profits
+right uh do you have liability and
+things like that okay so you can check
+your financial statements your trial
+balance since now you start to have you
+know things that uh happening in your
+your ledgers. Okay. And again, all of
+these reports uh it needs to be rebuilt
+because uh it needs to keep track of you
+know things that are in the past. So uh
+make sure you rebuild the reports. Okay?
+And also the cash flow things like that.
+Now you get the money in and money out
+right. So see if that uh makes sense or
+you know if you have some particular
+uh area where you want me to uh look
+into further you can let me know. I'm
+I'm h uh you know I'm interested to see
+what kind of things that you are uh I
+don't know want to inspect in
+particular. Okay. But I'll give you some
+couple minutes to look around. So you
+know the sales and the buying uh payable
+receivable and financial reports. Okay.
+All right. Okay. So, hopefully you have
+some fun with it. Okay. I just found out
+where to look for the uh the remaining
+balance. So, right now uh because the
+list that Okay. So, when you look at the
+list of document, there's always going
+to be list view and there's actually
+another view. It's called report view.
+So, this one is more detailed. So,
+that's I was looking for the uh the
+balance. So, and the apparently the list
+view doesn't show the uh the the
+remaining balance, but the report view
+does. So, I go to the report view in my
+sale invoice and I kind of go through
+here, you can see that there's a there's
+a column called the outstanding amount
+and that's actually the uh the remaining
+payment. So, if I look from here, if
+it's zero, that mean it's completed. But
+then there's another invoice that hasn't
+been uh I I haven't collect the money
+yet. So it's 600 B. So that that's what
+I'm looking for, but it's actually not
+on the list view. It's in the report
+view. Okay. So that's uh that's
+something I look it up. Okay. Because
+I'm I'm curious. Okay.
+All right. So uh you know, you you
+certainly you can uh explore some more.
+But let me uh go through some of the uh
+uh common things that might hap that's
+probably going to happen if you do the
+sales cycle and even purchase cycle.
+Okay. Uh one thing that comes up quite
+often is the uh sales and purchase tax.
+Okay. Uh yeah, definitely. Okay. In
+Thailand, uh if you do if you buy from
+the uh establishment that has uh you
+know like uh income uh that that has the
+the income more than 1.6 6 million B per
+year. You're going to have to you have
+to deal with tax. It's called VAT. Okay.
+The value added tax. It's 7% in
+Thailand. Okay. Not sure about your
+countries. Okay. Uh again, your country
+might have something called sales tax.
+Okay. And the different is that the
+value value added tax it's the uh
+multi-stage meaning that in the uh in
+the process where your the good is sold
+from one party to the party you have to
+there's a sales and purchase vet and
+then kind of keep you know uh kind of uh
+summing up everything but then for sales
+tax it only hits the final consu
+consumer. Okay. So uh I don't uh I'm not
+I don't be I'm not an expert in tax or
+anything. very very complicated. But uh
+in terms of the software uh everything
+that has you know like this uh
+additional charges to the amount that
+you uh charge a customer it can be
+handled in taxes and charges. Okay. So
+uh let me let me show you the the way to
+do manually first. Okay.
+All right. So let's do sales tax, shall
+we? So, I'm going to go to sales order
+one more time. Sales order.
+Okay. And again, I have uh I have a lot
+of things in here. Okay. Uh we're just
+going to ignore this one. Okay. All
+right. I'm creating nail sales order and
+another pen. Okay. And then this is
+going to be pen. Okay.
+And just to make things uh easier, so
+I'm going to say one pen cost 100 B.
+Okay. So because I want it to be 100 and
+you can 7% is going to be easier to
+track. Okay.
+Yeah. So I want I want the total amount
+to be 100 so that you can see the
+percentage that's all. Okay. But you can
+do uh the price that you have. Okay. And
+normally we just hit save, right? But
+you know, if you scroll down, you're
+going to see that there are sections
+that's called text. But why is mine not
+um Hold on. Okay. Why do I get cropped
+in here? Okay. Let me save one more
+time. Did it work?
+For some reason, it's cropping. Okay.
+Let me go back and come back again.
+Interesting.
+The part that I want actually get
+cropped. Okay. Why?
+Okay, hold on.
+Is it because of the uh Wait, that's so
+strange. It never happened to me before.
+Did it happen to you? Like it's uh it's
+not going down. Oh, right here. Okay,
+it's in here. So, okay. So, the scroll
+bar is uh it's messing up. Okay. But the
+the content still there. Okay. Right
+now. All right. If I were to go down,
+you can see hopefully you don't have to
+do this. Okay. Hopefully, the score bar
+works. Okay, come on. And ah okay, right
+here you can see that there's a part
+that's called sales tax and charges. So
+that's more like additional things that
+happening, right? So let's just try
+something real quick. I'm going to add a
+row in here. Okay. And then I'm going to
+set type uh it's going to be on net
+total. So usually the sales tag charge,
+you know, like adding things on top of
+the uh the total amount, right? So uh
+and you know once and once you do
+anything with money like with the
+accounting then you have to say what
+which account you want this particular
+balance to uh to be moved to right and
+this one uh let's do uh something called
+wet value added text. So I'm going to
+choose V in here. Okay.
+And usually if you want to see you know
+what type of accounts is applicable in
+this field then you can uh you can kind
+of scroll downs in here. Let me show you
+this. Okay. Then wait my uh I guess my
+scroll bar is messing up for some
+reason. Yeah it's not um it's acting
+weird. Okay. Right here. Okay. And if I
+look in here, you're going to see this
+one. Okay, like the accounts that can go
+into this particular field is going to
+be uh filter apply for tax and
+chargeable. So expense account something
+like that. So uh so so usually if I if I
+want if I if I want to see what things
+goes in here, I look for the filter.
+Okay. And these are the filter that uh
+you know like filter your account type.
+You know when you create new account you
+have to specify what type it is. And
+these are the type of the account that
+goes into here. Okay. And the one that
+I'm going to choose is the uh liability
+account. It's called vet. Okay. Like
+that. Okay. And you can choose 7% or you
+know any any percentage that you want.
+Okay. And right away you're going to see
+that you know it the seven bar get
+charged on top of your uh total amount
+and your grand total is going to be uh
+wait my my scroll bar is uh messed up.
+Okay 7 it's 107.
+Okay let's let's let's just move go
+through with this. Okay so I'm going hit
+save. Okay and submit. Yeah like that.
+Okay. Okay. So now I have added my text
+and now my scroll bar is back to normal
+again. I don't know why. Okay. Okay. So
+again this part doesn't affect anything
+in your ledger. Okay. It's just the
+order. Okay. But um once you create your
+invoice. So let let's go through with
+the sales cycle shall we? I'm going to
+create myself invoice. Okay. And then
+I'm going to move down to see if that
+information get uh you know get
+propagated. And it is right. Right now,
+if I see my invoice, it's going to say
+amount seven B on top of the total
+amount. Okay, that's good. So, it comes
+uh come through. Okay, so I want to
+saved and submit. Okay.
+All right. So, you know, might be nice
+to see what happened to your um uh to
+your account balance, right? Accounting
+ledger. Okay.
+So before uh if you don't have tax then
+it's just going to be movement between
+sales which is your uh income uh to the
+depth which is your asset. So it's it's
+uh it's just going to be uh depth and
+sales moving the balance from one to
+another. But now since you have text and
+then you specify a different account to
+keep track of then you're going to have
+another ones in here. So that in here
+that I have is the liability. So as you
+can see that your credit seven B here
+that means that you owing somebody seven
+B and the one you owe to is the
+government. So in the end in I guess in
+Thailand you have to file your VAT uh I
+guess every month or so I don't remember
+and usually you have to uh uh I guess
+summing the balance between the purchase
+and the sale VAT. So they they so you
+have to keep track of them and this is a
+way to do okay. So yeah, so that's
+that's that's how it it happens. Okay.
+And you can go on with the payment,
+okay? Because the customer has to pay
+you seven extra, right? Okay. So create
+payment. Okay. So let's just uh assuming
+the the the customer pay uh full full
+amount, right? So right now the paid
+amount is also 107 including uh tax.
+Okay. Saved. and submit.
+Okay. And again, you can also go through
+with the uh delivery, right? Because
+once you uh the customer pay, you got a
+delivery. So, let me just finish that
+too. So, go back to my sales order.
+Okay. So, this one to deliver. Yeah,
+let's do that. Create delivery notes.
+Okay.
+submit.
+Okay. Uh again the uh delivery note uh
+balance uh that that get affected will
+be the same. So I'm not going to show
+them. Okay. So that's how you do. Um,
+another way that you might want to do is
+to, you know, sell the price that
+without uh that is already include the
+the tax. That's another way that you can
+do. So, maybe let's let's do that too.
+Okay. So, another sales order
+and another c same customers.
+Okay. And pin. Okay.
+And just deliver. Okay. So uh there's
+many ways to do but one way you can do
+very easily is that if you want the
+price to include uh the the tax then
+that means that let's say I want the
+total price to be 100 bucks right so
+that means my the actual price is lower
+and when it adds 7% on top it should
+have it should be routed to 100 100 uh
+you know there's there are many way to
+do one one easy way to do is actually to
+do this 100 which is the the price that
+I want right and then times 100
+uh divided by 107. So this is and and uh
+you can do this calculation and once you
+click outside it's going to calculate
+the price for you. So that will be the
+price before tax. Okay see it's 93.46.
+You can try that. So you can do
+calculation within that field and then
+just click outside. It will just uh make
+that. So I think that's kind of nice.
+Sometime you just want to do a
+calculation stuff. So it allows you to
+do that.
+Okay. So right now it's 93, right? So uh
+let's uh let's adding the text, shall
+we?
+Okay. And then and now it's uh my scroll
+bar is wet again. Okay. I'm going to add
+row, right? And then I'm going to do uh
+on net total. Okay. And this one is
+going to go to that. Okay. and 7% and
+right now you can see that my total
+should be 100 grand total something like
+that okay so that's a quick way to do
+I I'll mention another way you can do
+okay there are ways to do for example
+you specify the price first and then you
+subtract it out later there's another
+way but this one very clear right you
+know Okay.
+Okay. You can save if you want or you
+can disregard it if you want. Okay. But
+I'm going to save it because uh um yeah,
+I'll just save it. Submit. Okay. That's
+it. Okay. And again, you can go through
+the uh the size the sales cycle with
+invoice and and payment and things like
+that. Okay.
+Okay. So up to this point I want to show
+you the uh uh oh okay another so you
+might notice that every time that we
+want to add the text right we have to
+create a new row and then we have to uh
+I guess specify the account that's that
+gets tedious uh quite quickly so another
+way would be to create a template for
+for for this activity and exactly that's
+what uh EIP also provides so we're going
+to go to accounting And let's check out
+this uh this menu real quick. It's
+called the uh accounting and sales tax
+and charge templates. Okay, as you can
+as you might imagine, this is a template
+for specifying the tax. Okay, so let's
+do sales tax first, shall we?
+Okay. And and and right now because when
+I set up your system, I I set the lo
+local to be Thailand. So that's why it
+already create the Thailand tax for us.
+Okay. So let's check out what Thailand
+tax is. Okay. So this one is going to be
+as you can see that this is the
+specification that you just did manually
+but once you did it through this
+template then it helps you uh you know
+calculate things automatically. Okay.
+Okay. Something like that. Okay. So this
+is just something that that you can
+create by yourself if you need another
+uh percentage. Okay. So you can create a
+a new templates too. Okay. So let's uh
+let's use this template next time, shall
+we? Make things quicker. Okay. So go
+back to my sales order.
+Okay. And just add new order with my
+customers.
+Okay. And now my my pen.
+Okay. And deliver. and then quantity.
+Okay. And now uh if I go to the the text
+and charges now instead of uh typing
+things manually, I can just use the
+template. See, there's a there's a place
+where you can do the templates here. And
+that's exactly what it's doing. Like if
+you click in here, it's going to do the
+same thing that we just did, but
+automatically something like that. Okay.
+That's good.
+Okay. And then you can go through the
+same thing with the sales invoice and
+payment and things like that. Okay.
+Okay. Maybe I'll just do one more time
+so that I have some uh some entry in my
+in my accounts. Okay. because I want to
+show you in the end, you know, what do
+we what do we end up with in terms of
+the uh the sales and purchase tax. Okay.
+So, I'm going to I'm going to go on with
+my with my sale. Okay.
+And invoice. Okay.
+I think the invoice is enough to to uh
+demonstrate the the the vet calculation
+parts. Okay. the payment is not doesn't
+matter in terms of the uh um the tax
+part. Okay. All right. So, uh so right
+now if I you know I sell two things and
+both things have sales tax in it. So how
+do I see you know the summary would be
+nice to see right? So uh easier things
+would be to go to the the ledger. So
+it's called general ledger.
+Again, this is just the same, you know,
+account ledger, but this one is like,
+you know, without any filtering. Okay,
+so general ledger and sometimes it does
+have filtering for you. So maybe we'll
+just rebuild things and or we can clear
+things a bit. So right now it has this
+filtering on. So that's why it only show
+you know uh very small uh entries,
+right? This is these are the entries uh
+I guess from today, right? Okay. So uh
+what I want is I want to uh select
+particular accounts uh I want wet. Okay
+like that
+or so this one is the uh the filtering
+on the the display itself right but I I
+can also do this if I want to see the
+account I can do I can put the
+filterings in here. Okay so there there
+are two place for filtering. This one is
+filtering before rebuilding and uh the
+one below is filtering after rebuilding.
+So uh if you want to be more I guess
+more complete you can do it before. So I
+choose my account to be wet right and
+then I rebuilt again. Then this is what
+um I end up with. Okay. So right now I
+have two entries and again this one goes
+on the credit side. So that means that
+I'm owing government this much. So I
+guess the end of the month or something
+I need to uh file the uh the tax value
+added tax. Okay. And you know if you
+want to see what uh where does this come
+from then you can go a little bit to the
+right and then at the voucher number
+these are the particular documents that
+uh generates that entries in your uh
+accounting ledger. Okay. So uh I I I
+heard that some people send this
+information to the uh the accounting
+firm to you know like do some processing
+before uh submitting to the government
+things like that. So that that's uh
+that's what I heard from. Okay. So these
+are the uh the entries right. Okay. And
+usually when you do sales tax, that's
+one way. But then there's another part
+where if you buy from the supplier, then
+usually you have to pay for the purchase
+tax and and again it will kind of
+balance things out in here. So let's do
+that too, shall we? So this is on the
+sales side, but then we do another
+things on the purchase side too. Okay.
+Okay. Let's do the purchase tax, shall
+we? Okay. So when you do the purchase
+tax, you do the purchase order. Okay,
+let's do purchase order.
+Oh, before we go, I forgot to give you
+this picture. Okay, I don't know if it's
+uh helped you or not, but
+uh right here. So, I guess this is what
+happened uh when you have when you add
+tax into the picture. Okay. So quite
+similar to what you did before where if
+you you know if you do the sales then
+the sale invoice will you know move the
+balance from income into your depth.
+Okay. But once you start to add in the
+tax into it actually what happen is like
+you have the income and you have the
+liability and both of them add to your
+depth where you need to collect the
+money from your customer. So that's a
+different parts that goes into it,
+right? So you add this part into it that
+goes into your depth. Okay. Uh I for I
+didn't mention this part but actually uh
+the system actually do some round off.
+So sometimes you want to keep the
+balance to be you know like flat like
+100 B not just when you need the when
+you do the tax sometime you have little
+you know amounts that need to be rounded
+off that rounded off amount can also
+goes into your expense. For example,
+sometime the the the price doesn't match
+like 100 B exactly. So there are 0.04
+that you you know you can absorb it from
+your company. So you goes into the round
+off. Okay. So sometime you might notice
+later on if you if the price become you
+know like a non- integer value then the
+system will do the round off for you
+too. Okay. And you're going to see some
+balance happening in the expense called
+round off. Okay. And once this part's
+done, the rest the same you know the the
+payment move things from depth into the
+asset different types of asset and
+delivery move the stock into the uh
+expense. Okay. All right. So that that's
+uh a more complicated
+version of your uh sales. Okay. All
+right. So I'm going to go to the
+purchase one now. So purchase order,
+shall we?
+Okay.
+And supplier. Okay. Pen factory. I'm
+going to choose my pen. Okay.
+And then item pen. Okay. Let's let's
+just buy pen for I don't know one. And
+then also 100. Okay. So I just want to
+show you the the the price. Okay.
+All right. So again, you're going to see
+a familiar looking section. It's called
+tax and charges, right? And again, if
+you want to do it manually, uh, you
+know, be my guest. But since we already,
+you know, we have sales templates,
+right? Actually, the system also have
+the purchase t templates. So, if you
+click here, then you're going to see
+that there's another template for
+purchase. Okay? So, let's click that.
+And right away, it's uh it creates that
+7% tax for you. But keep in mind that
+this is the tax that you are paying. So
+it's not the customer you are paying. So
+it's actually different uh it's
+different side of uh of tax than the
+other sales uh activities. Okay. But let
+me just go through with it. Right. So
+right now the total the total um the the
+to amount that I need to pay is 107.
+Okay. But seven B is actually the tax
+part. Okay. So saved and submit.
+Okay. And again the purchase order does
+not do anything to your accounting
+ledger. So we we need to at least create
+the purchase invoice. So I'm going to go
+for purchase invoice.
+Okay. And uh all the information uh
+should be uh should be populated like
+before 7b right I'm going to save it
+and then submit.
+Okay.
+So once we did that, let's check out to
+see what happened to our account. Okay.
+See if it makes sense. Okay.
+So right now what's happening is if you
+don't have tax then you don't have V in
+here. So it's going to be just the the
+bit the interplay between these two
+accounttor and stock received but not
+bill. As I was mentioning these two
+accounts are liability but then the
+stock received but not bill account is
+more like a a buffer for when you
+deliver actually receive the the goods.
+Okay. But then once you start adding tax
+into it then you also adding another
+entry that belongs to the liability too.
+But then this one is the other is the
+other I guess the uh the the entry is on
+the debit side. So if you debit the
+liability that mean somebody owe you
+money because right now you're paying
+tax. So the government's actually owe
+you that part or you can use this one to
+offset the sales the sale that that you
+need to pay the government basically.
+But again if it goes on the same account
+then that means that in the end we can
+total everything and then uh report to
+the government accordingly. Okay. So
+that's the that's the part that's uh
+that's adding in. Okay.
+Okay. So, uh so for now, uh I can go
+ahead with just uh the the payment too.
+So, uh never never mind. I'll just pay
+it too. Okay. But the payment part is
+not it's not uh different from before.
+Okay. Again, once we did that, I can
+always go back to my uh accounting
+ledger, right? Uh sorry, uh general
+ledger, right?
+And if I were to rebuild, actually, this
+is not the one I want. I want the one
+with the wet account. Okay.
+Wet like this. Okay. And rebuild.
+Wait, that's too many. I choose two.
+Okay. Let's clear. Okay. Clear. Oh, I
+only need this one. Rebuilt. Okay. As
+you can see that right now uh I have
+three entries in my ledgers right the
+first two come from sales vet which I
+owe government but then the last one
+seven B is from the purchase tax which
+actually government owed me but then in
+the end I can total everything and come
+up to be you know uh you know I can
+total the price and and you know report
+to the government accordingly if it's on
+the same account. Okay. So things like
+that. Okay.
+Okay. And the uh and the part that I
+mentioned about the uh the movement of
+uh of the of the balance is right here.
+So this is the purchase part, right? So
+before you are only dealing with the
+creditor and stop but bill once you
+create the purchase invoice, right? But
+once you create the tax part then it's
+another account in the liability that
+actually get the balance from. Okay. So
+that's something that uh that that get
+created uh when you do the purchase
+invoice. Okay. So I guess this is for
+for me because I usually want to
+visualize how things are going on under
+the hood. So this is help kind of help
+me like internalize this concept for me
+actually. Okay. But maybe for you you
+have a different way of thinking about
+it. Okay.
+Okay. So, uh next up I guess I want to
+maybe introduce you I don't know you
+guys u about withholding tax. I guess
+from me I uh experience this uh on on I
+directly because you know I I do own I
+do rent the house. I I own some
+properties and when I rent it out to
+individuals usually I get the full
+payments but then I rent out to the
+company I always get withholding tax I
+always get less money. So I guess this
+is something my uh direct experience for
+me. So uh so withholding tax is
+something that uh it's a tax that get
+deducted during the payment. uh I I
+guess for you if you go out to work that
+you experience this too because if you
+if your salary is let's say uh 10,000 B
+right then uh you get a little bit less
+every month because the uh your employee
+your employers actually withhold some of
+your salary for you uh for you because
+the government wants that money. So they
+uh they deise a plan to for the company
+to withhold the tax uh uh for for for
+the government. So that that way uh the
+government get the money quicker. So
+that's the part where you do the
+withholding tax. Okay. So uh we're going
+to try simulate this this particular
+things in ERP next. And it's actually
+not different from what you have learned
+from the sales tax or or at all. It's
+just the reverse uh direction. Okay. And
+and this is a part where I I should it's
+good because I can introduce you to uh
+the item that you know uh relevant to
+the uh this the the item that is not the
+stock item. Okay. So uh what I mean is
+that let's say you know this company you
+know you need to rent an office uh from
+someone right and we want to pay for the
+rents. How do we do this right? And
+usually you know ERP system you need
+some item for it but this item uh rental
+is special because we don't really want
+to track how many rentals we have in our
+inventory. Doesn't make sense, right? So
+there's a special type of item. This is
+called the non-stock item. Okay. So I'm
+going to go back to my stock.
+Okay. And item.
+Okay. And you should see your, you know,
+your regular item that you buy and sell,
+right? I'm going to add a new one.
+This one I'm going to say rental.
+And again, rental uh let's let's say
+it's uh I don't know service or
+anything. So it's not really products or
+raw materials like it's just a service,
+right? And the the most important thing
+is this part right here. So you have to
+untick the maintain stock because if you
+don't maintain stock it just the
+placeholder for whatever you want to do
+transaction with but it doesn't affect
+your stock ledger. Okay. So saved.
+Okay. And now you should have a rental.
+Okay. And the most important thing is
+that it's not the name or the c like
+this category. It's not important. The
+most important thing is this part is not
+thick. That's the most important thing.
+Okay. So, you should not maintain stock
+for rental. All right. So, maybe let's
+rent something from someone. But then we
+do we also want to do the withholding
+tax too. Okay. So, I'm going to say
+purchase order.
+So, let's say I uh I pay some rents,
+right? As as a company, I pay some rent
+to the uh uh I get the the the home
+owner. Okay. So, I'm going to add a new
+purchase order. Okay. And supplier this
+time is going to be I don't know home
+owner or should I say yeah home owner
+one or something right it's going to be
+individual or something yeah
+all right so uh the item code would be
+rental
+okay and required by just uh some dates
+okay
+but again the quantity doesn't really
+matter because we don't track the amount
+anymore. So, I usually just say one
+unless you have a specific reason for
+putting more than one. It doesn't do
+anything to to your uh to your stock
+balance anyway. Okay. Uh I guess we'll
+just pay some rent. Uh I don't know uh
+5,000 B per month or something. Okay.
+I mean, if I don't have to deal with
+tax, that's the amount that I need to
+pay to that home owner, which is me the
+other side, right? But then if I'm a
+company, I need to withhold 3% tax
+before I pay, right? And I I need to I
+need to keep track of that 3% and report
+to the government. No. Okay. So, how do
+I do this? I just go down to the tax
+parts again.
+Okay. And then I'm I just do it manually
+first. Again, you can always do it with
+the templates. Okay. But again, I can
+do, you know, on net total, right? And
+the account.
+And then this part is kind of tricky,
+right? because we haven't really create
+a new uh account for withholding tax
+yet. Maybe we want to create a new
+account to keep track of that. So, let's
+uh let's create a new account, shall we?
+See, I hate this one. This one kind of
+makes my uh So, I'm going to create new
+account.
+Okay. And this one I'm going just say
+withholding text. I usually do Wu HT
+because uh it's not long. Okay. And uh
+account number is fine, right? Parents
+account. Okay, I want to go for uh
+see I don't remember where should I go
+for. So I want to check real quick. So
+I'm going to go charge uh I'm going to
+go to my website, right? I go for charge
+of account.
+Okay, I want my tax to be in the
+liability. Okay, so it's going to be
+duty and tax. I want to go uh next to
+the vet. Okay. So maybe I can do that.
+It's a uh duty.
+Ah this one see I can search for the uh
+the folder. Basically this is the name
+of the folder. Okay. Duty and taxes.
+Okay. And the type. So this one is a bit
+specific because you need to choose
+text. Okay. If you don't choose tax then
+sometime it doesn't show up in in your
+uh as you will see later on. If you
+don't choose tax then it doesn't show up
+in your list of the available account
+for for this type of activities. Okay.
+So so make sure that it's tax. Okay. It
+can be some other things I don't
+remember but tax something I remember.
+Okay.
+And uh you can leave this one uh empty
+for for for uh this one doesn't matter.
+This one just for the specification but
+doesn't do anything to your uh to your
+purchase order. You can leave it like
+this. Okay. So, I'm going to hit save.
+Okay. And now I should have my new uh
+account that's called withholding tax.
+Okay. And here's the thing. This is
+where it's kind of tricky because uh if
+I were to say 3% then it's actually the
+rent goes up. Let me show you. If I hit
+3%.
+Okay. Then that means that I'm actually
+paying more, which is wrong. It has to
+be on the different direction. So, it's
+actually negative 3%. You can try that.
+And and you know, I I don't remember
+this off the top of my head. I'm just
+trying things, you know, like I'm
+supposed to pay less. So, that's why
+it's not 3%, it's actually negative 3%.
+Like that. And now I'm paying less, you
+know, because I need to keep that ex the
+that that extra to myself and deal with
+the government later on. Okay. So,
+negative 3%. So that's withholding tax.
+Okay. And the rest the same because once
+you do this then yeah right now you are
+keeping
+150 B to yourself and then you need to
+to report that later. I hate this
+scrolling so much. So 150 B that you
+keep to yourself. Okay. So I'm going to
+hit save.
+Yeah. And then submit. Right.
+Okay. And keep in mind that purchase
+order doesn't do anything to your system
+yet. You know, the thing that lock the
+actual uh transaction is the purchase
+invoice. Okay. So, I'm going to create
+my purchase invoice
+like that.
+And again, uh all the information should
+uh be populated accordingly. Okay. If I
+were to go down, yeah, I got my
+withholding text right here. and then
+hit save and submit.
+Yeah.
+Okay. And then uh once I do this, I can
+check my accounting ledger to see you
+know what happened in my uh in my
+transaction. Right. So right now, wait,
+I have marketing expenses.
+Where's this came from?
+Uh wait. Yeah, this is the expense.
+Wait, marketing. Yeah, it's probably
+expense and creditor. Yeah, but then I
+do Yeah, I need to check where this come
+from. I I I probably set this somewhere
+somewhere. It has to be set somewhere. I
+can go back and check though. Okay, but
+anyway, this part the the top two should
+be the same as before. But then you do
+have this part coming up, right? But
+again, check this one out because this
+one is the liability. So that means that
+you're actually owing the government now
+this time. So it's a different side from
+the purchase uh tax. Okay. So that's
+withholding tax. Okay. And the same
+thing is going to happen if you are
+dealing with the uh HR module like when
+you have to pay salary, you can with uh
+you can withhold the tax from your
+employees and you have to deal with the
+government later. Okay. You cannot keep
+that money by yourself. Okay.
+And technically you can do the same
+thing on the sales parts too. Okay. On
+although the sales parts kind of
+confusing so I'm going to just skip that
+because but this one I'm actually occur
+to me so I'm a bit um I guess um I uh I
+I do I I experience this one. Okay.
+Okay. And just just a little bit more.
+So I want to show you that you know if
+you want to create the new um like
+template for it then you can certainly
+do so because you know typing things
+manually it's not the way to go right so
+I'm going to go back to my accounting
+and I want to do this time I want to do
+purchase tax because what I just did is
+the purchase order right so I want to do
+the purchase tax and charge okay and
+again if you open it you should see that
+there's a there's Thailand and tax for
+7%. But we want to add a new one called
+withholding tax. Okay. And usually I
+just do three because uh the withholding
+tax in Thailand it's very complicated
+because there are many uh many level for
+different types of goods and services.
+So it's not always going to be 3%. Okay.
+So I do WH3 just mean 3%. And then I can
+add the row that you can do net total
+and the account is going to go to WHT
+and the tax rate is going to be negative
+3%. Okay, something like that. So if you
+create the the templates like this, you
+can use this one later on in your
+purchase order without having to type in
+things manually. Okay, so yeah, we can
+do we can do that too. And let's check
+if it works. Okay.
+Oh, I'm going to hit save again. So, I
+got my uh So, right now I got my uh
+withholding tax 3% on in my templates.
+Okay. So, I'm going to check if it's
+work in my purchase order. Whoop, not
+this one. I want to do purchase order.
+Okay. And let's do another one for uh
+homeowner. And then let's do rental.
+Okay.
+And
+instead of typing things manually, I can
+also wait there. Come on. Come on down
+the scrolling parts.
+Okay. The scrolling. Okay. Ah, I can
+always choose my uh withholding tax 3%.
+And then uh it will get uh taken care
+automatically. So yeah. So that's the
+part you know when you uh I guess when
+if you like in your presentation I can
+uh in the next year then if you can you
+know show the process where you create
+templates beforehand because usually
+when you set up ERP system you probably
+have to do some of this or somebody has
+to do it for you right but yeah so that
+that's the part okay so I'm going to do
+one more time okay required by something
+like that
+submit
+and yeah, go ahead and create the
+purchase invoice just to make sure that
+you have something in your balance.
+Submit.
+Okay, there you go. All right. Again, if
+I want to uh report to my government or
+I want to check, you know, if whether I
+owe my government some money, then I can
+always go to general ledger, right? And
+then I'm going to sort for the uh WHT
+now, right? Withholding tax. Okay.
+And I can rebuild and see. Oh, right now
+I'm ordering my government, you know,
+one 300 B. So total right here. Okay.
+Something like that. Mhm.
+Okay. Uh,
+another things that I want to show you
+is you know when you do uh sales
+sometime you want to charge for
+something else. Tax is one of the one
+type of charges, but there are also
+shipping which is quite common. So, let
+me just show you real quick how to do
+that. Very, very simple because you
+already know all the ingredients. Okay,
+so let me just show you that if I were
+to do sales order.
+Okay, let let me just selling pen one
+more time. Okay, so my pen customer
+and then my pen
+there something like that.
+So usually if you want to do tax then
+yeah be my guest I can do tax okay 7%
+fine right but I can also do another
+shipping tax because I can always add
+more row see that so I mean this one is
+called sales tax and charges so what I'm
+doing is additional charges it's not the
+tax but something else right so I can
+put it in here okay
+and sometimes Sometimes you want to when
+you want to ship things sometime it
+doesn't depends on the am it might
+depends on your amount but maybe you
+have a flat shipping cost just for uh
+simplicity then I can always say that
+this one is called actual
+see it's not calculating from the the
+pre uh the the some uh pre-existing
+amount right it's just flat rate okay
+again you know for the accounting part
+you need to specify what's the shipping
+accounts going to
+Okay, which let me check because uh it
+has to be does it has to be specific
+type of account.
+Okay, so the shipping is uh it's going
+to be something that uh as a service,
+right? You you service your customer.
+And if I look at my account, there is
+also already uh the service account
+right here. So in the income part,
+right, usually when you sell something,
+it goes into your sales income. But
+usually shipping is like like you sell
+something else, right? The service. So
+this is probably the the appropriate one
+to go into. Although you can always
+create a new account called shipping if
+you want to be very specific to that
+particular um charges. But I'm just
+going to use my service for now. Shall
+we?
+Okay. Okay. So, I'm going to do service
+like that,
+right? And then feel free to come up
+with any flat amount that you want that
+way. So, I'm going to say uh 50 B
+shipping.
+There you go. So, then you adding
+another type of things into your uh
+total that your customer needs to pay.
+Okay.
+And you can save and submit.
+There you go. Done.
+Okay. Again, this part doesn't do
+anything to your to your balance, right?
+You have to create the invoice first.
+Okay. Let's do invoice
+and let's see what happen if you uh
+submit the invoice. So, what kind of
+accounting uh accounts get affected?
+Okay. So I'm going to submit the
+invoice. Okay. And then I can view the
+ledger. Okay. And you might have guessed
+that you know now we have shipping. So
+there's going to be the service parts
+that come up, right? And again we log
+that balance as the income because you
+provide service to your customer. So
+it's the additional income that that's
+uh that coming in. Okay. The rest the
+same depth and uh sales the same. Okay.
+Okay. So, I just want uh so you know
+when you uh when you prepare your your
+company uh you can be more like
+realistic like you charge for tax and
+shipping and maybe you have another
+additional charges. Yeah, you can be as
+uh as detailed as you want and actually
+I'm quite interested to see what kind of
+things that you want too. So let me know
+if you want some other things. I'll look
+up for you. Okay.
+Okay. So again, if you think that this
+is tedious, we should create the
+templates for it. There's always
+template for everything. If you think
+that you click too many times, chances
+are there's a template for that. Okay.
+And this one is called the shipping
+templates. Okay. So let's uh let's us
+explore the template for shipping a
+little bit because it has more detail
+that you might want to have. Okay. I
+think this one is going to go for
+selling, right? selling should be
+shipping. Yeah, it's called the shipping
+rule right here. So, it's going to be in
+selling and shipping rule right here
+because certainly shipping is not easy,
+right? There's uh some uh logic to uh
+determine the the price, right? So,
+that's why this template it's a little
+bit more detailed than just the 7%
+something like that. It's not that easy.
+Okay. So when I create the shipping
+rule, then there's a label. So I'm I'm
+just going to say flat rate just to be
+the simplest one. Okay.
+But you you certainly can name something
+else and and explore more. Okay. And
+when you do the shipping, there's a
+there's two side. There's a selling and
+buying. And again, this one when you do
+shipping for buying and it means that
+you actually pay for shipping. Okay. So
+that one is a little different. Okay. So
+let's say selling first. Okay. And uh
+again you have to do the account. Okay.
+So this one uh if you need to be more
+specific, you need to create a new
+account for that. But I'm just going to
+choose service.
+Remember the one that we just choose
+manually. Okay.
+Okay. And
+&gt;&gt; forwarding charges
+of freight and forwarding charges. Oh,
+okay. So let me I I see that name come
+ups a lot. So let me check out where it
+is.
+Probably indirect, right? No, not sure.
+Wait. View expand.
+Oh,
+expense.
+Yeah, it's in it's in expense. Does it
+does it work? If you select it, it
+allows you to select it.
+&gt;&gt; Yeah. Hm.
+&gt;&gt; Does it make sense if it's an expense
+account?
+&gt;&gt; No. Okay. So, uh let me Yeah, a good
+good question. So, so usually if I
+select like shipping account, then I can
+go down to see what's the filter for.
+Okay. So, actually this one doesn't
+filter anything. It allow for all the
+accounts to be used. uh uh my experience
+with this is that first I choose the
+asset and it's uh it doesn't go through
+in terms of the actual uh invoice so I
+have to change it into uh income for it
+to work but if you which I I can try
+expense on my own later but just for now
+I think makes sense for me as an income
+wait should it be expense you what you
+think
+&gt;&gt; purchaser
+Okay. Income. Okay. Okay.
+Okay. Let's try that. Okay. But yeah,
+good good questions. Okay. Okay. All
+right. So, I'm going to choose service.
+Okay. And cost center new name, right?
+We will go through that at the end of uh
+this class. Okay. Let's just use main
+for now. I'm sure. But I'm sure you if
+you use any other pro software
+accounting software they might have cost
+center uh in the other software too.
+Okay. And uh and the shipping amount. So
+this one again you can also do a more
+complicated calculation of your shipping
+but for the simplest one just going to
+be fixed. Okay. So let's say 50 bucks.
+Okay. And actually there are uh you know
+options that I I never use this one.
+Okay. This country thing. So could be
+useful later on. But for now we can
+create the shipping rule like this.
+Okay.
+And then once we do that then we can uh
+we can go back to my purchase order uh
+sales order. Okay.
+And let's check out the shipping rows.
+Okay.
+So customers again.
+And I'm going to do pen.
+Okay. And uh let's do 100.
+And then now I should be able to click
+at my shipping row and you should see
+this come up. Okay. Without and then if
+you click at your shipping row then it
+should uh automatically populate the the
+right amount. Okay.
+There you go.
+Mhm.
+Okay. And then you can proceed with
+whatever you want. Uh you know the the
+the actual sales cycle. Okay. Okay. And
+you know if you look a little bit to
+your right then another thing that
+actually it's a type of charges although
+I never deal with this. You guys know
+about this incore term like I I don't
+know about this that much but I if you
+yeah I should take a look. Okay. So I
+seen this all the time. So, so normally
+there are like shipping and tax that get
+used a lot, but then if you have
+something else, there's nothing
+preventing you from just adding things
+manually if that's uh if that's the
+case. Okay.
+Okay. So, I'm just going to save it and
+just move on. Okay.
+Something like that. All right. Okay.
+Okay. So, shipping's done. Okay. And
+then uh Okay. So return is another thing
+that uh can be quite fun. I don't know
+how I don't know how tired you guys are.
+Okay, but let me show you. Okay, because
+it's very possible that people return
+stuff. Okay, so uh let me explain what
+happened when you return things. Okay.
+All right, so let's uh let's focus on
+some of the uh sales order that has been
+completed, shall we? So this guy just
+forget about it, right? But maybe this
+one in particular. Okay, this one right
+here for me it's completed, right? So
+I'm just going to go here. Okay, and
+let's say let's just say that my
+customer returned my pens. What
+happened? Right. So again, if you want
+to return things, uh the return part,
+it's actually you have to go to the
+delivery.
+Yeah. So think about this. If your
+customer returns stuff to you, it's the
+reverse of the delivery note because
+delivery note is like stuff leaving your
+warehouse. Returning stuff meaning stuff
+coming back to your warehouse. So what
+I'm going to do is I'm going to go to my
+delivery note. Okay. So let's do that.
+Okay. So keep in mind that this is the
+the part where I deliver things, right?
+Okay. But then I can always create
+something called the sales return. Okay.
+Okay. So I'm going to do sales return.
+There you go. Okay. And again when I
+create the sales return, what happened?
+It's the same document, right? It's the
+delivery note again. Same thing. Same
+document. But if you look down, you can
+see that the amount is actually
+negative. So it's kind of reverse
+whatever you just sent out. Okay. And
+again, if the customer returned
+partially, it's okay. You can adjust
+that number according to what actually
+happened. But, you know, at the uh at
+the beginning, we're just going to
+choose the the amount that you deliver.
+Okay. So, I mean, this one probably not
+a good example because I I just did one.
+Okay. But for you, yeah, you can feel
+free to try. Okay. But let's just uh
+keep going, shall we? So, I can hit save
+and I can hit submit.
+Okay.
+All right. So what happened when I when
+I uh submit this documents in term of my
+ledger. Okay. So accounting ledger
+first. Okay. So this part is actually
+reverse of what just happened when you
+deliver right because when you deliver
+your assets goes into your expense but
+when you return then the expense go
+backs into assets very simple right you
+got the asset back so you got more
+assets in the debit part okay but again
+this one is not the only thing that uh
+that occur because again you have to
+have the actual number changing in your
+inventory
+And that part come from stock ledger. So
+if I check my stock ledger, you can see
+that right now is plus one. So stuff
+coming back into my warehouse. Okay. So
+that's a return part, right? Very simple
+in concept but you know if you have it's
+uh kind of hidden in this document. So
+that's a part like that you know and
+each ERP has different ways of doing
+things. So it's uh yeah it's a it's
+quite a high learning curve for for for
+newcomers. Okay. Again I return it right
+but then I haven't taken care of my of
+the money yet right because the the
+customer already pay me. So how how how
+did you uh deal with the situation where
+you get the return stuff? Okay so one of
+the way is to actually
+something called the credit notes. Okay
+I don't know if you heard of it. So uh
+so when you deal deal with the uh like a
+enterprise uh sometime you don't need to
+return the money if you want to return
+the money you can cancel the sales order
+that's that's that's totally fine but
+sometime you can create the credit notes
+that can be used for uh subsequent uh
+purchase okay so let me show you how to
+do this so I'm going to create the
+credit notes
+okay from the return document. So it's
+kind of so you have to be in the
+delivery note and you create the credit
+note right but then what is the credit
+notes actually is right turns out that
+the credit notes it's actually just a
+sale invoice
+but it's the opposite of the sales
+invoice because when you do sales
+invoice you are the one who has credits
+but the opposite of sale invoice is your
+customer has the credits that's why it's
+called the credit notes Okay. And again,
+you're going to see this particular
+marks in here. That's is called the
+credit notes. Okay. So, they so I guess
+in in RPX in particular, I'm not sure
+about the other software SAP. Maybe you
+can uh or find it out soon, but uh the
+credit notes is just the reverse of the
+sale invoice. Okay. All right. So, let's
+come down to see what happened again.
+You can see that the quantity is
+reversed, right? And also the amount is
+reversed too. Okay. And that is the
+mechanism for lower the uh for using it
+subsequently for payment. Okay. All
+right. So this guy has uh has this much
+credit. So I'm going to save
+and submit
+like that. Okay.
+Now it's getting quite complicated. I
+know like lots of things in here.
+All right. Um so let's see uh if we want
+to uh maybe use this credit later on for
+this particular customer. So this pen
+customer one you know when when he buy
+next time he should get some discount
+from from uh from this credit notes
+right. So what so how do we do with
+this? Okay so let's say I sell him
+another next time. So I do another uh
+sales order.
+Okay. So go back to sales order.
+Okay, that's too many things now. Okay,
+let me just create new one just for a
+kick. Okay, so customer like that. Okay,
+delivery. Okay, and then I'm going to
+sell him another pen.
+Maybe I'll sell him two pens. Okay, and
+then it cost 100 each. So he has 100
+credits. So this time he only pay 100.
+But the amount is going to be 200. Okay.
+Saved. Okay. And submit. So this guy is
+supposed to pay me this much.
+Okay. And you know you have to go
+through the cycle which is invoice
+again. So I go through my invoice.
+Okay. Again the invoice is not the part
+where we deduct the amount. So we we we
+keep on going. Okay. So the invoice the
+same. Just charge him 200. I mean I
+guess just uh just just make make him
+liable for 200 B first. Okay.
+All right. But the part where we
+reimburse that amount is actually
+happening in the payment. Okay. So once
+I create the payment,
+okay, this is where you're going to do
+something like normally you don't you
+don't do much in the payment like you
+just kind of keep going and hit save and
+submit. But the credit note is actually
+where you're going to put something in
+here. Okay. So in my payment, if I go
+down, you're going to see that this
+payment uh uses the information from
+this particular sale invoice which uh my
+customer is liable to pay for 200 bucks,
+right? But then I thought he has another
+sale invoice that is the reverse of it.
+So maybe we can choose that one. Okay.
+So I'm going to add another row and
+choose the sale invoice and then the
+name. And so usually you just have to
+look at the one that is negative because
+the one that is negative is the one with
+the credits.
+That's why
+I cannot see the whole thing.
+Hold on.
+Okay. Like this.
+I'm looking for the one that has
+negative 100. Oh, actually maybe
+I don't find it. Let me let me find it
+real quick just to make sure. Okay. So,
+I'm going to do uh sales invoice.
+Okay. And I want to filter. I only have
+one customer. So, I don't need to
+filter. So, okay. So, I'm looking for
+the one with the negative 107. So, I
+guess because this one include text for
+some reason. So, it's actually not 100.
+So, he has 107. Okay. So, fine. 107. It
+is. Okay. So, I'm going to choose this
+one. Negative 107. this one right here.
+Okay. And as you can see that right now
+you have the balance that are cancelling
+one another, right? You have 200 and you
+have the negative 107. So that's the
+part where the credit nos is apply. But
+not yet. This is not the end because the
+system doesn't know how much you're
+going to apply this. Okay. So you have
+to tell the system are you do you want
+to use all uh 107 or you want to use the
+use it partially. Okay. And that is done
+through this this particular field
+called the amount the paid amount. Okay.
+So let's let me show you this. If I if
+I'm charging him uh 200 and I want to
+apply the negative 107. So he need to
+pay 93 bar. So let me write it like this
+93. So you have to put this yourself
+because that part is uh it's going to
+tell the system how much credit you're
+going to use. Okay? And this one meaning
+that I choose I use all of it. Okay. And
+it's going to be display here the
+unallocated amount. Okay. So right now I
+use all my 107 B. So I don't have any
+unallocated amount. Okay. But feel free
+to change the amount on your on the top
+to see if to change it amount like the
+paid amount to be different. Then your
+unallocated amount will be uh reflected
+accordingly. For example, if I were to
+maybe I don't know I don't want to
+choose all. So he has to pay more. Let's
+say 100, right? And then I go down which
+is kind of weird, right?
+Oh, okay. It doesn't change right away.
+Okay, you have to hit save one time
+because this one needs save, I think, to
+uh
+wait, it doesn't save.
+That's in uh Hold on. That's
+interesting. I thought it would be
+change. Let me let me
+93.
+So, what
+total allocated amount? Okay. 93
+unallocated.
+But if I if I change it to 200, then
+yeah, I should change.
+Okay. Yeah, that that's that's right
+because this one changes now. I don't
+understand why the other it doesn't
+happen. And right now my computer is
+acting very strange.
+Okay, I I'll try again. So I say 150
+then the part H
+hold on maybe I get it the other way
+right so if he has 200 oh right here
+what sorry so I think the parts where
+you kind of allocate is this one so if
+if this is the amount that he has and I
+want to allocate this much right so yeah
+so that's the part so I think I might
+get confused here so I think I to look
+from here. Okay. So, so you you kind of
+you kind of have to kind of play around
+with this too so that you choose the the
+right credits, right? So, right now, if
+I say 150, then he only used 50 out of
+107. So, that that's uh that's what it
+is. Okay. And maybe maybe I can go
+through with that to see, but for some
+reason, I thought this one will uh will
+get reflected, but it's obviously not.
+Okay. So, I'm not sure.
+Okay. And then my computer is not doing
+well. So yeah. Okay. Let let me just go
+through with that first. Okay. But in
+the end, uh I can apply 150 here. And
+then I can submit.
+And then uh yep, that's it. Okay. And
+then if I look at my ledger, okay, you
+can see that there are there are parts
+that are uh coming out from my depth.
+Okay. And there are parts that my so
+there are two parts in here. There are
+parts that are from the the things that
+uh customer owe me uh at the beginning
+and there also parts that you know he
+has some credits and then it kind of get
+a balance in here. Okay. So that's how
+it works. Okay.
+And and again, you know, if I if I were
+to do this again, that that person can
+also apply the same payment uh like the
+sale invoice to another payment and and
+use the remaining credits and that way.
+Okay,
+I know that this part is not the most uh
+straightforward. So I I guess I I would
+say that in many ERP system there are
+areas where certain software do certain
+area better. And I would say that this
+one is not too straightforward. It's
+kind of complicated the way that they
+are devised this this kind of activity.
+Okay. Um apply. Yep. Asset account.
+Okay. Yeah, that's that kind of a
+detail. Okay. Okay. Uh I guess almost
+the last topic that I want to show you
+is uh point of sale because you know
+what we have been doing so far it's uh
+selling things in bulk you know like
+buying things in bulk is not it's not
+uncommon but selling things in bulk it's
+you know like you know retail selling is
+probably the big thing in in today's
+business. So if you want to do retail uh
+going through the sales cycle that we
+did uh since the beginning of the class
+is too tedious. You don't want to do
+that when customer come to your store
+and buy one things and you have to do
+sales order sale invoice delivery note
+and payment that's too much. Okay. So uh
+point of sale is the activity where you
+need to sell things quickly and but then
+behind the scene you want the system to
+track in the same way but you need to do
+the liability your asset your expense
+correctly but do it in pretty much just
+one click and this this module allows
+you to do just that. Okay but you need
+to set up a little bit. So, let me show
+you how to do. And it's kind of it's
+kind of fun because after you set it up,
+then you can pretty much just set up
+your retail store with the uh the iPad
+and then just start, you know, doing the
+the cashier. Okay.
+All right. Let's uh let's do it. So,
+first off, I want to create a customer
+because again in ERP when you sell
+something to someone, you need you need
+a customer. Uh, but this time I want to
+do customer. That's called just walk-in.
+So, let's imagine that I also have a
+retail store for my business. So, I'm
+going to go to buying and customer or
+you can just say customer in here. Okay.
+Customer.
+Okay. And this time I'm just going to
+say walk-in customer because I don't
+really care who who they are, right? But
+but there needs to be a customer so that
+um the system can track you know uh the
+amount and things like that. So it's
+going to be individual
+and that's it. Walkin customers.
+Okay. Next up I'm going to go to
+selling.
+Okay. I'm going to create what's called
+the POS
+point of sale profile. So selling and
+point of sale profile
+there.
+Okay.
+Again, this is like a template of uh
+because if you don't do this, you have
+to click too many things. So having a
+profile, it's quite useful. So I'm going
+to add in the new profile. Okay. And you
+can name this anything. So usually you
+name the POS by the location or the uh
+the the the cashier machine. Maybe you
+can do like cashier one, cashier 2,
+things like that. I'll just do cashier
+one.
+Okay. Warehouse. So this is where your
+stuff is getting out of. Okay. So
+usually you like for the real system you
+might need to have a separate warehouse
+for the POS or do a store basically
+right so right now I'm going just say
+store because I think this is where all
+of your stuff is situated okay
+okay and the rest you can leave the rest
+um for now okay and you know this part
+is where if you like have cashier with
+different accounts then you can start to
+limit the access for each of the
+cashier. So this one system can be you
+can do multiple POSOS profile for
+different cashier at the same time. Uh
+it's pretty cool. Okay. Okay. So the
+payment you have to choose the mode of
+payment and usually this is the same as
+when you do the payment entry. So let's
+do something quick like cash. Okay. And
+you can certainly do another type of
+payment but again you need to set up the
+account first which we haven't done it.
+So I'm just going to delete them for
+now. Okay. And make sure that you select
+the default. Okay. So default.
+Okay. So it needs to have one default
+payment for this to work. Usually
+catches uh appropriate but nowadays
+could be QR code. Although you might
+treat QR code as a catch. Okay. And
+again my system my computer is not
+scrolling down. So I I need to drag down
+like this. It's kind of tedious. Okay.
+All right. So next up we're going to do
+uh
+this one accounting again you know when
+you do selling you have to specify some
+accounting okay and you know there are
+pretty much you know the same thing that
+you expect like what is the income
+expense tax and charge right so these
+are the things that if you want to
+charge uh your customer and where does
+the charge go and things like that so
+this one is a default for that
+particular uh activities but uh we can
+leave it blank for now But the one that
+it needs is actually called the write
+off uh account. Okay. So the write off
+account is when there is a m mismatch
+between the money that you take out and
+the money that you return plus the sales
+uh the sales amount because sometimes
+when you do point of sales you can lose
+money or you might just you know re uh
+pay pay the customer the wrong uh the
+wrong return that that could happen. So
+due to the human error sometimes the the
+balance doesn't match. And whenever you
+have that uh mismatch of the balance it
+goes into the write off account that is
+the expense.
+Okay. So in ERP next there is already an
+account called write off. Okay. This one
+is in the expense category. So perfect
+for that one. Okay. And then cost
+center. This one again I will cover this
+one uh very very soon. So just choose
+the one that is available for now which
+is main. Okay. I will cover cost center
+after this. Okay.
+And I think that's it. You can save.
+You got the profile. Okay.
+Okay. Next stop. Okay. So you got the
+profile. So the next stop is called the
+entry opening entry. Okay. So this guy
+right here. Okay. So what it's doing is
+this one. So think about this when you
+do POSOS it usually occur daily or I
+don't know weekly or something right. So
+you have the profile say catchier one
+but then every morning you open the
+entry. So like in the morning you open
+the entry for today and by the end of
+the day you close that entry meaning you
+close the cashier one and then the day
+after you open the the the entry for the
+other day. So almost like that. So
+that's how it works. So that's why we
+create the profile and then we do the
+entry for particular day or a particular
+period that uh that particular cashier
+is active. Okay. So I'm going to do
+opening entry. Okay. And have to create
+another opening entry. Okay. It's a lot
+of clicking at the beginning but yeah
+that's unfortunate. Okay. But you
+already have the profile so we can check
+the profile.
+Okay.
+And this part the opening amount is the
+amount that you put into the cashier.
+Okay? So because you need to, you know,
+sometime you need to pay the customer
+back, right? So opening amount, let's
+say 1,00 5,000 B, something like that.
+And again, the opening amount has to
+match whatever you return at the end of
+the entry plus the sale and something
+like that. If it doesn't match, then the
+right off account, that's what it's for.
+Okay.
+All right. So, you can save
+and submit.
+And now you're ready to sell in the
+retail store. Okay. Okay. So, the next
+part is for some weird reasons. I don't
+really know why, but they don't they
+don't put put that menu on that like
+there's no menu for that POSOS opening
+like active part like so weird because
+if I go to selling you don't there's no
+option for the opening that POS uh page
+for some reason. What you have to do is
+you have to type in here and type POSOS
+and type open point of sale. I don't
+know why like like for me it would be
+very nice if they put this option right
+on the on the navigation but they do not
+okay so I don't know why but if you uh
+open it then you should start to see
+something quite familiar
+right this looks like um the uh the
+system where if you go to the coffee
+shop and they have the the screen right
+and you can even just collapse this part
+so that it just looks like uh the actual
+screen We tried it with the iPad. It
+worked. You can use the iPad and touch
+thing, right? So, right now, if you put
+pictures on it, then you can start
+selling. For example, when the customer
+comes in, right, I can choose walk-in
+customer. Okay? Like this. Actually,
+there's a way to uh default to the
+walk-in customer. You have to put into
+the profile. Okay. And then you can sell
+maybe you can sell pen, one pen, one
+pencil. It's actually I don't have
+pencil, so I'm going to say pen. Okay.
+And again, uh the amount that is
+available is actually uh Oh, okay.
+Actually, I cannot sell pencil because
+there's no price for it. Okay. Uh if you
+haven't sold anything, there's no price
+for it. You cannot sell the POS. I'll
+I'll I'll show you how to put the price
+on it later. But since I already sell a
+lot of pen, so it knows that my pen cost
+20 B, right? I can click on it and then
+you can see the uh uh uh the entries
+here, right? And once you're done, you
+can check out, right? This is for one
+customer, right? You can check out.
+Okay.
+And then you can see that uh the payment
+method. So if you have multiple payment
+methods, then you can uh kind of check
+in uh set it in here. And if you're
+done, you can complete the order just
+like when you uh you know when you do
+with the the system in the uh the actual
+one uh in the retail store. Okay.
+And uh if you want to if you want you
+can connect your uh thermal printer that
+print the long receipts uh and you print
+the receipts from here. Okay. Uh again
+this is for one customer right. We can
+also when the new customer comes in we
+can do new order. Okay. And then just
+start selling things again.
+Okay. So we're going to do another pen
+things like that. Yeah.
+Oh you have to do customer first. Yeah I
+forgot. Okay. customer first and then
+the pen like that. Okay.
+And then check out. So uh help me uh
+sell a couple more couple more orders,
+shall we?
+Like that
+couple.
+I'll just do another one. Okay.
+Okay. I guess uh if you uh like in your
+presentation if you put pictures on it
+will be really nice. You see like the
+hope the picture looks nice. Okay.
+Okay. I just sell it.
+Okay. uh you know once you start selling
+you're going to see that there are you
+know you can check your history you know
+you can go to recent order and you can
+check what's uh you know what what's
+your orders are for for for this
+particular opening okay like this so you
+can do the uh uh this filtering from the
+dropown menu okay something like that
+okay
+and then you can kind of do that okay
+so just sell a couple more orders right
+And you can imagine that this process go
+through uh the whole day for example.
+Okay.
+And what's cool about this is that you
+know once you put all of this in like
+this then it automatically takes care of
+the activity that we did since the
+beginning which is order invoice payment
+and delivery. So basically behind the
+scene it's taking care of that you know
+transaction for you but with just one
+click like this. So very very fast.
+Okay. Uh suitable for retail stores.
+Okay. Okay. But once so let's let's
+imagine that that's the end of the day
+right you sell this many orders right.
+Uh you can close the the the entry like
+closing mean closing the day like you
+know the the the period's done. So I can
+close the POSOS from here. Okay. So
+imagine the end of the day you close the
+uh the profile uh the the opening
+profile. Okay. So close it.
+Okay. And now you have to take care of
+you know whatever left right for example
+it's going to list it. I think it's
+going to list it um things that you sold
+right. Yeah. So all the transaction uh
+that's uh going on it's going to be
+listed in here right and then it's going
+to say that now you get this much right
+but then in the end you have to return
+the money too because you get the money
+in the cashier at the beginning you take
+it out then you need to return what's
+the closing amount in terms of your um
+wait uh wait no no not this one right uh
+yeah yeah Sorry, sorry. Yeah, this is
+the closing amount. So, if you count
+your cashier, right? Let's say you sell
+for 200 B. So, the the system expect
+that the the money in the cashier is
+going to be 5200. But if you don't have
+enough or you have more for some reason,
+then that difference is going to go into
+the write off account, which is your
+expense. So let's say that you uh I
+don't know you make a you make the wrong
+change to your customer and then you
+only have uh 5100
+then that particular 100 bot is going to
+go as your expense in your uh write off
+account. Okay, something like that.
+Okay, something like that. You can
+submit and there you go. You're done.
+Okay, with this retail store. Okay.
+Okay. And just to uh just to show you
+what happened again is that you know all
+of the things that are in here is
+actually enclosed in what's called the
+POSOS sale invoice. Okay, behind the
+scene uh the document that's relevant to
+the point of sale is called the POSOS
+invoice. Okay, let me go back in here. I
+don't need this one. Let me go back.
+Okay, if I go back to my selling, okay,
+and I go to my POSOS,
+where is my POSOS invoice?
+Point of sale is here.
+Yeah, it's POSOS invoice. It's actually
+not in here. I'm wondering why it's not
+in here. POS invoice. Okay. Nope. Okay.
+All right. Uh um okay. It's not here,
+but let me show you this. It says it's
+called the POS invoice. So that's the
+invoice that uh relevance to the Wait.
+Nope.
+Hey, why is that? Did I submit it
+already? Maybe I forgot to submit my
+POSOS or something. Let me see.
+Okay, I submit it already.
+Oh, okay. Okay, I Okay, I remember now.
+Okay. So, the invoice actually just the
+normal invoice. I think if I click into
+it and I check it out.
+Yep. Okay. Yeah, it's the normal invoice
+actually. You can see that, right? But
+this special invoice that come from POS,
+it has this particular setting. Okay.
+And this setting is quite important
+because if you tick like this you know
+it's going to go ahead and you know uh
+perform the uh the payment uh and then
+delivery automatically. So within this
+one documents actually uh encapsulate
+the payment part and also the delivery
+part within the same documents. Okay. So
+that's that's what it is. Okay. And
+maybe I think I can look at the ledger
+to see what's happening inside. Yep.
+Yeah. just one document and you can see
+that's actually involve the sale and the
+stock at the same time. So that's that's
+the mechanism that allows the POSOS to
+work because you need one document that
+takes care of the delivery and the
+payment at the same time. So that's what
+it is. Okay. So it's just a normal sale
+invoice but it takes care of that part
+for you. So that's something that I use
+uh in from time to time actually. So
+like there could be a a situation where
+if I want to create the sales invoice,
+right? Sometimes you might you might you
+might be able to do this too. For
+example, I create the sale invoice and I
+include the POSOS right away with the
+particular profile. And if I do this,
+then actually with just one document, I
+takes care of the payment and the
+delivery at the same time. And this is
+actually usually something that I do
+when I want to connect ERP into the
+outside system. For example like
+shopppee and lassada, right? Do you
+sometime you do the retail store at the
+other system but sometime you want to
+like import the the sales transaction
+from shopppee into your ERP next. And
+the way that I do is to uh get the
+transaction from uh from Shopee and
+create the sales invoice with POS like
+this. it's actually works to uh to sync
+between uh like accounts and and
+inventory. Okay. And that's kind of a
+extra stuff. But yeah, so so there are
+there are tricks like this uh if you
+kind of go in depth into how this thing
+works. Okay.
+Okay. All right. Um Okay. One more thing
+that I want to show you is that right
+now if I do POS. Okay. I think it's
+going to close. Nothing's open. Yep. So
+when you want to do POS, you have to
+make sure that it's actually open. So
+right now it's not open. So I need to
+open one more. So let me just open one
+more thing for you. So I'm going to go
+to my cell, right? And then I'm going to
+open another entry. Okay. So this one's
+already closed, right? So I need to
+let's say imagine this is another day.
+So I'm going to um Oh, actually I
+started that now. And then another
+profile
+and then save
+cashier.
+I need to just catch here.
+Oh, hold on.
+Wait.
+So, it needs another user for some
+reason. Uh, is it because I already
+closed it?
+Yep.
+I think so. Yeah, I already closed it.
+So, hm,
+I remember that part where you need to
+do the uh the catchier parts, but I
+thought you can just do any any user
+obviously not right. Okay, let me let me
+just check this one real quick.
+Okay, the catchier parts there and then
+uh opening. Let's do opening again.
+So maybe the start date should be a
+little bit let's say tomorrow or
+something for that.
+Okay.
+&gt;&gt; Yeah. So I so because the first time it
+doesn't ask me for it. So I'm I'm
+wondering why because this part I used I
+I remember doing that too. I need to
+create another user. For example, if I
+create like a new name like uh cashier
+at uh cmu.com, right? Uh
+like it it will work if I do this. Okay.
+Okay.
+Nope. Okay. Uh he has to be I think he
+has to be uh
+uh let me just keep this one
+row some rows. Okay.
+Might as well just create other row for
+now.
+Okay. Never mind.
+Okay. Yeah. See, first uh I I remember
+doing this. Okay. Because you need to
+give the the cashier the the account
+like who's going to be your cashier?
+Something like that. But the first time
+it didn't ask me for it. So I'm
+wondering why like if if it's ask me
+like this, I'm I'm okay. But the first
+time doesn't ask me. It's kind of weird.
+So anyway, that's what it is. Okay. Then
+I'm going to save. Okay. And then
+submit. So usually if you're not the the
+system manager then you have to be this
+particular uh person to open the POSOS
+like nobody like if you don't give this
+uh specification then nobody can open
+the POS page but since you are the admin
+right so I can always do this
+I think
+oh I need to what
+I have to do another profile Oh, it's
+kind of weird. Ah, it's open already.
+Okay, I cannot make it open. So, this
+one, uh,
+I thought I can do it.
+Okay. I I don't want to be debugging uh
+for you. Uh so let me let me figure this
+out later. I'll I'll I'll explain what
+happened. Usually like there's a time
+and there's a user permission that kind
+of preventing from happening. So uh
+without check things a little bit more
+carefully. I don't uh I can just uh
+might might not be it might it might
+take some time. So let me let me let me
+skip to the the last topic I want to
+show you which is called uh cost center
+because this one is kind of a neat tool
+I think for uh for the accountants.
+Okay. So so normally we uh separate the
+uh the transaction by uh accounts right
+which is normal right we have uh you
+know assets liability and things like
+that but there's alo also another it's
+called dimension but what I I view it as
+another filter. So another filter that
+you can slice your data in a different
+ways and sometime that helps you uh get
+some more insights into your data. Okay.
+So it's called cost center. Okay. So
+usually uh people do it uh by tracking
+or slicing your data by uh segment of
+your organization. So you might want to
+do like cost center for your particular
+department to see like what it
+department is doing exactly. Okay. And
+or you can also do byproducts if you
+want to see if this products is
+profitable or the other one is
+profitable or not. And that way you
+don't need to create you know uh
+different like a huge amount of account
+because you can slice it with the cost
+center. That's the way to do. So uh if
+you if you notice okay I I will just uh
+show this to you. If you go to uh uh uh
+uh general ledger for example, okay,
+you're gonna see that there's a filter
+called C center. It's in here. Where is
+it?
+This guy.
+This one. Okay.
+You will notice that in every uh in
+every financial statements there is a
+filter called cost center. It's actually
+everywhere. Okay. This is a general
+ledger, right? What about uh balance
+sheet, right? What happened? Like if I
+go to my financial reports, right? Like
+balance sheet. How about this cost
+center?
+Okay. How about I don't know payable
+cost center. Okay. So as you you can
+imagine that it's actually everywhere.
+Okay. So if you know in particular what
+you want to separate things by you can
+putting all your trans you can tag your
+document with the different C center and
+you can quickly filter uh I don't know
+your particular section of your
+transaction very quickly and and and
+make it you know more more relevance to
+what you want. Okay. So for example uh
+let's create a new cost center for shall
+we? So I'm going to go to accounting.
+Okay. And it's going to be cost center,
+which is uh somewhere in here. Cost
+center
+chart of cost center. Okay. But I want
+cost center.
+Uh
+actually, I I don't know where it is.
+I'm just going to search for it. Yeah, I
+need this one. Cost center list. Okay.
+Probably probably hiding somewhere in
+here. Okay.
+Okay. And again it's uh it looks
+somewhere like a shell account which uh
+I mean it's another way of of uh
+grouping information right so uh I'm
+going to add another cost center which
+is child for this although you can be
+crazy with it as folder there things
+like that you can be as detailed as you
+want but let's say this one is for the
+uh uh department one
+right so we want to track the uh you
+know all kind of activity regarding
+department one. So I'm going to say cost
+center is department one. Okay. And
+create new and that's it. You got the
+new cost center.
+Okay. So uh let's do this. So let's say
+this department is uh buying something
+right. So purchase order.
+Let's say I add purchase order. Okay.
+And now you're gonna see you're going to
+be using not this one, right? But let's
+say pen factory, right? You're gonna see
+this one. You never used this one
+before, right? The cost center. Okay.
+Now, if it's not uh if you don't tag
+anything, I think it's called main. The
+main is the the default one, but you can
+certainly choose something else like
+department one. And now it's going to
+start tracking uh you know, like tagging
+this one as the department one. Okay.
+Save. Okay. Okay, I need a lot of
+information. So, let's just fill it in.
+Fill it in real quick, shall we?
+Like that. Maybe 10 and then 100. Okay,
+save. Okay. And then submit.
+Okay. And again, you can als you can
+always come back and see that. Okay. So,
+this document uh pertain to this
+particular cost center. Uh if you don't
+do it, it will be main by default. Okay.
+All right. So let's create uh invoice uh
+because again purchase order doesn't do
+anything to your statement. So let's do
+invoice. Okay. And once you do invoice
+again the accounting dimension will uh
+because will become department one
+automatically. Okay. And and this one
+will trigger down to any subsequent uh
+document that you created too. Okay. So
+save and submit.
+Okay. And maybe you could just go
+through with the payment and things like
+that and just kind of go through uh the
+all the purchase cycle. So I'm going to
+create the payment.
+And again this one I think it should
+have the same uh pretty much the same
+thing. Cost center. Yeah. Same thing. So
+the payment also can be tagged with the
+cost center. Okay. Submit.
+Okay. Uh if I go back to my purchase
+order uh if I were to create the
+delivery note or sorry the purchase
+receipt
+again my purchase receipt will also have
+department one. See it's everywhere like
+once you start from the purchase order
+then your choice of the cost center
+exactly trickle down to the subsequent
+documents. Okay. So I'm going to save
+and submit. Okay. Like that. Okay. So I
+got the uh so I got the the purchase
+right. So let me just sell something so
+that you know I can see the profit
+right. So I'm going to create the sales
+order
+and add and add another sales order and
+then customer it's just uh pen customer
+right and then I'm going to do pen. Okay
+and delivery date and then just sell
+something in uh for profit. I don't know
+maybe that's too much. Okay 15.
+Okay. And before I go I need to tag with
+the cost center of department one.
+Okay. And that's it. And then now you
+can go through your sales order. Okay.
+Submit. Right.
+It's going to be uh uh invoice.
+Invoice also has this uh
+hot center. Okay. Already tagged in.
+Submit. Okay.
+And I can do payment. Payment also uh
+will be associating with the cost center
+too. Okay. Save. Submit.
+And then going back to delivery note. So
+I'm I'm going fast because I'm running
+out of time. So that that's why. Okay.
+I'm running out of time. Uh delivery
+note. And again cost center there. Okay.
+So as you can see that it's just one
+little things that you need to adjust
+and the rest you don't have to do
+anything. It will just uh uh get uh
+specified automatically. Okay. Okay. So
+right now the cost center one uh I I put
+it in the sales and the purchase cycle.
+So let's see what happened to the
+department one. Right. What happened?
+Right. So when I go back to my financial
+report, I can go to my balance sheet.
+Right? So right now this is my whole
+company. Right? But then I can always
+come here department one I want to see
+what my department's actually my
+department is doing worse today because
+it's selling things at a loss right and
+again you you get this type of analysis
+without creating additional account
+because think about it you can do the
+same thing by creating an account for
+that department maybe you have the depth
+for department one depth for department
+two but that's going to get too tedious
+in no time So act so so cost center like
+offer you another way of slicing your
+data without creating more uh additional
+account. So uh that's kind of neat right
+so so uh do use that if you if you want
+to try out it's kind of cool like it
+helps you like if you think about this
+if you have like different products and
+you separate products by cost center you
+can see what each product is doing by
+just filtering like this. It's pretty
+cool. Okay. Uh again uh before we go I
+want to kind of interlude you to what
+we're going to do maybe next time if we
+have uh maybe a couple two times we have
+time is that in addition to cost center
+there's another way of grouping your
+data it's called projects. Okay. If I
+were to add the uh sales order.
+Okay. Uh if I go to account dimension,
+there's one called C center, another one
+called project. Okay. So, so ERP next is
+very generous in terms of giving you
+ability to uh group your data. So,
+project is another way of doing. So
+project and cost center is similar but
+cost center is something that uh kind of
+existing in your in your company like
+department or products always exist
+right but project is more like something
+that you come up temporary like for
+maybe you have a new a new idea for a
+development of new product you want to
+do R&amp;D and you want to track just that
+particular R&amp;D which you know it's
+temporary then the project would be a
+perfect uh a way to to group uh that
+transaction relating to that R&amp;D to see
+if maybe that's okay, if not okay,
+something like that. But it works the
+same way as the course center because if
+you were to go back to any financial
+statement for example, you're going to
+see that another way that you can filter
+uh your transaction is project. So cost
+center and project is uh is is kind of
+equivalent in a way that I viewed it. So
+you have tons of way you can do your
+data. So yeah, if you want you can uh
+take advantage of that. Okay. All right.
+So and the very last thing I want to
+show you today is called the period
+closing voucher. Okay. I'm sure as the
+accountant like you go through the
+fiscal year and at the end of the year
+you gota close your uh I guess close
+your account meaning that you know get
+rid of all the income and expense and
+take care of everything and maybe pay
+your investor right so you can do that
+okay so at the end of the fiscal year
+there's a period closing voucher uh and
+that one can be accessed from accounting
+going down and this one right here.
+Okay. So, you will you will be doing
+this, I guess, once in uh uh per cycle.
+Okay. So, so let's let's explore, okay,
+a little bit. It's it's not hard. Okay.
+So, I'm going to do closing voucher,
+right? And transaction dates, right? And
+what physical year you want, something
+like that. And what's the start and the
+end dates, right? And then what are the
+uh uh the I guess the account that uh
+get all the uh difference or the total
+balance. So what do you want? I want to
+pay my creditor maybe. So I can choose
+you know whatever I want to go through.
+Okay. And the remarks
+like that and that's it. Okay. And you
+can submit that. Okay. But keep in mind
+that uh if you do submit this document
+that means that you cannot uh modify
+anything uh at all because it's like you
+set in stone right so sometimes uh what
+I found is that if I if I do this then
+it might interfere with what I want to
+do next because that physical year is
+already closed. So it might be better
+for you not to submit this because if
+you try something else during this
+physical year, it's probably going to
+break. It's probably going to prevent
+you from doing that because it's kind of
+fix the transaction in that year. Okay.
+So if you happen to submit it, you can
+cancel it. It's so it totally okay, but
+it's just the mechanism that prevent you
+from adding any more transaction in that
+year. So, it's gonna you're gonna get
+probably gonna be better off just create
+a new year and then work on from that or
+uh not submitting this document. But
+just want to make sure that you uh be
+aware of this type of documents. Okay.
+All right. So, yeah, I uh I spend all
+the time I have. So, yeah, I'll see you
+next week.

@@ -1,0 +1,624 @@
+Okay. So, uh good afternoon everyone. Uh
+thank you for coming on time. I wonder
+why. Okay. [laughter] So, uh today I
+have a little topics that I think might
+be uh uh kind of useful for you because
+you know we learned about ERP and I
+could have you know teach you more and
+more modules and I think you know one of
+the spirits of ERP is that there is no
+software that is going to be one size
+fit all. It's never going to be the
+case. So uh the ability of the software
+to be able to customize according to
+specific company is actually quite
+crucial. Okay. And uh you know most of
+the ERP allows you to do some type of
+customizations. Uh usually if you buy
+commercial products that customizations
+going to be done done through the the
+parents company. So you have to pay
+somebody to customize for you. Usually
+it's uh it's not cheap, you know, they
+usually charge by hour and uh it's can
+be pretty expensive. And this is where
+the open source ERP shines because for
+open source ERP, they know that you
+don't want to, you know, hire somebody
+to do it and the code is already there
+and if you know how to do it, then you
+are, you have all the ability to change
+anything in the software itself. So
+that's what I really like about open
+source software. you can change
+anything. Okay. So if you want to change
+everything in ERP next technically you
+can but you have to know uh about a a
+little bit more about software. So uh
+there are many levels of customization
+that you can do in ERP next. Today I'm
+going to do just the the the low code
+way where you don't really have to touch
+the code that much. You just have to
+know where to click. Okay. But keep in
+mind that everything that I do can be
+done through the code and like once you
+go into the code then you have all the
+ability to change anything. So it's very
+very powerful. Okay. Uh so let me let me
+just show you uh you know how to
+customize the system but with just the
+uh through the web interface. Okay. So
+I'm going to go through my I think I
+have some uh some sites uh for me to try
+on. So,
+okay, I'm going to choose this one. Oh,
+not this one.
+Uh,
+oh, actually this one. Okay, I'm going
+to take this one.
+Okay. And I'm right at in ERP next.
+Okay. So normally these are the module
+like and usually it offers you a lot of
+uh document uh you know a lot of uh you
+know uh documents for you to type in
+your data but let's just imagine the
+case where you have more uh additional
+needs uh to record some more information
+in your organization and you want that
+information to be linked to the existing
+documents in your in your website and
+your in your sites too because that's
+kind of useful right so Uh the scenario
+that I maybe I can propose is like room
+reservation pretty standard. Uh if you
+look through all of this there actually
+no uh document that uh that's specific
+for the room reservation but there's
+nothing preventing you from creating one
+yourself. So let's create you know the
+system where people can book the room.
+Okay. Uh so for here I'm going to go to
+uh frappe framework because this is kind
+of like the underlying framework uh that
+kind of power the whole thing. Okay,
+there you go. Okay. And in here, uh,
+you're going to see a link called dock
+type. Okay. And the dock type is
+actually the heart of the frappe
+framework. Okay. It's it's this this is
+kind of like the core concept that uh
+that you would have to know in order to
+you know customize it further. Okay. But
+if you go through the dock type, you're
+going to start seeing some familiar
+names. Okay. Maybe I can have a dock
+type name account.
+Yeah, there's a dock type name account
+which is maybe there's a dock type name
+account dimension. A lot of account
+maybe something that might be useful
+with stock entry. Let's say stock entry.
+There you go. There is a dock type
+called stock entry. How about there? Is
+there a dock type called item?
+item.
+Okay. Kind of it's kind of hard to find
+because there's a lot. Okay. Um
+it's in here somewhere, but yeah, right
+here. There you go. There's a doc t item
+there. Is there a dock tie call purchase
+order? I'm sure there are purchase
+order.
+Yes, there is. Okay. Is there a doc tie
+call delivery delivery note?
+Yes, there is. Okay. So, as you can
+imagine that this is actually where all
+the document is being created. Okay. As
+you click into one of this, you're going
+to see the field that has the familiar
+name because you already use it too.
+Okay. So, again, this is where we're
+going to customize. So, if you need to
+customize the existing dock type, this
+is where you would go. Okay. But right
+now, we're going to create a new one uh
+called the room reservation. Shall we?
+So, I'm going to create add dock type.
+Okay.
+And let's just name it something uh
+self-explanatory. So, room reservation.
+Okay.
+And the module it's uh it's where we
+group uh different duct types together.
+That's kind of for uh organization
+purposes. So, since this is kind of like
+a custom duct type, then it makes sense
+to choose uh custom module. Okay. Again,
+this is for for uh just for
+organization. Okay.
+All right. So, and uh I think this is
+all you need to do. Uh the rest of it's
+just more options for you because there
+are many types of dock types and you
+want to create the one with the single
+there's a child table. So, uh we're
+going to skip all of that. I just click
+create and continue.
+Okay. And again if once you create the
+dock type then you are free to start
+building on which information you want
+to start recording. Okay for example if
+I want to reserve a room then I might
+need the name of the room itself. Okay
+so first I think you need to add
+section. So section is where all the
+fields going to be uh located. So just
+add new section. Okay. Once you have the
+section then you can start adding the
+fields. Okay. For for example, I want
+people to type in the room name. Okay,
+so I'm going to add field. And here you
+have a choice of which type of data do
+you uh do you want the user to type in.
+Uh the most basic one is just a text.
+Okay, the text is called data. So this
+is called text, just called data. So I'm
+going to hit data like this. Okay. And
+once you do this, then you have options
+uh on your uh right panel to uh
+customize it even further. For example,
+you might want to change the label.
+Okay. So the label is pretty important.
+You can say room name or something so
+that people know uh this is about the
+room name. Okay.
+And for just the simple text box text
+field, I think this is all you need to
+do. So you're done for the the first
+information. Okay.
+Okay. Now there you go. You can click
+away or uh usually or you can save. Um
+but uh let's say I can click away come
+back. Actually it's all saved. Okay. So
+you don't need to save it yet because
+it's kind of remember everything now.
+Okay. So the next field uh I think it
+might be nice to to know uh the user.
+Okay. So this is kind of the power of
+using this type of uh software because I
+want to add another field. Uh this one
+should be called link.
+Okay. So this one is going to be linked
+to the user. So I maybe who who is
+responsible for this reservations. Okay.
+So I'm going to say link. Okay.
+All right. And this time I'm going to
+say uh contact person. Okay.
+So usually if I if I submit the document
+uh my name is already tied to that
+document but maybe I want to have
+another contact person that does maybe
+maybe not me. So this one is actually a
+good way to show you that if I do link
+that mean that it's going to link to
+other documents in the entire software.
+So you can come up with anything that
+you want if you want to link that
+particular uh document to here. So here
+it would be very uh appropriate for you
+to go to option right. So we're going to
+do option and this is where we can tell
+what kind of link is this going to be.
+Right? So I want to link this field to
+the user. Okay, there is a document
+called users. Okay, so I'm going type in
+user
+like this.
+Okay, and you can click on it.
+Essentially this is actually this is how
+you would link this field into the user
+in your system. So it's it's
+particularly convenient because once
+your system start to have more and more
+user this field is going to be up I mean
+this field is going to reflect that
+change too. So it's kind of dynamic
+links into the list of the user in your
+system. Okay.
+Uh next up maybe we should know the date
+of the reservation right. So we're going
+to go to date.
+Okay. So there are date and date time
+right? So, we're going to do date.
+Okay. And again, I can type in uh the
+name of the field, which is going to be
+date.
+Okay.
+Like that. Okay. So, the rest is just an
+kind of like a user input type. So, you
+can just uh usually just define the
+label when you're done. Okay. Date.
+And then we're gonna say maybe we need
+the time. So we need the time time. So
+if you need date, you have date. You
+need time, you have time. Okay.
+Obviously. Okay. So this is going to be
+so maybe I want to do uh start time.
+Okay.
+&gt;&gt; Time. Okay. And then maybe I want to do
+end time. All right. So maybe I'll do
+end time. So I do another time.
+Do end time.
+Okay. Yeah, that's uh sounds pretty
+good.
+Okay. So, once you're done with this,
+you can hit save now. Actually, you can
+hit save whenever. It doesn't really
+matter, but you know, I haven't I
+haven't saved it yet.
+Okay. And once you're done, okay, now
+you can start inputting the information
+right away. Okay. So, I'm going to go to
+uh room reservation list right here.
+Okay. So, I'm going to go here
+and right away I it looks familiar,
+right? It's it function uh similar to
+how you uh you know you uh interact with
+existing documents. So I I can always
+add room reservations now.
+Okay, that way and again this is all the
+fields that you need, right? Because you
+just you define it yourself. Okay, so
+I'm going to say that room a
+uh and check this one out. If I click at
+the contact person, it's actually linked
+to the user in the system. So I have
+access to the uh current uh data and
+keep in mind that this this field can be
+linked to any document in the system. So
+it's super powerful. Okay. So maybe I
+want this guy to be contact person.
+Okay. And the date you can see that you
+have the date right away. Okay. Time
+right that end time. Something like
+that. Okay. And you can just hit saved
+right away.
+and you're done.
+So right now this information is uh is
+is stored in the database of the system
+already. So this is how easy for you to
+start collecting information and this is
+one of the thing that you know once you
+start to use a system uh people I mean
+if once you use once you start to you
+know uh work in a big organization there
+is always a need to collect this type of
+information always okay and you know
+your go-to solution uh typically would
+be like Google form right but then the
+the the the thing about using Google
+form is that once you do that then
+you're going to have trouble trying to
+link the information back to your
+system. Or if you need information from
+your system, then you have to kind of
+recreate them. Like for example, like in
+my department, if uh if you want to have
+some form by Google form, right? We need
+to type in the faculty name, right?
+Every time you create the Google form,
+you have to type in faculty name because
+the Google form doesn't know about our
+organization. But if you use ERP system
+like this, we can create the new form
+and then link to the user and then that
+field is going to list all the faculty
+name automatically every time. So that
+kind of uh connection between data it's
+actually quite powerful. Okay. Okay. So
+right now I create one uh I guess one
+documents, right? I can go back to the
+room reservation and I can add as many
+as you want, right? and then the new
+user or other user in your system can
+start adding more information. Okay. So
+that's how easy you can uh uh you can
+make the uh collect your data from your
+organizations. Okay.
+Okay. So right now uh let let's uh
+customize things a little bit more so
+that you kind of have a feeling of you
+know how much thing you can customize
+with just this interface. Okay. So I'm
+going to go back to my uh my uh doc type
+again. And then if you if you navigate
+away from here then you can always go
+back to the build and dock type. Okay.
+So go to Fbay framework built and dock
+type. And now if you clear uh the filter
+it should be here. So you have the room
+reservation. Okay.
+And even cooler than that, right now I
+can even search for room
+reservation.
+Oh, doesn't come up. Okay, maybe I
+should if I refresh it one more time, I
+think. Okay, and then room reservation.
+See, now my room reservation is
+functioning like a normal document that
+you always use like you can search for
+it. there's like a report and there's
+all kind of things already built once
+you start to uh once you create the dock
+type. Okay, so it's pretty uh pretty
+powerful. Okay, so what can we do? Okay,
+so one thing that I want to um customize
+is that this is the name of your
+document. So it's actually not I mean it
+looks kind of weird, right? Because this
+is a random string. So maybe we want to
+customize this a little bit more. So we
+can have a called naming. Okay. So you
+can see that there's a naming tabs in
+here. Okay. And uh we can have different
+way of naming. Okay. So if you use
+something like um naming series okay or
+maybe auto increments. Okay. Okay. Then
+as you can imagine that now the
+documents name is going to be uh in the
+uh numeric numeric order. So we can try
+that. Okay. Uh maybe it's a good good
+one to start. Okay. like that.
+Oh, okay. So, I can only do this when
+there's no data. So, once I create some
+data, then I cannot do So, I'm going to
+use something else. Okay. I'm going to
+use expressions. Okay. Like this. Okay.
+And this is where you can do something a
+little bit more uh like a uh coding.
+Okay? Because I can do maybe year. Okay?
+Year.
+Okay? And I can do month day and then
+maybe I can do this.
+Okay. So with this kind of uh expression
+it's going to say that you know it's
+going to take the year, month, day and
+then the increments of the number. So
+let let's try that. See if it's uh if it
+works.
+Save. And then I'm going to go to my
+room reservation one more time. And then
+I'm going to add a new one real quick.
+Room B
+contact person date. Okay. Whatever.
+Now.
+Okay.
+Actually, uh I did it wrong because um I
+need to have the uh [snorts] Sorry.
+[clears throat] I need to have the uh uh
+curly braces
+like this. Sorry. Sorry guys. Has to be
+like this.
+Without the curry bracelet, it doesn't
+know which one is actually the the
+placeholder. So, pardon my mistakes
+here. Okay. So, let me let me let me let
+me let me check if this okay and then
+I'll I'll go back for you to type it.
+Okay. Room C contact person date
+starts end
+something like that. There you go. I got
+it. So, so right now it's uh it's in the
+uh date and uh month and day and then
+with the numeric uh specifiers. Okay. So
+let me delete this one. I don't need it.
+Okay. So So you can do something like
+this if you want. Okay. So actually
+there are many many ways you can do. You
+can even do uh field name. So then if
+you put in maybe room number then you
+can have the room number uh appending
+after the date. So your document name is
+is even more meaningful. Okay. But
+typically you know having the date is
+kind of nice because once you download
+everything then you can sort things by
+date. So, uh, not a bad way to do.
+Okay.
+And one more thing I just I just want to
+show you. Okay. But you don't have to do
+it because we haven't really gone into
+the permission thing yet. But usually
+when you create the documents, you might
+want to limit uh the visibility or the
+ability of the user to do certain type
+of operations. And this is where you can
+specify you know who is going to be able
+to interact with your documents. So I do
+the permission tab. Okay. So right now
+the system manager which is your account
+at the moment can do everything. Okay.
+You can do read, write, delete. Okay,
+and things like that, right? Like this,
+right? But then if you need to have
+another row, okay, which uh there are
+many many and this thing you can
+customize who's going to be who's going
+to be which row. For example, I want
+maybe this guy to only read it, then I
+just limit his uh his access uh
+accordingly. So, uh, you can just try
+something real quick like select another
+row, right? But now this guy, I don't
+want this guy to do anything except for
+just read it. So, if you were to assign
+uh, you know, the row into uh, users,
+then this user which has item manager
+can only read this thing. So, this is a
+way for you to limit because that's kind
+of important. You don't want the whole
+organization to see whatever you have,
+right? uh uh uh edit or write and things
+like that. So pretty powerful again you
+can do you can do a whole thing with
+this. Okay.
+Okay. So this is good enough right? But
+I want to show you even one even cool uh
+cooler feature is you know the the
+ability to share the link for other
+people outside your organization to be
+able to input the data. It's quite it's
+quite nice too. So this is called web
+form. Okay. So let let's see maybe I
+want uh you know the outside user to be
+able to book my room then I can
+certainly do that which I don't know I
+don't know I'm not sure if that's the
+case right but we can do that. Okay. So
+in order to do that we're going to go to
+frappe framework one more time. Okay.
+And right now I'm going to go to
+website.
+Okay. And I'm going to go to web form.
+Okay. So this guy right here. FPE
+framework. website and web form. Okay.
+And web form is something that you can
+have in terms of like link almost like a
+Google Google form link that you can
+send to other people to fill in the
+information. You can certainly do that.
+So I'm going to do web form. Okay. And
+right now there are a couple forms
+inside uh you know one of them you have
+heard you have seen it last time job
+application is one of the web form
+that's uh already come with the system
+right but let's create another web form
+for uh room reservation shall we add web
+forms in here okay and in here we're
+going to type it in room reservation one
+more time okay so think about this as
+the uh the in the gateway for uh the
+outside user to input uh uh data into
+our systems. Okay. And for this we're
+going to do dock type called room
+reservation because that's the one that
+we just created like that.
+Okay. Your actually title can be
+anything. Okay. But then the dock type
+is the one that we just created. Okay.
+And again, if you want to be more
+organized, you can select the module to
+be custom.
+Okay. So, I'm just do that custom.
+Okay.
+And actually, that's it. Let's do the
+first round of this web form and see
+what it can do. So, I'm going to hit
+save and publish. So, right now, if it's
+saved is the uh this is not published
+yet. So nobody can access it. You have
+to publish it first. Okay.
+All right. If you publish it first now,
+you can click this button right here.
+See on the website and try it.
+Okay. Is that cool?
+Oh, you know what? I Okay, but this is
+uh Okay. This is the first the first
+round. You can see that people can
+access it, right? But now, wait, where's
+my field? Like all the field that I
+need. I haven't done that yet. But you
+can see that now the form is kind of
+available, right? Uh so let me go back
+because I totally forgot this. I forgot
+to hit this button, get field. Okay, if
+you hit this button, it's going to go
+look into the room reservation dock type
+that we created earlier and then bring
+in all the fields that uh that we need.
+Okay. And where is it? It's in here.
+Okay. And you can if you want to
+customize even further, you can. And and
+this customization does not affect what
+you did earlier because what you did
+earlier is a dock type. It's like the
+the main core uh the core documents.
+This one more like a uh the interface
+the mask that you put on over your core
+dock type. So if you edit anything in
+here, for example, like the label, uh
+you can feel free to do that because
+doesn't affect the uh the the the
+original uh settings. Okay? But I'm
+going to leave I'm I'm going to leave it
+like this. Okay? And I'm going to hit
+save. Okay? And I'm going to go uh again
+to see on the website. And now you
+should see something like this. So this,
+you know, like a Google form basically,
+right? And this form is actually uh
+public to the uh to the outside users.
+So to test that you can copy the link
+and then open uh incognito windows. So
+this one is like the new users right. I
+can always just paste it in and yeah the
+new user can uh access my site similar
+to how you would do with Google form but
+the the data the user feels is in here.
+It's going to go back into your system.
+So you know it's pretty nice because you
+have a centralized place to uh collect
+all the data right so let's say room D
+okay the contact person right date okay
+start time end time and then hit save
+okay and now I should be able to go back
+to my systems and uh see the uh let's
+see room reservation thing it come comes
+in here so this is the data that came
+out into my database Okay.
+Um, the use case for this, the one that
+I've seen is if you selling something
+and you want the uh uh uh the customer
+to come and place an order on your webs,
+you can al also create a web form like
+this and people can come and place the
+order. Okay? And and things like that
+too. So that's something that you can
+do. And the nice thing is that you can
+customize so that like once you submit
+the order uh it automatically create the
+sales order and things like that. So and
+and then it goes into your flow of uh uh
+process uh very seamlessly. Okay.
+Okay. And uh feel free to customize it
+even further. Okay. So if you uh you
+know type something in here like uh hi
+like uh please enter
+uh please
+okay enter your uh request something
+like that. So you can you can write
+something in here. Okay. Uh
+and then it will show up on the form.
+Okay. I just do the form again then.
+Yeah. So it's kind of so it's normally
+you write something in here tell the
+user what to do things like that. Okay.
+Um and if you want to go into even more
+depth then you can start to customize
+all this field like you can even have
+some you know certain restrictions and
+you know maybe this field you want to
+restrict some users you don't want the
+user to see the entire user in the
+organization. So uh that's more an
+advanced uh customization. Uh but uh for
+for now, this is something that you can
+do right away. And yeah, I think it's
+pretty nice for uh for for for this type
+of ERP to to be able to uh do something
+like this. Okay.
+Okay. So, I think that's uh that's what
+I have. Uh now, I want to see what you
+have too. Okay.

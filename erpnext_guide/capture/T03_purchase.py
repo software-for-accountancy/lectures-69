@@ -1,0 +1,355 @@
+"""Chapter 03 — Purchase. Captures every screenshot used in
+erpnext_latex/T03_purchase/T03_purchase.tex.
+
+    uv run erpnext_guide/capture/T03_purchase.py              # restore START, capture, checkpoint T03_C01..C08
+    uv run erpnext_guide/capture/T03_purchase.py --from 5     # restore T03_C04_*, run sections 5..end
+    uv run erpnext_guide/capture/T03_purchase.py --no-restore # capture on the current site state, save nothing
+    GUIDE_STYLE=spot uv run erpnext_guide/capture/T03_purchase.py   # dimmed variant → img-spot/ (no checkpoints)
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from erpguide import BASE_URL, Guide, Mark, run_chapter  # noqa: E402
+
+TOPIC = 3
+START = "T00_C01_fresh"  # last checkpoint of the previous topic
+
+
+def s1_supplier(g: Guide):
+    g.goto("/app/buying")
+    g.shot("buying-workspace", [Mark(g.sidebar("Supplier"), "1")], crop="full",
+           caption="The Buying workspace. Suppliers are listed in the sidebar.")
+
+    g.sidebar("Supplier").click()
+    g.settle()
+    g.shot("supplier-list", [Mark(g.primary(), "1")],
+           caption="The empty Supplier list. Click \\textbf{Add Supplier}.")
+
+    g.primary().click()
+    g.settle()
+    g.set_value("supplier_name", "Pen Factory")
+    g.shot("supplier-quick-entry",
+           [Mark(g.field("supplier_name"), "1"), Mark(g.field("supplier_type"), "2"), Mark(g.button("Save"), "3")],
+           crop=g.page.locator(".modal.show .modal-content"),
+           caption="The quick-entry dialog. Only the supplier name and type are required.")
+    g.button("Save").click()
+    g.settle(1000)
+
+    g.goto("/app/supplier/Pen Factory")
+    g.shot("supplier-form", [Mark(g.field("overview_html"), "1"), Mark(g.tab("Connections"), "2")],
+           caption="The saved supplier. Once you start trading with this supplier, the "
+                   "\\textbf{Overview} and \\textbf{Connections} tabs list every related document.")
+    g.open_tab("Accounting")
+    g.shot("supplier-accounting", [Mark(g.tab("Accounting"), "1"), Mark(g.field("accounts"), "2")],
+           caption="The \\textbf{Accounting} tab lets you set a default payable account for this supplier.")
+
+
+def s2_purchase_order(g: Guide):
+    g.goto("/app/buying")
+    g.sidebar("Purchase Order").click()
+    g.settle()
+    g.shot("po-list", [Mark(g.sidebar("Purchase Order"), "1"), Mark(g.primary(), "2")], crop="full",
+           caption="Open \\textbf{Purchase Order} from the Buying sidebar and click \\textbf{Add Purchase Order}.")
+    g.primary().click()
+    g.settle()
+
+    today = g.js("() => frappe.datetime.str_to_user(frappe.datetime.get_today())")
+    g.set_link("supplier", "Pen Factory")
+    g.set_value("schedule_date", today)
+    g.page.keyboard.press("Escape")
+    g.shot("po-header", [Mark(g.field("supplier"), "1"), Mark(g.field("schedule_date"), "2")],
+           caption="Choose the supplier and the date you need the goods (\\textbf{Required By}).")
+
+    # Item does not exist yet → create it from the dropdown.
+    cell = g.grid_cell("items", 1, "item_code")
+    cell.click()
+    inp = cell.locator("input:visible").first
+    g.type_link(inp, "Pen")
+    create = g.dropdown_option("Create a new Item")
+    g.shot("po-item-create-new", [Mark(cell, "1"), Mark(create, "2")],
+           caption="The item \\texttt{Pen} does not exist yet. Pick \\textbf{Create a new Item} straight from the dropdown.")
+    create.click()
+    g.settle(800)
+    g.set_value("item_code", "Pen")
+    g.set_link("item_group", "Products")
+    g.shot("item-quick-entry",
+           [Mark(g.field("item_code"), "1"), Mark(g.field("item_group"), "2"), Mark(g.button("Save"), "3")],
+           crop=g.page.locator(".modal.show .modal-content"),
+           caption="Quick entry for a new item: an item code and an item group are enough.")
+    g.button("Save").click()
+    g.settle(1200)
+
+    g.set_grid("items", 1, "qty", 500)
+    g.set_grid("items", 1, "rate", 10)
+    g.page.keyboard.press("Escape")
+    g.settle()
+    g.shot("po-items",
+           [Mark(g.grid_cell("items", 1, "qty"), "1"), Mark(g.grid_cell("items", 1, "rate"), "2"),
+            Mark(g.grid_cell("items", 1, "amount"), "3")],
+           caption="Enter the quantity and the agreed rate. The amount is calculated for you.")
+    g.shot("po-totals", [Mark(g.field("grand_total"), "1")],
+           caption="Scroll down to check the totals before saving.")
+
+    g.save()
+    g.top()
+    g.shot("po-saved-draft", [Mark(g.status(), "1"), Mark(g.primary(), "2")],
+           caption="After saving, the document is a \\textbf{Draft}. Click \\textbf{Submit} to confirm it.")
+    g.submit(confirm_shot="po-submit-confirm", caption="Confirm the submission.")
+    g.top()
+    g.shot("po-submitted", [Mark(g.status(), "1")],
+           caption="The submitted Purchase Order. Its status is now \\textbf{To Receive and Bill}.")
+    print("PO:", g.docname())
+
+
+ASSETS = Path(__file__).resolve().parents[1] / "assets"
+
+
+def first_doc(g: Guide, doctype: str, **filters) -> str:
+    """Name of the oldest document matching the filters (via REST, no page needed)."""
+    r = g.ctx.request.get(f"{BASE_URL}/api/resource/{doctype}", params={
+        "filters": json.dumps(filters), "order_by": "creation asc", "limit_page_length": 1})
+    return r.json()["data"][0]["name"]
+
+
+def view_ledger(g: Guide, label: str, name: str, caption: str, rows=()):
+    """Open the ledger report from the current submitted document and shoot it.
+
+    Most documents have View → <label>; Payment Entry has a plain "Ledger" button.
+    `rows` are texts of report rows to highlight (numbered in order).
+    """
+    if g.has_button("View"):
+        btn = g.open_group("View")
+        item = g.group_item(label)
+        g.shot(f"{name}-menu", [Mark(btn, "1"), Mark(item, "2")],
+               caption=f"Open \\textbf{{View}} $\\rightarrow$ \\textbf{{{label}}}.")
+    else:
+        item = g.page.locator(".page-head:visible button").filter(has_text="Ledger").first
+        g.shot(f"{name}-menu", [Mark(item, "1")], caption="Click \\textbf{Ledger}.")
+    item.click()
+    g.settle(2000)
+    g.page.locator(".dt-row:visible").first.wait_for()
+    marks = [Mark(g.report_row(t), str(i), pad=-2) for i, t in enumerate(rows, 1)]
+    g.shot(name, marks, caption=caption, crop=g.report_area(), scroll=False,
+           within=g.page.locator(".dt-scrollable:visible").first)
+    g.page.go_back()
+    g.settle()
+
+
+def s2b_print(g: Guide):
+    po = first_doc(g, "Purchase Order", supplier="Pen Factory")
+    g.goto(f"/app/purchase-order/{po}")
+    btn = g.page.locator(".form-sidebar:visible button, .form-sidebar:visible a").filter(
+        has=g.page.locator("svg use[href*='printer']")).first
+    g.shot("po-print-button", [Mark(btn, "1")], caption="The printer icon opens the print view of the Purchase Order.")
+    btn.click()
+    g.settle(2500)
+    # A fresh site asks for company details (for the letterhead) the first time you print.
+    title = g.page.locator(".modal.show .modal-title").filter(has_text="Company Details")
+    if title.count():
+        skip = g.button("Skip")
+        g.shot("po-print-company-details", [Mark(skip, "1")], crop=g.page.locator(".modal.show .modal-content").last,
+               caption="The first time you print, ERPNext asks for company details for the letterhead. "
+                       "You can fill them in now or click \\textbf{Skip}.")
+        skip.click()
+        g.settle(1500)
+    g.shot("po-print-preview", [], crop="full",
+           caption="Print preview of the Purchase Order. From here you can print or download a PDF to send to the supplier.")
+
+
+def s3_purchase_invoice(g: Guide):
+    g.goto("/app/buying")
+    g.sidebar("Purchase Invoice").click()
+    g.settle()
+    g.primary().click()
+    g.settle()
+    btn = g.open_group("Get Items From")
+    item = g.group_item("Purchase Order")
+    g.shot("pi-get-items-menu", [Mark(btn, "1"), Mark(item, "2")],
+           caption="On a new Purchase Invoice, use \\textbf{Get Items From} $\\rightarrow$ \\textbf{Purchase Order}.")
+    item.click()
+    g.settle(1500)
+    dialog = g.page.locator(".modal.show .modal-content").last
+    row = dialog.locator(".dt-row:visible, .list-item-container:visible, .list-row:visible").filter(has_text="Pen Factory").first
+    row.locator("input[type=checkbox]").first.check()
+    get = g.button("Get Items")
+    g.shot("pi-select-po", [Mark(row, "1"), Mark(get, "2")], crop=dialog,
+           caption="Tick the Purchase Order and click \\textbf{Get Items}.")
+    get.click()
+    g.settle(1500)
+    g.top()
+    g.shot("pi-filled", [Mark(g.field("supplier"), "1"), Mark(g.grid("items"), "2")],
+           caption="Supplier and items are copied from the Purchase Order.")
+    g.save()
+    g.submit()
+    g.top()
+    g.shot("pi-submitted", [Mark(g.status(), "1")],
+           caption="The submitted Purchase Invoice. You now owe the supplier (status \\textbf{Unpaid}).")
+
+    # Attach the supplier's original invoice.
+    att = g.page.locator(".form-sidebar:visible .form-attachments").first
+    add = att.locator(".add-attachment-btn").first
+    g.shot("pi-attach-button", [Mark(add, "1")], caption="Use \\textbf{Attachments} in the side panel to keep the supplier's original document.")
+    add.click()
+    g.settle(800)
+    g.page.locator(".modal.show input[type=file]").first.set_input_files(str(ASSETS / "supplier-invoice-pen-factory.pdf"))
+    g.page.wait_for_timeout(800)
+    up = g.button("Upload")
+    g.shot("pi-attach-upload", [Mark(up, "1")], crop=g.page.locator(".modal.show .modal-content").last,
+           caption="Drop the file into the dialog and click \\textbf{Upload}.")
+    up.click()
+    g.settle(1500)
+    g.shot("pi-attached", [Mark(att, "1")], caption="The PDF is now attached to the Purchase Invoice.")
+
+    view_ledger(g, "Accounting Ledger", "pi-gl", rows=["Stock Received But", "Creditors"],
+                caption="Ledger entries of the Purchase Invoice: Stock Received But Not Billed is debited and Creditors is credited.")
+
+
+def s4_payment(g: Guide):
+    pi = first_doc(g, "Purchase Invoice", supplier="Pen Factory")
+    g.goto(f"/app/purchase-invoice/{pi}")
+    btn = g.open_group("Create")
+    item = g.group_item("Payment")
+    g.shot("pi-create-payment", [Mark(btn, "1"), Mark(item, "2")],
+           caption="From the Purchase Invoice choose \\textbf{Create} $\\rightarrow$ \\textbf{Payment}.")
+    item.click()
+    g.settle(1500)
+    g.set_link("mode_of_payment", "Cash")
+    g.top()
+    g.shot("pe-mode", [Mark(g.field("mode_of_payment"), "1"), Mark(g.field("party"), "2")],
+           caption="The Payment Entry is pre-filled. Choose the \\textbf{Mode of Payment} (Cash).")
+    g.field("paid_amount").scroll_into_view_if_needed()
+    g.shot("pe-amount", [Mark(g.field("paid_amount"), "1")], caption="The amount to pay is taken from the invoice.")
+    g.save()
+    g.submit()
+    g.top()
+    g.shot("pe-submitted", [Mark(g.status(), "1")], caption="The submitted Payment Entry.")
+    view_ledger(g, "Ledger", "pe-gl", rows=["Creditors", "Cash"],
+                caption="Ledger entries of the payment: Creditors is debited (debt goes down) and Cash is credited.")
+
+
+def s5_purchase_receipt(g: Guide):
+    po = first_doc(g, "Purchase Order", supplier="Pen Factory")
+    g.goto(f"/app/purchase-order/{po}")
+    btn = g.open_group("Create")
+    item = g.group_item("Purchase Receipt")
+    g.shot("po-create-pr", [Mark(btn, "1"), Mark(item, "2")],
+           caption="Go back to the Purchase Order and choose \\textbf{Create} $\\rightarrow$ \\textbf{Purchase Receipt}.")
+    item.click()
+    g.settle(1500)
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("pr-items", [Mark(g.grid_cell("items", 1, "qty"), "1"), Mark(g.grid_cell("items", 1, "warehouse"), "2")],
+           caption="Check the accepted quantity and the warehouse the goods go into.")
+    g.save()
+    g.submit()
+    g.top()
+    g.shot("pr-submitted", [Mark(g.status(), "1")], caption="The submitted Purchase Receipt.")
+    view_ledger(g, "Stock Ledger", "pr-sle", rows=[], caption="Stock Ledger: 500 pens came into the Stores warehouse.")
+    view_ledger(g, "Accounting Ledger", "pr-gl", rows=["Stock In Hand", "Stock Received But"],
+                caption="Accounting ledger of the receipt: Stock In Hand is debited, Stock Received But Not Billed is credited.")
+
+
+def s5b_chart_of_accounts(g: Guide):
+    g.page.set_viewport_size({"width": 1440, "height": 1500})  # tall page for the tree
+    try:
+        g.goto("/app/account/view/tree")
+        g.settle(1500)
+        # Expand the path down to the accounts we care about (clicking toggles a node).
+        for label in ["(Assets)", "Current Assets", "Stock Assets", "(Liabilities)",
+                      "Current Liabilities", "Accounts Payable", "Stock Liabilities"]:
+            g.page.locator(".tree-link:visible").filter(has_text=label).first.click()
+            g.settle(600)
+        names = ["Stock In Hand", "Stock Received But Not Billed", "Creditors", "Cash"]
+        marks = [Mark(g.page.locator(".tree-link:visible").filter(has_text=n).first, str(i))
+                 for i, n in enumerate(names, 1)]
+        g.shot("coa", marks, crop=[g.page.locator(".page-head:visible").first,
+                                   g.page.locator(".tree:visible").first], scroll=False,
+               caption="Chart of Accounts after the full cycle: Stock In Hand holds the 5,000 of pens, "
+                       "Stock Received But Not Billed and Creditors are back to zero, and Cash went down by 5,000.")
+    finally:
+        g.page.set_viewport_size({"width": 1440, "height": 900})
+
+
+def s6_partial_and_rejected(g: Guide):
+    # Second Purchase Order — create the supplier from the link field this time.
+    g.goto("/app/purchase-order/new")
+    inp = g.input("supplier")
+    g.type_link(inp, "Pencil Factory")
+    create = g.dropdown_option("Create a new Supplier")
+    g.shot("po2-create-supplier", [Mark(g.field("supplier"), "1"), Mark(create, "2")],
+           caption="A new supplier can also be created straight from the Supplier field.")
+    create.click()
+    g.settle(800)
+    g.set_value("supplier_name", "Pencil Factory")
+    g.button("Save").click()
+    g.settle(1500)
+    today = g.js("() => frappe.datetime.str_to_user(frappe.datetime.get_today())")
+    g.set_value("schedule_date", today)
+    g.page.keyboard.press("Escape")
+    cell = g.grid_cell("items", 1, "item_code")
+    cell.click()
+    g.type_link(cell.locator("input:visible").first, "Pencil")
+    g.dropdown_option("Create a new Item").click()
+    g.settle(800)
+    g.set_value("item_code", "Pencil")
+    g.set_link("item_group", "Products")
+    g.button("Save").click()
+    g.settle(1200)
+    g.set_grid("items", 1, "qty", 1000)
+    g.set_grid("items", 1, "rate", 5)
+    g.page.keyboard.press("Escape")
+    g.save()
+    g.submit()
+    po2 = g.docname()
+
+    # Invoice + payment (happy path, no screenshots needed).
+    g.open_group("Create"); g.group_item("Purchase Invoice").click(); g.settle(1500)
+    g.save(); g.submit()
+    g.open_group("Create"); g.group_item("Payment").click(); g.settle(1500)
+    g.set_link("mode_of_payment", "Cash")
+    g.save(); g.submit()
+
+    # First receipt: only 900 accepted.
+    g.goto(f"/app/purchase-order/{po2}")
+    g.open_group("Create"); g.group_item("Purchase Receipt").click(); g.settle(1500)
+    g.set_grid("items", 1, "qty", 900)
+    g.page.keyboard.press("Escape")
+    g.shot("pr2-partial", [Mark(g.grid_cell("items", 1, "qty"), "1")],
+           caption="Only 900 of the 1,000 pencils are accepted on the first delivery.")
+    g.save(); g.submit()
+
+    g.goto("/app/purchase-order")
+    row = g.page.locator(".list-row-container:visible, .list-row:visible").filter(has_text="Pencil Factory").first
+    g.shot("po-list-partial", [Mark(row, "1")], crop="main",
+           caption="The second Purchase Order is still \\textbf{To Receive}: 90\\% has been received.")
+
+    # Second receipt: remaining 100 → 50 accepted, 50 rejected.
+    g.goto(f"/app/purchase-order/{po2}")
+    g.open_group("Create"); g.group_item("Purchase Receipt").click(); g.settle(1500)
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("pr3-prefilled", [Mark(g.grid_cell("items", 1, "qty"), "1")],
+           caption="The next receipt is pre-filled with the 100 pencils still outstanding.")
+    g.set_grid("items", 1, "qty", 50)
+    g.set_grid("items", 1, "rejected_qty", 50)
+    g.page.keyboard.press("Escape")
+    g.set_link("rejected_warehouse", "Finished Goods")
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("pr3-rejected",
+           [Mark(g.grid_cell("items", 1, "qty"), "1"), Mark(g.grid_cell("items", 1, "rejected_qty"), "2")],
+           caption="Accept 50 and reject 50. Accepted + rejected must equal the quantity delivered.")
+    g.save(); g.submit()
+    view_ledger(g, "Stock Ledger", "pr3-sle",
+                caption="Stock Ledger: accepted and rejected pencils go into different warehouses.")
+
+
+SECTIONS = [s1_supplier, s2_purchase_order, s2b_print, s3_purchase_invoice, s4_payment,
+            s5_purchase_receipt, s5b_chart_of_accounts, s6_partial_and_rejected]
+
+if __name__ == "__main__":
+    run_chapter(TOPIC, "T03_purchase", START, SECTIONS, sys.argv[1:])

@@ -1,0 +1,2877 @@
+All right, good afternoon guys. So, uh
+welcome to I guess another uh class for
+the ERP next module. So, today actually
+there will be the last kind of like the
+main lecture for uh for the programs.
+Although I was thinking that if next
+week the it didn't take too long for the
+presentation. Maybe I'll I'll uh add
+some site I guess site information on
+you know like miscellaneous thing that I
+that I thought might be uh that I think
+might be useful for you guys to for
+example like the customization and I
+don't know what else uh I'll I'll I'll
+pick a couple couple topics small topics
+for you uh to uh next week but today
+it's going to be quite a a large module
+which is HRMS so human resource manage
+management systems you know But I guess
+if you uh run a company the the most
+valuable resources and the most uh
+challenging to manage resources would be
+human because human is probably what
+going to kind of make your company you
+know succeed or fail and human has a lot
+of things to manage because as you know
+we are quite complicated right so that's
+why the the module that's creating for
+manage your human resource is actually
+one of the biggest module in ERP next or
+I would say in any ERP system HR is
+probably is going to be huge. Okay. So
+if I go to uh a site for example this
+ERP website right uh as you can see here
+the uh the menu here doesn't say
+anything about HRMS because uh
+originally uh the the HR module it's uh
+situating in one of these menu uh menu
+okay it's one of the submen here but it
+grows to the uh to the uh to the extent
+where it's it's actually better to
+separate it out to be a kind of like a
+separate uh application inside your ERP
+next. So that's why if you want to
+access the human resource module, it's
+actually come from here.
+So it's uh uh I mean technically this is
+this is called an an app. Okay. So uh
+let let me go back a little bit. So uh I
+guess I mentioned it in the first class
+that ERP next is actually built on
+another framework which is called the
+frappe framework. So uh the the main
+framework that that powers everything
+that you see here is actually this one
+over here frappe framework and from that
+frapppay framework they built ERP next
+on top of it. So that's why that's this
+is what we have been using so far for
+all the module. Okay. Uh so HR used to
+be one of the little things in ERP next
+app right but then it grows to be to the
+extent where it makes more sense to
+separate it out into another application
+inside your uh frappe framework. So
+that's why uh for the newer version of
+ERP next uh the HR module which is
+called Frappe HR it's actually kind of
+like sit alongside the ERP next. So as
+you can imagine that you know the
+complexity of it become quite um quite
+large that that's why you know the uh
+the level of the module become an
+application uh nowadays. Okay but even
+though it's kind of like a separate
+application the the data the the data
+from ERP next can be linked into HR and
+vice versa very very seamlessly. So it's
+uh it's very well integrated in in that
+sense. So you do not lose any
+functionality by separating uh the HR
+module out like this. Okay. Another
+module that is planned to separate it
+out is actually CRM. So customer
+relationship management. So in the
+future uh it's it's very very likely
+that this menu will contain another FRAP
+CRM uh separated out from from ERP next.
+So, so I guess I'm I I'm I'm not too big
+on I I haven't dived into CRM world yet,
+but I suppose that's is another thing
+that is very very complicated. So,
+that's why uh uh the the road map
+exists. Okay. Anyhow, okay. So, let's
+dive into uh HRMS uh as far as I can,
+you know, conjure up all the information
+for you. I don't know everything, you
+know, I I'm not uh a professional HR
+guy. So, but I I play with this uh for a
+bit and I want to show you how it how it
+works, okay? To to a certain level,
+okay? Uh and then the link that I show
+you here is mostly just diagram because
+it's kind of too big into put into like
+the lecture. So, I'm going to kind of
+show you from from this perspective.
+Okay. So uh when you talk about HR so I
+want to tell you about the the whole
+structure because uh when you set set up
+this thing you have to think about how
+do you want to divide your your your
+human resources into like different uh
+groups and divisions and department and
+things like that. So there are certain
+terms that will come up you know along
+uh throughout the uh the uses of the
+module. Okay. For example there's a
+concept called branch. Uh this one is
+pretty uh uh straightforward right? So
+usually typically people uh separate the
+branches by location. So a bigger
+company might have the branch in New
+York and in uh you know New Jersey and
+whatever. So usually just location but
+it doesn't have to be right branch
+right. Yeah. Uh again you can also
+create you know branches like this. So
+why don't we uh just uh kind of go visit
+where where it is right. So if I go back
+to my uh ERP next right? If I go to
+Frappe HR. So I want to go to the
+overview section because this is where
+kind of like the the the structure of
+your uh HR your company is uh listed
+here. Okay. So first of all maybe I I
+should have mentioned this. So uh when
+you go to overview then maybe the first
+thing you should look at is a company
+right because company. So let's see if I
+click at my company then yeah I have my
+I have one company obviously but you can
+also create more company right and then
+in a company there are there can be many
+branches so uh for example you can have
+branches here so maybe I'll just add one
+just so that you know we have something
+we can select from okay so I'm going to
+add branch okay and usually you just say
+I don't know main branch or something
+Okay,
+that's it. Okay,
+from what I see so far, this one is
+mostly just for um selection and
+filtering. It doesn't do anything in
+terms of the logic that much as far as
+far as I've seen. Okay, the next thing
+is the department. Okay, so the
+department is very very kind of
+straightforward too, right? So
+specialized function of area or
+division. Okay. So, let's look at the
+department that uh is already in the in
+the software, shall we? So, I'm going to
+go back to my uh HR again overview and
+then let's check out the department to
+see what uh what's what do you have uh
+at the beginning, you know. Okay. So, uh
+so mostly this one will mirror the
+module in the ERP because ERP usually
+separate the the function by department.
+So, you know, accounts, uh, marketing,
+sales, purchase, and and so on. And
+there's nothing to prevent you from
+adding more department. Okay? If you
+ever have more, okay? Uh, it's, uh,
+right now it's a good uh, it's a good
+time to maybe customize a little bit
+because let's say that we want to uh,
+hire a new junior accountant and then we
+want to manage uh, you know, all the
+activity that that the new hired will
+will do in our company. So let's check
+out the accounts department. Okay. So
+I'm going to click in here.
+Okay. So there are uh couple options you
+can do uh within that department. Okay.
+And I think setting setting things up
+here it's actually nice because then uh
+we don't have to set a lot of things per
+per employee because we just say that
+the employee belong to this department
+and some of the setting from here will
+apply automatically. The one that I'm
+looking for uh specifically is actually
+the approver. Okay. So uh as you will
+see later on that we uh we we need some
+approver for uh leave for um uh I guess
+I guess leave is the the main thing that
+I want to do but um and on shift request
+and leave and expense and things like
+that and usually if you don't set it
+here then you have to set it per
+employee which is kind of tedious. So I
+want to set it here right now that if
+anybody belong to this department and if
+they want to you know uh request the
+shift then they need to be they need to
+go through me. Okay. Again if they want
+to apply for the leave application then
+they have to go through me too. But
+certainly you can set somebody else if
+uh if you have more employee. Okay. But
+right now we only have uh one user in
+our system. So I'm just I'm just set out
+the approver to be me. That's all.
+Again, you can also set this uh per
+employee too. So you can do fine grain
+uh customization but usually per
+department kind of makes sense, right?
+Okay. So that's uh so I said add list of
+approvers here. Okay. So the next thing
+is the uh destination. So a designation.
+Okay. So designation is is basically the
+job title when you you know promote your
+job opening then yeah that's like senior
+accountant and and so on right so let's
+check out the designation that's
+available in our system shall we
+go back to the overview okay and let's
+check out the designation
+okay And you know right off the bat
+there are many many um kind of like a
+default or typical uh job title that you
+can uh that you can customize right
+so again let's uh let's uh focus on the
+accountant designation because you know
+as appropriate for this class right
+um so uh the one that I think might be
+nice to set it right now is the skill
+because this one will be used in the uh
+the job uh acquisition I guess the job
+uh uh the job interview later on. Okay.
+So, I want you to uh set you know
+whatever the skill that you need for the
+new applicants to have for this job.
+Okay. For me, I don't know. I I'm not an
+accountant. So, but I think that all
+accountant should have skill called
+Excel.
+Okay. And I guess you know like very
+good at Excel or something like that,
+you know.
+Save and see I have one skill. Okay. So
+maybe just add couple ones that make
+sense for you. Okay. Uh even tax expert.
+Okay. No tai text.
+Something like that. You know like
+whatever skill you need for this title.
+Okay.
+Mhm.
+uh don't uh don't forget to hit the
+create news because actually all of this
+is another document that can be linked
+into performance.
+So I'm not going to go through the
+performance uh in this in uh today but
+uh all the skill can be relating to
+whatever you know like the the employee
+uh performance uh and then the skill
+that they have and things like so there
+are uh like this this setup actually
+will be used later on uh during the the
+employee life cycle but well we're not
+going to go through that right now but
+this one just you know uh whatever makes
+sense to you okay so I'm going to save
+it right
+okay what else I'll ask you here. Okay.
+So, next job is going to be great. So,
+there are many things in here. So, so
+the grade is like if you have uh
+accountants then maybe there's many
+level. So, typically like junior,
+senior, mid senior, whatever. So, maybe
+we'll just add couple ones here so that
+uh it's uh it's uh there's something to
+populate when we actually have the
+employee. Okay. Okay. So, I'm going to
+go back here and back one more time and
+I'm going to go for overview. Right. HR
+overview and great
+like that. Okay.
+Okay. So, right now it's empty. So,
+maybe we'll just add something called
+junior accountant, right?
+And actually the grades uh you know what
+it's used for is how you know the
+salary, right? When you up when you got
+higher grades, you should get more paid.
+And this is another way that you can
+kind of set the the the pay uh the
+payment automatically. So you set saying
+that the junior accountant get this much
+pay uh base salary it's called base
+salary and then the senior gets this
+much uh base salary and then when you
+when you have the promotion in your in
+your company then what what is actually
+do is to change the grade and then the
+salary the base salary kind of change it
+automatically. Okay. But in this if you
+want to set that you have you have to go
+through the salary structure which we
+have which we uh haven't done this now.
+So I'm going to skip this part first.
+Okay. We we'll come back to this if it
+makes sense uh later on if we have time.
+But for now I just create it. But keep
+in mind that this one is actually tied
+to the base salary. So that that's the
+uh that's the whole reason why we have
+the grade in the first place right the
+pay is different. Okay. So right now I'm
+just saved it you know. But um if later
+on we have uh we have created salary uh
+templates then we can add it here. So
+whoever has this grade will get typic
+automatically get you know a certain
+type of salary uh structure uh
+automatically. Okay.
+All right. So the grade something like
+that the position right. Okay. And okay
+that's what we did and the employment
+type. So this one also pretty
+straightforward right? Sometimes you
+have part-time, you have full-time. Uh I
+cannot find this uh this menu in here,
+but it's uh it's something that we can
+set or find it from here. So employee
+type. Okay. So I don't know why they
+don't list it in here, but I can just
+say employee.
+What type? Wait, what? Employment type.
+Not employee employment type. Uh type.
+Okay. So, uh I'll just search it from
+here. Okay. And again, this one is very
+uh it's quite straightforward, right?
+There are full-time, part-time, and
+other things that you know you might
+want to uh specify for your uh whoever
+working on your company, right?
+Okay. So, this one you will be uh you
+will uh I guess there will be a list
+that you can use and again you can also
+create more employment types if you
+want. Okay.
+Okay, that's it. Okay. Uh next stop we
+are going to do some uh light setup
+because this one will be useful later
+on. We want to do like leave management,
+we want to do the payroll thing and I
+found that if you don't set it here, you
+have to come back later. It's kind of
+annoying. So let's let's do it now.
+Okay. So the first thing is that when
+you do uh you know when you want to take
+attendance of people, you need to know
+if you know this is a holiday or not so
+that you don't uh not mark them as the
+absent. Right? So, let's set up the
+holiday first. Okay.
+So, in here, we're going to go to uh
+actually we can go to from anywhere, but
+I think that should be um maybe we'll
+just search for it then. Holiday. Okay.
+So, holiday list.
+Okay. And for you, it should be empty.
+I'm not sure uh because this is a brand
+new site. So, for me, it's empty. If
+it's not empty, you should be fine. But
+I'm gonna add holiday for for this is a
+good time because this is a new year. So
+we're gonna add the holiday starting
+from January to uh December this year.
+So I'm going to say the holiday of 2026.
+Okay. Uh it's going to go from January
+the 1st to the December 31st.
+Okay. And then we're going to add the
+weekly. So there are two things you can
+do. So you can add weekly holiday. So
+for example, maybe you know it's very
+customary for uh you know the uh the
+company to have at least Sunday off. No
+sorry Sunday you know uh a lot of the
+company in Thailand do work on Saturday
+you know. So but typically Sunday is uh
+it's a it's a day off. So I'm going to
+mark Sunday right I'm going to add to
+holiday. Okay. So right now if you uh
+see the the the entries then you'll see
+that these are the these are all the
+Sundays. uh this year. Okay. But
+certainly this is not the only holiday,
+right? You can have the local holiday.
+So this is typ this is kind of nice
+because uh if I go to the local holiday
+and I select Thailand, I mean you can
+select your country if you want, right?
+Uh it has some uh pretty accurate list
+of of local holiday. For example, for
+Thailand, there are which is a mega
+holiday on in April. uh you can see that
+it's uh it's actually in it's actually
+the descriptions in Thai. This is kind
+of so some some so I guess some Thai
+developer must have contribute to this
+module so that uh the uh the Thai
+language comes up to you. So the
+description but it's uh it's quite
+accurate actually. Okay. So you can uh
+and then if if this is not you know
+enough or you want to make any changes
+then you can also click on any of this
+and delete them. You can add the entries
+manually if it's like something that
+local to your company. So, so
+essentially this one will be like a
+template for calculating for determine
+whether the employee is absent or not.
+Okay. So, I'm going to leave it like the
+the default Thailand thing which is like
+a local and then the Sunday which is
+typically the case for most company.
+Okay. So, now I got the holiday right.
+So uh another trick that I that that
+might be uh nice is that I'm going to
+add this thing to the company so that
+the the program knows that if it cannot
+find the holiday just look into the
+company default. Okay. So from here I'm
+going to search for company
+company list which is you know the the
+our company right so this one right
+here. Okay. And I'm going to add the
+default holiday list to to be here.
+Okay. Okay. So what this does is that
+you know in any document that needs to
+to know the holiday uh it's going to
+search for different places because
+there there are many places that you can
+specify the holiday as you will see I I
+will point that out to you but then
+eventually if it cannot find any place
+where it lists the holiday it's going to
+go to the company and and find out here
+so that at least you have a fall back
+you know if uh if if the the the
+software in any particular place uh need
+to know the holiday. So, this one is a
+good uh kind of good for uh uh fallback
+uh option, I guess. So, I'm going to hit
+save. Okay. And I'm done with the
+holiday parts. So, holiday done. Okay.
+Next up is I want to uh show that you
+know when you do the payroll, you can
+kind of uh set up the income tax, which
+is kind of always a headache for people.
+So, let's let's try that out. So in
+order to do that, we need to set up an
+account to take care of the uh entry for
+the income tax. Okay. So I'm going to go
+to the chart of accounts, which is the
+place where we set up all the accounting
+stuff, right? So charge of accounts.
+Okay. And income tax is something that
+we uh as the uh company we withhold it
+from uh the uh the [snorts] employee. So
+we have to pay back to the government
+later. So this not our money. It's a
+government money. So I think it probably
+going to make sense if we put it in the
+liability because we owed uh government
+money. So I'm going to put it into the
+liability. Okay. And then current
+liability and duty and taxes. So right
+now for the new brand new sites, uh we
+only have the the VATS. Okay. But so I
+can add a new one called the income tax
+for example. So uh I'm going to go to uh
+the duty and tax, right? And then I'm
+going to add child. And this one I'm
+going to say income tax.
+Okay. And the account type should be
+tax. Okay. And the rest is you can leave
+it blank.
+Yeah. Again, a lot of setup for HR.
+That's that's always the case for the
+the the this system. No matter no matter
+where you use it's a lot of setup. So
+great new. Okay. So so right now I have
+uh in addition to VAT right I have
+income tax uh ready for for this
+particular um act uh process. Okay.
+Okay. Next up uh I'm not sure why but
+this one just came up uh recently. uh
+meaning that there is an account that's
+called payroll payable which uh I mean
+it's already there but for some reason
+for for for the new version of ERP next
+it's the the option is set incorrectly
+and it uh it prevent me from submitting
+the payroll so we have to fix it a
+little bit so that our payroll process
+is smoother okay so I'm going to go to
+um payroll payable so it's going to be
+under the account payable
+and I want Uh I want you to edit this
+one. This accounts called payroll
+payable. So essentially this is the
+money that we owe our employee when we
+need to pay out this salary. Okay. So
+this one if you edit it
+you can click here and you edit this
+account. For some reason this one needs
+to be uh as needs to be type payable
+right here.
+Right here. Okay. So can you help me set
+the account type to be payable? So this
+one this this uh this fix is not
+required of previously uh in the
+previous version for some reason the
+newer version this one's gone. So I got
+some problem when I when I experiment
+with it. So this uh and I'm sure that
+the next in the next version people's
+going to find this and they're going to
+fix it later. And that's again the uh uh
+the open source software. So people you
+you kind of have to wait for uh uh the
+developer people to catch this and then
+they'll they'll report it or you can
+report it yourself. If you uh know the
+system, you can certainly help them too
+if you uh if you're capable of help
+them. Okay. [snorts] Okay. All right.
+I'm going to keep save. So you have to
+hit save too. Okay.
+All right. So as far as I'm concerned,
+these are the things that I want to set
+up there. There might be more because
+there always a little things that I've
+missed and and you'll see it's quite the
+uh detail system. Okay. All right. So,
+uh we can start our journey which is the
+recruitment. So, let's say we don't have
+anyone in our company. We want to hire
+the accountant. So, first we're going to
+do the recruitment. Okay. And uh you
+know the uh the process is kind of
+listed in the HR and then under the
+recruitment recruitment kind of subm
+module.
+So I'm going to go to this particular
+subm module recruitment.
+Okay. And first uh we need to do job
+opening obviously right. So let's uh
+open for the job right now. So I'm going
+to go here. You can you can click here
+or you can click uh below here. That
+doesn't matter. Okay. I'm going to click
+at the shortcut called job opening.
+Okay.
+And then I'm gonna add a job opening.
+Okay. And uh so you can come up with
+anything that you want. Okay. This have
+to follow me. But maybe I'll just do the
+uh junior accountant. Okay. So junior
+accountant. Okay. Usually it has it
+probably make more sense to be more
+specific than this. Okay. So or
+whatever. But all right. So the first
+designation. So this is the kind of like
+a a job title. So maybe this one can be
+something more broad or something more
+specific. I'm not sure but this one is
+actually accountant. Okay. So the title
+can be anything but this designation
+this is where uh it ties to the setting
+that we had before in our system. The
+title you can just do whatever. Okay.
+Like maybe job opening something like
+that. Okay.
+Okay. And uh uh if you want to specify
+the close that's fine but I'm just leave
+it like this. Okay. And maybe you can uh
+fill in some of the details because all
+of this we have talked about it. For
+example, the employment type. So maybe
+this one is full-time.
+Okay. So that's where it comes uh you
+know that's that's where all of the list
+or the setup comes in handy. So you can
+have all the option available, right?
+And then the department uh I think it
+will be the accounts. Yeah.
+Again, if you set it as the accounts,
+then order the setting in your
+department, it's going to be applied
+when this guy, I don't know, whoever,
+whoever this is going to come into our
+company. Okay? And the location is the
+branch. So, we only have main branch.
+So, just set it in like this. Okay?
+And if you uh if you want to put some
+more description uh so you you might as
+well can. So looking for competent
+uh junior
+accountant, you know, very good pay.
+Okay.
+All right. And I want you to make sure
+that you uh uh make this uh
+enable. Okay. Can you select this one
+too? So as you can see that this one is
+particularly useful if you want to kind
+of like hosting yourself. Okay. And now
+if you're ready, can you use saved?
+Okay. And you're done. Okay.
+Okay. So if you enable this option then
+you will see that you will have this
+routes right here. Okay. And this is
+kind of fun. So I'm going to copy this
+route. Okay. Copy. And I'm going to set
+it here for a bit. So I'm going to open
+my notepad. Right. And I'm going to put
+it this route that I have here. Right.
+Uh, and then I'm gonna actually put uh
+copy my link, my main uh link to the
+program and put it in front of it
+like that. So notice that the first part
+is where this is from the the main URL,
+right? And the second part is actually
+from the uh the route that that we copy.
+Okay.
+And I just copied the whole thing. And
+uh I'm just pasting. So right now I want
+to show you that if uh if somebody else
+click on that link. So I'm going to open
+the incognito meaning that this one has
+no uh user in here. You're going to see
+that this is the uh the page for the uh
+application. Okay.
+So I just want to simulate like you know
+whoever click this link then will you
+know like the the guests right? If if
+they happen to click this link then this
+is where they will land. Okay.
+Okay. Again, so I'm just copying the the
+routes from the uh the routes, right?
+And then I'm just appending to the main
+link. This is the route. This is the
+main link. Okay. Put it in here. Then we
+have uh we have the place where we can,
+you know, people can actually apply. So
+why don't we apply now? So let's just
+simulate you know people the you know
+apply to our sites uh our company. So
+I'm going to hit apply now. Okay. And
+then this is a job application. So why
+don't we just uh pretend that you know
+somebody actually applied to our company
+right so Tom submit I don't know
+and Tom at
+okay country uh Thailand
+okay cover letter okay please hired
+Okay. And resume link, you know, just
+fill in couple just
+Okay. Something like that. Okay. And
+expected salary. So this guy want the
+salary
+from uh maybe I don't know junior maybe
+20,000 to uh three uh 30,000 something
+like that.
+So I I guess it make more sense if you
+uh open the new incognito because then
+it's like simulating the the person
+without the the credentials. Okay.
+All right. And and if you're ready, uh
+you can submit your job application
+by hitting submit here. You're done.
+Okay.
+All right. As you can see that actually
+you can uh post for multiple jobs in
+here. uh there are many ways that you
+can so it's uh it's not bad uh to it's
+almost like your Google form but looks
+more professional than uh just a Google
+form right
+okay if you uh if you feel like you can
+also uh apply for another one so I'm
+going to stop for just one applicant now
+Okay. So, I'm going to close this one,
+meaning that I'm done, right? So, people
+apply to me.
+Okay. Did I miss any? So, uh Okay. Let
+me let me go back. Okay. So, the it's
+actually the main um the main page for
+this would be your link. Okay. And then,
+uh slashjob. So that's that's a that's
+kind of like the the main link for
+people to come and look for your uh you
+know job off job openings. But then the
+link that I that link that you got is
+actually go right into that particular
+job opening application. Okay. So if but
+if you want you can also do jobs like
+this and uh and and you click in here
+the same thing. Okay.
+Can I help you? Uh there's some uh
+discussions in here.
+&gt;&gt; I don't know which one to copy or paste.
+&gt;&gt; Okay. Can you go back to the site? Okay.
+How about this? Can you copy the first
+part with the until.com?
+Okay. And you can can you just paste in
+the in the but don't hit enter yet.
+Okay. And then can you type jobs OBS?
+Yep.
+No, no, you you don't need that link.
+Just just do that first. Just just just
+hit enter. Uh go to here and hit enter.
+You can go to here and it's the same
+link. So apply.
+So just uh simulate people applying for
+your job opening. Okay. Do you you
+already did it or Okay, I I'll wait for
+you.
+Okay. So, this is for the guests, right?
+But for you uh as the admin, then what
+you want to see is you want to see, you
+know, the actual application, right? So,
+I'm going to go back to my my sites,
+right? And I'm going to go to
+recruitment again. And now we should
+have the job opening. Uh sorry, job
+application.
+Have this one. So if you go to the job
+applicants, sorry, you should have uh
+the entries.
+So this one is from the uh the
+submissions.
+Okay. So if you don't see this one, I
+can wait for you to fill in the the job
+the job form.
+Okay. So, if you go to job applicants,
+uh because we need this guy to uh we
+need to process him further. Okay.
+Okay. You're good. Okay. If you're good,
+then we can we can move on to the next
+process, right? So, uh the next process
+is Okay. So, we want to um so we got job
+applicants now. So, we got job opening,
+right? So, we create the job opening. Uh
+we got the somebody who applied. So, we
+got job applicants, right? Uh so the
+next part is you know you can also
+accept him right away but usually there
+will be an interview phrase phase right
+so I want to kind of mimic that uh that
+process here uh so before you can do
+interview then there are certain thing
+you have to set up first so first let's
+do interview type okay so I'm going to
+go back here and there should be
+something called interview type
+so recruitment interview type.
+Okay. And this one uh you know nowadays
+we just zoom so zoom I don't know zoom
+interview or something like that. Okay.
+So you can say like in person you can do
+call and zoom and things like that
+right. Okay. So yeah zoom.
+Okay.
+And from the interview type we're going
+to go for the rounds. Okay. So usually
+the round is like you you have like this
+month we're going to do this round for
+the accountants and things like that. So
+like a period of this particular
+interview. So that's called the rounds.
+Okay. So I'm going to go back to the um
+uh recruitment and then interview
+rounds. So next job next in here. So
+it's kind of order in in this way uh I
+guess purpose purposefully. Okay. So go
+to the interview round and just add the
+round name. So this one just say like
+you know account 10 account 10 round one
+or something like that. So whatever. So
+like this period we're going to do this
+round for this particular job
+applicants. Okay. And now we can have
+type. Okay. So I guess if you have like
+in person if you have call you have zoom
+then you know something that you can
+specify here. But right now we have zoom
+right and also interviewer. So who's
+going to interview? So right now we only
+have one guy in our our system. So let's
+just beat this guy. So which is going to
+be us it's going to be me. Okay. But you
+can also uh have more interview
+interviewer interviewers. Okay.
+And again designation uh this one since
+we already know that this round is going
+to be for the accountants. So it's going
+to be for this uh designation. And right
+away you can see that this is where you
+specify the skill at the at the
+designation. So this is so essentially
+this is a job title right and then these
+are the skills that you're looking for.
+So during the interview that's what you
+are going to assess your job applicant
+with. Okay. So I'm I'm going to see if I
+can you know you know see uh determine
+how good the uh Excel and tax skill my
+job applicants are.
+Okay. So with that then uh you can oh
+and another thing this one is kind of I
+don't know if you need it but you can
+say expected average grading. So maybe
+like if you three out of five star then
+we're good to go something like that. So
+okay so we have the round right we have
+the round. So next job we're going to do
+interview. Okay. Uh so it's it makes
+more sense to go to the job applicant
+first because usually you want to
+interview somebody you start from that
+person and you interview him right so we
+are going to go back to the job
+applicants although you can do it the
+other way doesn't really matter but for
+me it makes more sense to go to job
+applicants first okay and then I'm going
+to create the interview so I want to
+interview this guy so I go to him and
+then interview create the interview
+okay And then I can choose the round
+that I want for this round round one.
+Okay.
+All right. And then a lot of things will
+be populated automatically, you know,
+like the uh the name and the designation
+resume. So it's kind of nice, right? And
+then the interviewer, which is us, which
+is me, right? Uh so what we have to do
+at the beginning is actually to
+schedule. So So here here's the thing.
+So I want so I want this guy to be in
+our company starting working this year
+so that we can have him you know have
+the shifts and attendance and
+everything. So let's pretend that this
+this is actually happening in December.
+So we're going to kind of do it do it in
+the past which is kind of not you know
+not the the most uh straightforward way
+to do but let's imagine that we do this
+in December. So I I'm going to schedule
+him on uh maybe this somewhere in
+December to uh 2025. So maybe like you
+know some in December basically last
+year. And time uh doesn't really matter.
+Just pick the time from you know like
+8:00 p.m.
+uh yeah something like that to 9 each.
+Okay. Doesn't really matter.
+Okay. So, and then I'm going to hit
+save. Okay.
+Okay. So, right now uh what we have to
+do is actually we have to interview him.
+Okay. So the so so this process actually
+uh behind the scene if you connect this
+system to the email uh email server then
+it's actually going to email uh this
+automatically too okay so that he knows
+the schedule right and then you schedule
+the interview with him and then you
+report what is the feedback of the
+interview okay since you are since we
+are the interviewer because we just we
+just somewhere in here that's it right
+we're Okay,
+since the interviewer is us so from our
+account right we can also submit the
+feedback which is the button right here.
+Okay. So if another user log in you know
+even in from the HR department and they
+they're not the interviewer then this
+button will not be visible to them. So
+it's only visible to the interviewer
+that we sit. So so since we are the one
+then we can submit the feedback. So we
+zoom with him and then we report what
+the findings. Okay. So let's submit the
+feedback for this guy shall we? Okay.
+And again since we already know you know
+the skill that we want then we can you
+know assess the skill for this
+particular guys. So I want to say that
+he's pretty good at Excel maybe not as
+good as the text.
+So give him some star right and uh and
+the result. So you want to clear or you
+want to reject. So let's uh happy path
+right we got a good guy so we're going
+to clear him okay
+all right and you have any feedback then
+you know really good
+add excel something like that just give
+him some feedback okay
+and then now it's submitted uh I mean uh
+the feedback is submit hit it. Okay. And
+we can come back here and let's look at
+this guy feedback, right? This is from
+us, right? So, I'm going to go to the
+feedback and you can see that this is
+the the rating that we give him, right?
+And then we also have some uh some
+comments in here. And you can imagine
+that you can have multiple interviewers
+and then all this you know the uh the
+feedback from each interviewer will be
+summarized in this page including you
+know the the average results and also
+all the comments in here. So then you
+can make the decision. Okay. So these
+are just the feedback right? But the I
+guess the boss has to make the decision
+whether you want to clear these guys or
+not. Yeah. So let's do this.
+So this is the decision. Okay. So what
+you want to do with him uh after all the
+feedbacks that you got from each
+interviewers. Okay. So let's make things
+easy. Just clear him. Okay. Because if
+you reject them, you have to start from
+the beginning, right? So let's clear.
+Okay. Clear him. And now you can submit.
+Saved. Okay. And then submit.
+Okay. And then once you submit it, uh it
+was asking you if you want to mark the
+the status of of that job applicants.
+Remember you have job applicants and we
+interview him. If he clear the interview
+then that means that he got accepted,
+right? So it was asking me that if do
+you want to you know change the status
+of that job applicants? Yeah, I think
+makes sense. Let's do it. Okay. So mark
+as accepted. Okay.
+So at this at this point uh we have done
+here right and then we have job
+applicant that has the status accepted.
+So right now if I go back to the uh uh
+recruitment and I go to job applicants.
+So right now you might you might be
+wondering like why I don't see anything
+but keep in mind that this one is
+filter. So if I go to the one that if I
+change the filter to accepted I can see
+that I have this guy that's accepted.
+Right. So be aware that uh you have to
+change a filter to see the uh the
+accepted applicants. Okay.
+Okay. So now once we accepted him and
+and behind the scene the the um the
+system will email uh the applicants
+along the way. So that's kind of done
+automatically.
+Uh the next step would be to offer him
+the job. Okay. So we accept him but then
+we need to make the kind of like the
+formal job offer. Uh in order to do that
+we're going to well actually we can do
+that uh on the fly but so let's offer
+him the job shall we? So I'm going to
+click into this guide over here again.
+Job applicants right. I'm going to
+create the job offer.
+You know there's so many steps in here
+but that's the that's pretty standard uh
+if you ever uh you know go through the
+you know the hiring process. Okay. Okay.
+The job offer will you know get all of
+the uh uh information from before except
+that you know when you want to offer him
+the job. Okay. So let's say January the
+1st. Okay.
+So typically this one has that you have
+to offer him like you when you want to
+start working for example. Okay. Um and
+then so usually this this uh this page
+is almost like a legal document. So
+whatever things that you need to tell
+him like the conditions the term of you
+know how much you're going to get paid
+and should should be as as clear as
+possible because I've seen people
+actually you know get you know in the uh
+legal issue if this is not clear. So
+this this is quite important to set this
+thing straight. So that's why there are
+something like job offer term templates
+because you want to be very clear on
+what you're going to offer him. So for
+example, uh let let's just put something
+in here. Uh for uh for example, like you
+can do, you know, which department
+you're going to be in. So you're going
+to be in account, right?
+Okay. Uh and then
+uh what is the benefits you're going to
+have? Something like that. Something
+like that.
+Okay. Leave per year. Something like
+that. So these are some of the uh like
+initial kind of like things that you can
+set or offer uh him right and also there
+are terms and condition if you want to
+be really really detailed and you know
+have like a legal statement of some sort
+for uh to to protect your company from
+like future zooing and things like that.
+This is where you put all the the legal
+stuffs in here. So it's kind of
+important as I uh talk to a lot of
+company that has problem uh if if this
+part is not clear then it's a lot of
+headaches uh later on. Okay. So but
+anyway just please do not be late
+something like that you know it's kind
+of but you can do and certainly you can
+put into the templates. So uh this is
+where the uh you know if you have to do
+this a lot then you create the template
+uh and it will be filled in
+automatically like the template for the
+terms and condition the template for the
+job offer term things like that. Okay
+but let's just type it in for now which
+is uh fine. Okay. So, save. Okay.
+All right. And again, it will um it will
+email the uh the applicant with the uh
+with the uh I guess the information and
+I believe I'm not certain 100% you he
+can have the link to accept it and then
+it will come back and then accept it uh
+automatically. I believe I never tried
+it but I think that should be the case,
+right? But if not then we can always set
+the status uh ourself. If we you know
+contact him and we we know that he's
+going to accept this job offer then we
+can uh we can put uh change it ourself
+you know but again I believe that the
+applicants can click at the link to
+accept it automatically. Okay. But we'll
+just set it to be accepted for now.
+Okay. This is for like a manual uh
+manual uh process here. Okay.
+And then we are going to saved and
+submit. So that means that we got the uh
+we got we got the employee now. Okay.
+All right. So what's next? Okay.
+We got job. We put in job offer. He
+accepted. So the last thing we're going
+to do is that we're going to create uh
+this guy as our employee in our system.
+So right now he's just the applicant.
+He's not the employee yet. So we have to
+create the employee that has his name on
+it. So it's a different entity.
+Applicants go into employee. Okay. And
+and in that case uh we can do it very
+easily. So I'm going to sorry did I go
+too fast? So there's a button called
+create employee in here from the job
+offer. So we can just create them. Okay.
+And this is the place. So you know if
+you don't have if you don't want to go
+through the the recruitment uh from the
+in in in the in from the system you can
+do the recruitment stage uh you know
+outside the system and you fill in you
+know the your employee later on from
+this page you can do that too okay and
+that's where maybe a lot of company
+choose to do okay but I'm just want to
+go through everything from the from the
+uh the system okay but right now since
+we already have his information so you
+know we can we don't have to fill in
+anything else uh except for the gender.
+So we never asked him. So let's do that.
+So male and um I was I'm required to uh
+specify the date of birth. Okay. So
+let's do just that. Just pick a date.
+Okay. And then date of joining it will
+be the January the 1st. Okay.
+Uh the rest is okay. All right. So uh
+and here it's uh I guess we have to uh
+if you if you can be more specific here
+then that's good because now a lot of
+the setting will come automatically. For
+example uh the department I think this
+one kind of important so I want him to
+be in the account. Okay. And then the
+approver that we set up uh earlier will
+apply here too. So this is nice. Okay.
+The branches. So the main branch. Okay.
+Great. This is where we set up the
+junior accountant. So see all the things
+that we set up. Uh we can use it here.
+And also he's going to be full-time like
+this. Okay.
+And also you can say who his boss is
+going to be. So reports to. Okay. So
+right now I don't have anyone. So I'll
+just leave this one blank for now. Okay.
+Interestingly I thought I would be the
+one who uh I can report to.
+Okay, I'm just save it for now.
+You know what? I think I'm in the wrong
+I should be uh I should be admin. So,
+let me let me let me make sure that I
+locked out and try again. Okay.
+Yeah, that's it. Wait. Nope. That's um I
+don't think he should report to himself.
+So that's fine. Okay. So since I don't I
+don't have any employee in my uh in my
+system. So I I nobody to report to. So
+So we'll just keep this uh blank for
+now. Okay. So we're going to hit save.
+Okay. And right now if you go back to
+the employee list, you can see that we
+have first our first employee. Yay.
+Okay.
+Again, you can access this page from uh
+many places for example like overview
+and go to employee to that. That's also
+another way. Okay.
+Like this. Okay. And you know there's
+nothing preventing you from just adding
+new employee like this. Okay? If you you
+know you don't want to go through that
+uh recruitment that you already have the
+employee in your system then yeah just
+feel free to just add it here. No uh
+nothing wrong with that too. Okay.
+Okay. So couple things that uh I want to
+mention is that you know uh after you do
+this then you can there are many things
+that you can add as the uh kind of like
+the data sheet for this uh employee like
+address like that and then also the
+attendance salary details profile
+uh exit and then connection. So there
+are uh also a good way to uh store your
+employee informations in here too you
+know apart from like using Excel which
+can kind of you know everywhere right so
+you have a centralized place to store
+your employee and records and things
+like that so this is uh kind of nice
+okay
+so we got our first employee next stop
+we want to put him to work shall we So
+uh so usually if you uh the it's called
+attendance basically you want to track
+if it's coming to work or not right. So
+usually the way to start is to have to
+specify you know like the shift right
+usually like office work 8 to 5 every
+day except you know holiday would be a
+typ a typical work right so we're going
+to start from the shift okay
+and this is going to come in from the uh
+the shift at attendant subm module okay
+so we're going to be focusing in in this
+page uh prim primarily here
+right so first up We're going to go to
+shift and attendance.
+What did I do based on? I'm not sure.
+Maybe this one from somewhere else. I'm
+not sure. Okay. Shift. Okay. All right.
+So, first we're going to go to shift
+type here.
+Okay. And we're going to add a new
+shift.
+Okay.
+And the shift name maybe just do like
+day shift like off day shift.
+Okay. Or like you can do like office day
+shift if you have day and night or
+afternoon evening or something like
+that. Okay. And the start time I would
+say uh 8:00 to 5 8 to 5 right. Uh
+usually you can do this slider here but
+I find I find it uh more convenient to
+just type it myself. So I do 08 colon 0
+0 colon 0 0 it's it it is more precise
+if I do uh just type it in myself. So 08
+colon 0 0 0 so 8:00 and then the end
+time is going to be uh 17 which is type
+5 p.m. colon 0 0 colon 0 0 you know
+because if you use the slider then like
+that that second slider is kind of
+annoying so I just type it in myself.
+Okay. All right. I just hit save and I
+already have the day shifts.
+Okay.
+All right. So the next step is once we
+have the shifts then uh actually you can
+even do the shift location but that's I
+don't I find that uh doesn't affect
+anything much except from like
+filtering. So I'm going to skip that. So
+once you cut the shift, then you have to
+assign the shift to the new employee. So
+we're going to do something called the
+shift assignment. Okay. So I'm going to
+go back here and I'm going to go to
+shift assignment. Okay. So usually the
+uh the order of things kind of go from
+top to bottom, right? The way that you
+have to set up all the uh information.
+So I do shift assignment. Okay. And in
+here, I'm going to say that this guy,
+the only guy I have, right? He gonna be
+doing the day shift. Okay, starting from
+January the 1st, okay? And usually if
+you want location, then you can you can
+add in location, but we're going to skip
+them for now. Okay? And the end date. So
+this is uh something that you can uh you
+can you can decide by yourself. So if
+you don't put in any end date, then he
+got this chief forever. But if you know
+that you know it can change in the
+future and things like that then maybe
+you can do like a monthly assignment if
+it if it makes sense right so maybe I'll
+do just the whole month okay
+so he's going to do this shift from uh
+1st to the January 30th but you can
+certainly just leave it blank and then
+we just continue forever okay hit save
+okay and submit
+okay so right Now, uh this guy got the
+shift, right? And usually, uh people,
+you know, sometimes like for full-time
+job, it's usually this is all we have to
+do. But you for part-time, it's really
+quite uh challenging because sometimes
+you switch the shifts around and you
+trade for other people and things like
+that and you change location. So, uh
+this so frappe h offer another spec uh
+like specialized view for managing the
+shifts. Okay. So you can do this. You
+can do something like this. Um if you go
+into maybe the ship assignment, right?
+But um you go back to the shift. Okay.
+Okay. Shift attendance, right? Um I
+don't know why it's not listed in here
+in terms of like the the link, but you
+can do Hey, maybe this one. Nope. Okay.
+You have it's kind of weird but if I go
+to shift type for example and day shift
+right and there's something called shift
+tools.
+Okay. And this one it's called roster.
+So you can check this one out. So this
+one is kind of nice.
+It's like a specialized view for uh
+managing shifts.
+Okay. If I click here then you're going
+to see that it's it's like a timeline
+which is nice to so so imagine that you
+have a lot of employee and then they
+need to like uh uh they need to manage a
+shift in a more like custom way then
+this view is particularly nice because I
+can do something like this for example
+like if this guy like maybe maybe I
+should create a new shift so just to uh
+demonstrate right so if I go back to the
+shift type.
+Let's let's uh let's create another ship
+called the uh the evening ship or
+something, right? So, evening
+and then this one maybe start from uh
+700 p.m., right? Uh 5:00 p.m. to uh I
+don't know, 8:00 p.m., right?
+Okay. So, I have two shifts day and
+night,
+uh day and evening, right? And if I go
+to this particular roster page, then I
+can manage the ship uh for this guy. Uh
+so for example, it's like Monday for
+like for Monday, I'm going to release
+his shift.
+Okay, confirm. Right. I'm going to add a
+new chip. So this guy will get the uh
+the evening shift for Monday.
+Something like that. That's it. You can
+you can kind of, you know, make a
+changes like uh per individual day from
+this page. So, it's kind of nice when
+you have a lot of, you know, like a
+part-time uh employee and they have to
+switch around the shift, then this this
+view is is it's pretty cool and you and
+uh but for office job, usually it's just
+the same thing all all the way all all
+the time, right? So, that's uh that's
+not as uh as important, right?
+Okay. So, I'm I'm going change it back
+to to the day to the day shift. Okay?
+Because I want the attendance to be more
+um uniform. So, let me just uh remove
+his shift. So, I don't want him to go on
+evening shift anymore. So, I'm going to
+delete it. Okay. For today,
+I'm going to add the day shift back to
+him. Okay,
+there you go. So, as easy as that. So, I
+I like this one very much. It solves a
+lot of problems when you have to do uh
+organization. So
+uh but but uh keep in mind that this one
+is like a special page. So it's uh you
+cannot go maybe you can go back to HR.
+Okay, you can do it from here. Yeah, the
+the uh the navigation is kind of strange
+because you kind of have to go back into
+like a different view like this and then
+go to like HR like this. So it is not
+the uh in the same kind of a type of uh
+display as this one.
+Okay. I think it keep giving me this
+warning because I don't have attendance
+in here. So that's why I uh they don't
+have uh it's giving me warning. But um
+okay. So I have chip assignment, right?
+So I know that he's supposed to work on
+this particular day, right? So uh so now
+it's time for me to uh take attendance,
+right? So we're going to take
+attendance.
+So maybe uh sorry record his attendance.
+Okay. So uh the easiest way to do is to
+go to this attendance uh document. So
+shift attendance and attendance. Okay.
+So let's do let's do the the manual way
+first and I show you the more a more um
+realistic way later on. So let's say he
+comes to work the 1 of January. So I'm
+going to add attendance.
+I'm going to add this guy. Okay. And I'm
+going to say that he's going to come to
+work. He came to work on the 1st of
+January, right? And the shift is called
+day shift. Okay.
+And then saved and then submit.
+Okay. So essentially I'm just adding the
+name uh the shift, right? And whether
+he's present or not, right? And that's
+it. You know, right? Right now you take
+YouTube attendance of this person,
+right? And if you do that and then once
+you go back to the ship and attendance
+page, I think it will start showing some
+uh information now.
+Wait, filter based on month.
+Okay. So maybe I have to select the
+filter set. Yeah. See, so right now I
+have the uh like the information for the
+attendance for this month. So somebody
+come to work you know something like
+that. Okay.
+So as you can see that you know I have
+to do this you know one by one that's
+kind of tedious right. So uh a better
+way would be for me to go to the
+attendance and then maybe do things you
+know multiple days in in a row if if
+needed. So there's a button called mark
+attendance in here which uh allows you
+to uh mark attendance on multiple days.
+So if I choose this employee then I can
+say that he came to work every day you
+know starting from the 2nd to the 8th.
+Okay. So this is quite nice right? So uh
+but but I'm going to do this. I'm going
+to actually just uh just take couple
+more. So I want to I want to save this
+for another methods. Okay. So I want to
+do the second the third and the fourth.
+It's actually I'm going to mark it uh on
+uh from from this interface. I'm going
+to mark it as um present. Okay. And it's
+going to be the day shift again. Okay.
+There you go.
+And see I have more records of of his
+attendance. Okay. And again if I go back
+to this uh to this view then I can see
+that uh you know there are uh you know
+the the graph kind of changes now. Okay.
+Okay. But um you know in reality you are
+not going to do this because as you can
+see that this is too tedious right and
+if you have like 20 employee this is
+going to get really really time
+consuming. So the best way is actually
+to use the biometric devices right
+usually you scan your fingerprint on the
+check in and check out. So that's a
+probably the the standard way of
+attendance, right? And in order to do
+that, you have to do some uh some some
+uh connection or some integration
+between your you have to set up your uh
+fingerprint scanner to send the data to
+ERP and uh it's not hard to do although
+you have to inquire your the
+manufacturing specs on whether you know
+how to so it depends on your devices but
+most nowadays the device can connect to
+the internet and then send the data to
+uh ERP next. Uh usually that is no
+problem unless your um devices is not
+connected to the outside internet and
+then that might be problem but uh if
+your device is connected to the network
+the same network as this system then you
+can certainly do that. Uh let me show
+you uh how how we set up though I'm not
+going to set it up for you because I
+don't have it but uh usually you go to
+you go to the employee and there is a
+setting called the uh attendance. Okay.
+And this is the place where you uh set
+up your your ID. So normally when you do
+set up your devices, you're going to say
+like this fingerprint has this ID in it.
+Let's say like 1 2 3 4. And then if you
+put 1 2 3 4 here. And once your device
+send the uh the information to ERP next,
+then it's going to filter out you know
+all the fingerprint except for one two
+three four and then record that as the
+the checkin information. So this is how
+you link into the uh the system. Okay,
+I'm not going to do it now because I
+don't have the device with me. But let's
+let's imagine that you set this uh you
+know fingerprint machine and then send
+the uh the information to ERP next. Then
+what's going to happen is that you're
+going to have the in uh the checkin
+information. So this part in here. Okay.
+So you're going to have this check-in
+information coming in you know like uh
+every day. So so let let me just
+demonstrate what what's going to happen.
+So let's uh imagine that um from
+okay so let's see I have the attendance
+from the to the fourth right so let's
+say from the fifth seventh and eth right
+uh I use fingerprint uh system right so
+and this guy just do the fingerprint
+check in and check out so let's let's
+imagine what's going to happen okay um
+so I'm going to go to here and the check
+in that's going to be the information
+here called employee checkin
+Okay.
+So, normally this page will be populated
+automatically by the uh uh the
+information that come through the
+network. Okay. But let's just im we but
+since we don't have the device we have
+to do it ourself. So I'm going to
+simulate that that information. So I'm
+going to add employee checkin. Okay. So
+this guy so he scanned the finger on the
+fifth. I think it's the fifth, right?
+And so I'm going to say the time. So on
+the 5th, so Monday, he scanned our
+fingerprint. Uh I'm going to He has to
+scan it before 8:00 though because if he
+scan later, it's going to be late. So he
+comes earlier. So maybe like 7 7 uh uh
+7:23. That's fine. Uh may maybe not not
+too early because if it's too early,
+then the system will not detect the
+shift. So a little bit before uh the
+8:00. Okay. And I'm going to say that
+this one is called the in. So usually
+you can set the device to uh to have the
+in and out uh tag. Okay. And save. Okay.
+So right now I have the first checkin.
+So on the fifth uh before 8:00, right?
+And then I'm going to add another one.
+So let's say he scan his finger on uh
+maybe like five each. So the same person
+but this one on the fifth but then uh
+maybe seven uh 524 something like that.
+So uh after five okay and then this
+going to be out.
+Okay. Okay. So something like this. So I
+have uh in and out on the 5th of
+January. So something like that. So
+maybe I'll just do another another day.
+So the 6th of January. So and so again
+he scanned his finger uh on the 6 right
+uh at 7:25.
+Okay. And in okay and then he scan
+another one out on uh the six again but
+then this one will be five each. So se
+54 525
+and then out. Okay. So again this one is
+quite tedious because normally I don't
+have to do this manually. Okay. All
+right. Save.
+Okay. Something like this. Okay. So two
+days with the biometric scanner.
+Okay. So, uh next stop is that I'm going
+I'm I have to go back and set my shift a
+little bit so that they know that uh
+[snorts] the uh the attendance going to
+be marked automatically. Okay. So, this
+part you have to go back to the uh the
+shift types again. So, I'm going to go
+back to shift type and and reset uh and
+uh put in additional setup. Okay. So let
+me go back to shift and attendance and
+I'm going to go back to shift type.
+Okay. And day shift. Okay. So this part
+is kind of complicated. So I don't uh
+require to you to do it or if you feel
+free to just kind of watch me through
+the process because usually you set it
+up you and you forget about it like you
+don't nearly have to remember how to do
+this right. Uh but let me just show you
+how it works uh per se. So uh normally
+uh if you don't do anything then this
+shift will not be uh automated uh the
+attendance will not be automated but you
+have to do this called autoattendance.
+Okay. So I'm going to un enable
+autoattendance for this particular shift
+right and there are tons of setting that
+I can do uh uh just because there are
+many ways that you can determine you
+know who's coming late like what what
+shift this is going to be and is this
+going to be in or out. So there are many
+kind of fine-tuning options you can do,
+but I'm just I'm going to leave it as
+the default, right? The only thing that
+I'm going to do is that I'm going to do
+this one. So the last sync of check in.
+So this one is actually telling the
+system that there are, you know, this
+this is the time that I'm pretty sure
+that the the the data is correct. Okay,
+that's so I'm going to say that uh it's
+the 7th. Okay. So, this one is telling
+the system that do not do anything after
+the seven yet because after seven I'm
+I'm going to I'm going to make sure that
+the data is complete first. Okay. So,
+this is kind of like the the safeguard
+for the auto attendance or else it's
+going to do all kind of things that
+maybe we don't want it to do yet. So,
+just kind of like make it sure do not go
+beyond the 7th of January. Okay. So, I
+want to do the the 5th and the 6th
+first. Okay. I'm going to hit save.
+Okay. And check this out. Actually, I
+have to wait for the system to do the
+auto attendance. So, the auto attendance
+will be kind of like a a concurrent
+thing. It will it will check the the
+check-in every hour or so. So, I have to
+simulate that uh that particular job.
+So, let me show you this. So, I'm going
+to go to uh sorry, I'm going to go back
+to the attendance again. So, right now,
+if I go to attendance, this guy doesn't
+have the sh uh the attendance for the
+the fifth and the sixth yet, right? But
+let me let me show you this one. So, I'm
+going to go to the sites again.
+Uh this one is a bit involved. So, you
+can watch me uh on this one. So, I'm
+going to go to the frappe framework
+built and then the schedule job types.
+Okay. So essentially there is the the
+background job that is run uh you know
+in a per periodically. The one that that
+I'm uh interested in is called the uh
+this one right here. Okay. It's called
+the uh uh process auto attendance for
+all ship. So so essentially the uh the
+job this is the job that is run every
+hour. So that you know once you scan
+your finger the uh an hour later you
+should be marked as you know attended
+attended. Okay. But I'm going to
+simulate this this job right now. So I'm
+going to say action and execute it.
+Meaning that it's going to process the
+attendance uh checkin data right now.
+Done.
+And if everything's correct then I
+should be able to see nothing comes up.
+I don't know why. Let me check one one
+thing. I'm going to go back to my shift
+type
+and
+uh let's let's make sure that um ah okay
+so this one's wrong okay process
+attendance after so I have to do after
+the first okay so this two date has to
+be correct or or else it won't work okay
+so I'm going to save again and go back
+to the attendance
+and I'm going to simulate that uh
+periodic process again so I'm going to
+run this up and
+right now see he uh I got the attendance
+for the guy on the fifth and the sixth.
+So uh I know this one is kind of
+complicated because it kind of confused
+me for a long time but I just want you
+to have the fe the the overall idea that
+usually attendance is done through like
+biometric scanner and the system should
+be able to detect your attendance
+automatically. that that's a that's the
+whole point of all of this because
+that's because you don't want to be
+checking people attendance manually. You
+only want people uh to check the
+attendance if it's correct or not.
+That's all you need to do that that
+that's the whole gist of all the all of
+this. Okay. And again if you I I'll show
+you later that you know each employee
+can have can look at their own you know
+uh their own uh information uh in a very
+very nice way so that they can check if
+you know information is correct or not.
+Okay. Uh so uh in the end you know you
+can kind of see the report which is kind
+of nice. Another way you can do so I'm
+going to go to ship at attendance and
+let's see this one monthly attendance
+sheet. So we we'll keep track of this
+one. uh you know once we go through the
+leave uh application so right now if I
+go through the attend monthly attendance
+I can see that I have one employee and P
+mean it's present okay uh H is holiday
+wo is weekend okay and you can use this
+view to kind of like get the overview of
+you know your workforce that's going to
+be present on a particular day so uh
+we'll keep track on this one a little
+bit more once we go through the uh the
+leaf uh applications. Okay. All right.
+So, let's uh take some 10 minutes breaks
+and come back for uh the remaining of
+the the things that we have. Okay.
+All right guys. Okay. Let's continue.
+Okay. We have uh quite a bit to cover
+but um let's see. Let's see. Okay. So uh
+we have uh kind of gone through
+attendance uh quite a bit and then I'm
+going to go through leave because it's
+kind of tie into attendance uh naturally
+right people want to take some leave
+right and then usually you want to keep
+track of how many days you have left
+what type of it and things like that so
+we're going to start similarly with all
+the ERP stuff you have to kind of set up
+the templates first okay and it's going
+to look pretty much the same uh sim in a
+similar way Because when you do
+attendance, you have to do shift type.
+When you want to do leave, you have to
+do leave types. Okay. So, let's uh let's
+uh explore this one a little bit, shall
+we? So, I'm going to go to another subm
+module called leaves, obviously. Okay.
+And again, uh when you want to do leave,
+uh it's kind of c it's mandatory to make
+sure you get the holiday list, right?
+Which we already did, so we can skip
+this one. Uh the second step is to do
+leaf type. Okay. And this one it's uh
+self-explanatory, right? Uh uh normally
+when you go when you uh get employed,
+you will have a certain amount of leave,
+right? For example, casual leave, okay?
+Six leave and uh leave without pay and
+things like that. Okay. So, uh the
+system already came with uh a very
+common one although you certainly can
+add in another leave type. Okay. So uh
+I'm not going to do that right now but
+it has a lot of details. For example, is
+this one going to be carried forward to
+the next year? If it's a partially paid
+or if you can catch the leaf if you have
+left uh you know at the end of the year
+and if it's going to be the earned
+leave. So uh it's it can go into a
+pretty complicated matter but for now
+I'm going to keep it simple. I'm going
+to use just the one that we have. Okay.
+So we're done with the leaf type. Okay.
+The next one is the policy. So the
+policy is the combination of leaf type
+and the amount. Okay, let me show you
+this one. It will make more sense. Okay,
+so I'm going to go to the uh actually
+the leaf period is something that I need
+to do. So actually I need one more
+thing. So leave period.
+I forgot this one. So this one here,
+this one back here. Okay. Okay. So
+period right I need to okay so right now
+I don't have any period so usually
+people do like yearly would be uh very
+common so I'm going to say that the
+leave period goes from uh the 1st of
+January to the 21st uh 21st of December
+and uh make sure that you you put is
+active in here okay
+because that kind of a uh that's
+important for the system to detect which
+one are you going to use. Okay. And
+again, if you have the optional holiday,
+you can put it in here, too. So, there
+are many place to put in the holiday.
+This is another place that takes more
+precedence than the uh the company
+default. So, I'm going to leave I'm
+going to leave this one blank. Okay.
+Save. Okay. And you're done with the
+period. Okay. Let's go back and let's
+take on the policy. Okay. So, that's
+another one. Policy.
+Okay. So the policy is something like
+this. So uh typically you might want to
+separate between maybe like a full-time
+policy and maybe like uh maybe the
+office and the uh maybe the the the
+manufacturer uh like the factory worker,
+office worker and things like that. So
+maybe I'll just do like office leave
+policy. So like of the office uh
+employee.
+Okay. For the uh office policy, I want
+to have uh the the following. So you can
+do casual leave for uh 10 days. That's a
+lot actually. 10 days uh per period. So
+we set the period to be one year, right?
+So this is per period. Okay. And you can
+also do sick leave. Uh I'll be more
+generous. 20. I don't know. Let's come
+up with a number. Okay. And I can do
+like uh leave without pay. Okay. So that
+one you can do more because I don't pay
+you. So go ahead and do it. Maybe that
+this is quite a lot too much. Maybe I'll
+do uh five day of a casual leave and
+then uh do 10day sick leave and then
+without pay for another five something
+like that because usually when people do
+take a leave then they combine with the
+holiday and they have like a really
+really long break. So you know five days
+not too bad, right?
+Okay. So, let's just save it and submit.
+Okay.
+[snorts]
+Okay. So, once you do the policy, then
+you have to assign to particular people,
+right? So, because they don't know which
+who's which, right? So, we're going to
+go into policy assignment. Okay. So uh
+leave again and it's going to be leave
+policy assignment. Okay. Uh and there
+are many ways to do because this one is
+the most manual way. So do do you do one
+by one but usually if you have a lot of
+employee then another there's another
+way to do uh in a more like uh
+systematic way. Uh but this one the most
+the the the simplest way I guess do it
+manually. Okay. So this guy, this first
+person Tom Smith for me will have the
+this particular leave policy which is
+the office right and uh it's going to be
+based on the leave period because I want
+him to have this particular allocation
+for the whole year right and which year
+it is I want to say this year. So this
+one which effective from January the 1st
+to December 31st something like that.
+Although you can do another way which is
+from the joining date. So everybody will
+have a different period and that's kind
+of complicated. So keep it simple. So
+everybody get like a yearly uh uh leave
+allocation. Okay. And then I'm going to
+hit save and submit. Okay. Done. Okay.
+So I already uh assign the leave to a
+certain uh person right. So right now if
+I uh you know uh so if I if I look at
+the summary then I should should be able
+to see uh the the the allocation
+happening right so and that way I can go
+into employee uh either the leaf balance
+or the leave balance summary. So maybe
+I'll just do the leave balance summary
+for now just to show you that once we do
+the assignment then we can uh we can uh
+see how much uh each person has left.
+Okay. So for example this guy right
+here. So he has this many days left for
+example. Okay. So if you have a lot of
+employee then it's uh you can kind of
+filter things out by department and
+things like that. Uh you can inquire
+things uh p uh per for each person.
+Okay, I guess there's another way to do
+is called the leaf balance. So, this one
+is more in in a more like a uh another
+way of ex uh showing the
+&gt;&gt; [snorts]
+&gt;&gt; uh the information. Okay. Again, so we
+got the the allocation. So, we want to
+uh you know, so then the employee if
+they want to take a leave then they have
+to apply uh it's called the leave
+application. Okay. So, let's let's
+simulate this part uh a bit. So I'm I'm
+I'm still at the leaf subm module and
+I'm going to use the leave application.
+Okay. So let me click on this one. Okay.
+And again act in reality this one this
+leave application you it has to be
+filled by the employee. Okay. So I
+haven't show you how to do it yet but
+right now let's just say that there is a
+leave application but we created it. So
+normally we should not create this one.
+It's going to be the employee who
+created it you know. But this one just
+just for the demonstration purposes.
+Okay. So I'm going to create a new LEAP
+application and then this uh employee is
+this guy right here. And and right away
+you can see that the system can pull in
+the allocation uh and the remaining
+leave that he has left. So this is
+particularly nice, right? And now let's
+just uh uh give him some uh leave time,
+shall we? So I'm going to do casual
+leave like usually it's going to be the
+employee who do this. Okay. And uh again
+from date. So we can say maybe from the
+15 to the 16. So he can do casual leave,
+right? And right away you can do uh it's
+going to count the number of days,
+right? And then this is the balance
+before application. So he can do this
+one because he have more than he he is
+requesting. Okay. And reason. Okay. Um
+travel and things like that. Just fill
+in something. Okay.
+And right away you can see that the
+approver is me. Okay. And the way that
+this the system is going to do is going
+to send me email uh and then I can have
+the link to approve or or reject. Okay.
+But since the system is not connected
+through the email then I have to do this
+manually. Okay. So again I can hit save.
+Okay. All right. And again it was asking
+me for like email template because in
+reality it's going to be done through
+like email. Okay. And uh so right now if
+uh if every if like in reality if I
+approve through the email link then this
+thing is going to get approved
+automatically. But for now we have to do
+it manually by just saying that the
+status is going to be approved, reject
+or cancel. Okay. So we have to do is
+manually. So I'm going to say I'm going
+to approve uh his uh application and I'm
+going to hit save one more time and I'm
+going to hit submit. Okay,
+there you go. Again, it's uh it's asking
+me for email template because it can say
+send email to the uh employee that your
+application get approved and things like
+that, those standard stuff. Okay. And
+once the leave application is approved,
+then I should be able to see his balance
+uh reflecting the uh you know, whatever
+this thing is, right? So, let me go back
+to uh my leaf, right? and I go to uh
+leave balance summary or maybe this one
+is too uh sum uh the first one. Okay. So
+if I go to the first one I can see that
+he has uh five allocation right for the
+casual and then he's has already taken
+two and so he closed with three
+something like that right so it's
+already taken care uh recorded in the
+system right and even better than this
+you know I go back to my attendance
+okay and then I can see right away that
+there is something called the leave uh
+appearing in here. Okay. And I can even
+go through the uh another view that I
+like which is called the monthly
+attendance sheet. So shifted attendance
+and monthly attendance sheet to see what
+happened in my workforce. Okay. So I go
+to the attendance sheet and I can see
+that for this guy right here uh for the
+whole month uh he's already present uh
+you know throughout the uh the year so
+far. But then he's going to take some
+leave on the 15 and the 16 with the L.
+So then again this this is kind of nice
+because I can see like overview for
+example like today like in particular
+day like how many persons going to come
+to work and you know it's uh it's not
+bad to see this thing in advance to plan
+things accordingly. Okay. And again um
+you you do have like as an admin you do
+have the ability to like cancel the
+leave application and and reject things
+if you want and you know you can
+adjusting uh manually if you want but
+typically we've done this through email.
+Okay.
+All right. So why don't we just create
+just another another application just to
+kind of uh show show the whole thing one
+more time. Right. So I'm going to go to
+the leaf again. Right. and then uh do
+another application.
+Uh this one, this guy again, right?
+Maybe I'll just choose another one like
+maybe sick leave. Okay. And then from
+usually the sick lift is like doing, you
+know, uh uh in the past, right? But this
+is kind of weird because you don't know
+when you're going to be sick. So uh but
+the system allows you to do the sick
+leave in advance. So yeah, it's kind of
+weird, right? So I saved, right?
+Yeah, usually do you you put it in on on
+that particular day or in the past.
+Okay. So, uh approve. Okay. Save and
+submit. Okay.
+Okay. Again. So, I have another sick
+leave for two days, right? So if I uh go
+back to my shift attendance and I do
+monthly attendance sheet then I should
+be able to see that he has more uh
+entries in my uh see he has two two type
+of leaves in here. So we have like uh
+here and here something like that. Okay.
+Okay. And uh in in uh in in in in a more
+complex situation uh you can also have
+the half day leaves. Okay. And if you uh
+and I I've seen the the the situation
+where people uh a company wants to uh
+take the leave by hour and in that case
+you have to customize the uh the the
+system yourself. Okay. So the system uh
+as a default allows for half day and
+full day. uh more than that is possible.
+Uh just need to do uh your own
+customizations. Okay.
+[snorts]
+Okay. So, uh attendance and leave,
+right? So, another kind of like the big
+thing that I want to show you is the
+payroll cuz uh in the end, right, after
+he worked for for us for the whole
+month, right, we want to pay him, right?
+depending on you know which day he comes
+in you know how many days he come in
+during the month and uh with another
+stuff that that's for example taxable
+income and benefits and things like that
+so there are many things that uh
+constitute like how we're going to pay a
+person and obviously it's going to be
+tied into [music] the accounting right
+that's because you know that's
+accounting for you so uh maybe we'll
+just explore this one as the last kind
+of subm module in HR okay so for example
+If I want to pay someone, I need to
+figure out like what is his salary is
+going to be composed of. So the first
+thing that we're going to have to do is
+called the sal sal sal sal sal sal sal
+sal sal sal sal sal sal sal sal sal sal
+sal sal sal salary component okay so
+like what is his salary composed of like
+which item. Okay so let's uh let's
+explore this a little bit shall we?
+We're going to go to the salary and
+payout.
+Okay. And again you can go through this
+master uh blocks one by one. Actually
+it's uh that that's the order that I
+that I think work best. Okay. So first
+thing it's going to do with the salary
+component.
+Okay. And right off the bat there are uh
+there are uh certain entry that's come
+with the system. Okay. Um uh usually so
+so for now I'll I'll I'll keep it
+simple. I'm just using the one that that
+come with the system. So I'm going to
+using the basic one the income tax.
+Okay. Because uh so normally the basic
+is like the base salary the one that you
+promise uh your applicants like you get
+2 thou 20,000 B per month that's like a
+base salary okay so basic okay and uh if
+you click into the basic sal uh
+component then you're going to see that
+they it's a earning type okay and uh it
+depends on payment days because uh this
+one it's uh it's up to you sometimes if
+it doesn't depend on payment day
+meanings that it's going to be the fixed
+paid uh throughout the months. But if
+you depend on payment day, it it means
+that if he take the leave, then that
+means that he's get less than 20,000
+back, right? But usually for the office
+worker, uh we don't usually count the
+day, right? We usually pay them, you
+know, like the full month, right? As as
+as long as he doesn't violate the leave
+uh allocation. So, I'm going to take
+this one off because I want to pay him
+20,000
+uh roughly every month as long as he's
+still a good employee. Okay. And this
+one is taxable, tax applicable. So, uh
+this one will be important because I
+want to tax him based on like the rates
+that uh that I set. Okay. And that's
+about it for for this one. Hit saved.
+Okay. Oh, I forgot the most important
+thing actually. For each of the
+component, you have to go down and you
+have to tell them like when you actually
+pay him like what's this one's going to
+go into like in terms of accounting. So
+uh so I have to add the account and this
+one is going to be the expense right. So
+uh the most I guess the most appropriate
+one would be called salary. Okay.
+Although you can create the the another
+account like separate by department and
+things like that if you want to separate
+even further but just use salary for
+now. Shall we? So this one is expense
+type. Okay. Hit save and you should be
+done. Okay. So that's one thing, right?
+Another thing is I want to take care of
+the income tax a little bit because I
+want to show you how to, you know,
+automatically uh calculate the income
+tax. Okay? And if you click into the
+income tax, you're going to see right
+away that the type is called deduction
+because this component is actually going
+to uh deduct the payment out from his
+payable stuff. Okay?
+And this one uh I would say that it
+doesn't depend on payment day per se,
+right? And but then I want to make it
+variable based on taxable salary. Okay.
+So this one is kind of important because
+it depends on how much I'm going to tax
+him. Like usually it's like percentage
+based on from the taxable salary. So I'm
+going to click this one on but I'm going
+to click depend on payment day off.
+Okay. And again, you have to go down and
+take care of this part right here
+because we want to keep keep track of
+the income tax that we withhold him,
+right? Because we have to report this to
+the government. Okay? So, we want the
+separate account for the income tax.
+Okay? So, I'm going to add another row.
+And this one, this one is the one that
+we set it up at the beginning. So, we
+have the account called the income tax
+already. Okay. So this one this one we
+we created at the beginning. This one is
+the liability uh parts. Okay.
+Okay. And I'm going to hit save. And
+that's that's it for my the for my
+component. So again I'm only going to
+use this two. Although you can add more
+like social security, you can add uh
+like benefits and things like that.
+There are many things that you should
+add uh for for the actual salary
+components. Okay.
+Okay. Next up, we're going to do
+structure. Okay. It this kind of mirror
+uh the leaf uh part. So you have the
+specific item and you want the template
+for the whole structure. Okay. So let me
+show you how to do this. I'm going to go
+to the salary and payout and then I'm
+going to go to the structure right here.
+Okay. So when you say the structure
+there are many ways to think about it
+but for now maybe we can think about it
+as the uh the job title the grade for
+example. So this is can be the uh the
+structure for the junior accountant
+right because I was telling you that for
+the junior accountant he get the base
+pay of uh 20 20,000 bot right so this is
+the structure for this one but then
+maybe I can add another structure for
+senior accountant and then my base
+salary is more so that is something that
+you can do although this is not the only
+way that you can do some companies uh
+create the structure for each individual
+employee and that's also possible too
+but this is for the job title okay uh
+for this one I'm going to set it to be
+monthly this is correct okay although if
+you have a daily and bi-weekly this is
+also possible for this structure too
+okay uh the important part is the second
+tab it's called earning and deduction
+okay so for earning I'm going to add one
+row um component it's going to be basic
+say see because we already we already
+specified I you know like what are the
+components right and amount I'm going to
+say 20,000 B and this is where the base
+salary come in okay for the junior
+accountant okay and also for the
+deduction I'm going to say when I have
+income tax okay but then I'm going to
+leave this one zero because I don't know
+what it's going to be because this one's
+going to depend on the uh deductible
+income right so I'm going to leave it
+zero it's going to be automatically
+calculate it. Okay.
+And that's about it that you have to do.
+Although this one can go more crazy than
+this. Okay. A lot crazier than this. So,
+I'm going to save. Okay. And I'm going
+to submit.
+Okay. Done. Okay. And you know, if you
+want, you can go ahead and create
+another salary structure for the uh
+senior accountant uh you know, with the
+higher base salary and whatever. I'm
+going to skip it for now. But you know
+that you get the gist of it, right? So
+uh so once you get the uh structure,
+okay, then you can assign this structure
+to your employee like this is similar to
+the leave and the uh shift, right?
+Similar thing. So I'm going to assign
+this thing to my employee. Okay. So I'm
+going to go back to salary and payout.
+And there is a menu called structure
+assignment. Okay. And again, this one is
+the most uh s the simplest way, but then
+it's kind of tedious. And there are
+other tools to help you do it
+systematically, but I'm going to do it
+the simplest way just assigning just s
+uh single assignment. So employee this
+guy right and the structure he's a
+junior accountant, right? He get this
+and then I'm going to start from the
+January the 1st because this is when he
+start working, right? And again, uh, I
+need to take care of this one, income
+tax. So, actually, I skipped this step a
+little bit. Uh, yeah, I forgot this one.
+So, maybe let me because I forgot to put
+it in here.
+Income tax slap.
+Okay. So, let me let me go back. Sorry.
+So, I'm going to go back a little bit
+and I'm going to take care of the text
+first. Okay. So, let me make back out.
+Okay. So, I you can just go back. Okay.
+What I want is actually this guy over
+here. So, salary and payout. And then
+I'm going to do income tax. Okay.
+So, I'm going to add the income tax.
+Okay. And this one I think it's called
+like uh withholding salary withholding.
+Okay. I hope I spell this one right.
+Right. Seems wrong to me. Yeah.
+withholding or double age. Okay.
+Withholding.
+Okay. All right. So, this one going to
+be effective from January the 1st. Okay.
+And uh so I don't know if you have have
+you seen this before, but the way that
+we withhold the income tax is more like
+uh we do it in a progressive manner.
+Meaning that if uh like usually like the
+first tier you have like the baseline
+where you don't deduct anything. So
+maybe like from zero to like 5,000, I
+don't know. I I I haven't looked it up
+for Thailand, but it's uh you don't
+deduct anything, but then from 5,000 to
+some further amount, then you deduct in
+a higher rate and then between like
+20,000 to whatever 100,000, then it's
+like even more. It's called the
+progressive rate. So I'm just kind of
+make up number for here but just to show
+you that usually this is the way that um
+the the in the tax is calculated for the
+income. Okay. So so something like this
+along this line. Okay.
+Okay. And then I'm going to submit it.
+So make sure you submit it first too.
+Okay. submit it. Okay. And now we create
+the slap, right? And now we're ready to
+do assignment because we need both.
+Okay. So I'm going to go back to salary
+and payout and uh revisit the uh
+assignment again. Just Okay. And then
+create the assignment and then employee
+this guy. Okay. And the salary
+structure. So junior accountant from
+date of January the 1st. Okay. And then
+now I can do income tax slap because I
+forgot to do that. Okay.
+And that's it. That's all you need to
+do. Okay. Although there are many many
+options that you can do uh if you want
+more fine grain control. Uh I'm just
+going to not mentioning uh skip this one
+for now. Usually this is fine for like a
+simple case but once you start to do
+like a more complicated calculation then
+all of this become useful. Okay. But for
+now, I think it's suffice to just save
+and submit. Oh,
+did I forget the payroll per uh opening
+entries? Um, did I
+did not expect this one?
+Hold on. I don't know if you
+wait, but it's uh but it got submitted
+already. So
+uh I'm not sure. I'm just going to keep
+going. Uh I I this is new uh warning for
+me. So uh without if it doesn't breaks
+anything, I'm just going to keep moving.
+Okay. But if it's uh if it's breaking,
+then I might come back here again. Well,
+I don't know if you've seen uh the same
+thing as I do or not. Okay.
+But I but I can submit it. So uh I
+should be able to go on, I think. I
+think. Okay. All right. I'm not sure.
+Okay.
+All right. So uh so once you do the
+salary assignment then uh you can you
+can experiment uh with how you're going
+to pay him. Okay. So the next step is
+called salary slipped. Okay. So usually
+if you get uh if you get employed every
+month you get something called salary
+slip and inside will tell you like this
+is your payment and come from whichever
+item you get deducted by what. Okay. And
+you can test that out by going to the
+salary slipped in here.
+Although I think I forgot to do the
+payroll period. Okay, so this one too.
+Man, I forgot too many things. Sorry
+guys. Payroll period. Okay, go back
+here.
+Payroll period.
+Okay, maybe I think the payroll period
+can go. It's actually go into the salary
+slip. So, let me uh let's just do this.
+Okay. Okay. So, this one is go here and
+this one goes here. Okay. So, so right
+now what I'm I want to do is that I want
+to create the salary script and take a
+single one. Okay. So, in order to do
+that, I need to set up the payroll
+period first. Okay. So, I'm going to go
+back here and you know it's right here.
+We're supposed to do that too. So, why
+don't we do it? Okay. So, payroll
+period. Uh I'm going to do you know like
+Jan 2026 which is starting date from one
+uh first. So you can do like each month
+or something like that. Okay.
+Something like that. And and this one is
+important for the tax stuff. Okay. That
+that's why it's going to yell at me if I
+don't do the payroll periods. Okay. All
+right. So this is time for let's do the
+salary script to see what happened. So
+next up, I'm going to test if I if I can
+make it work. And this this one usually
+I have to experiment with this a lot.
+This is like the stuff that I have to
+iterate so many many times uh to get
+this the way I want and and and it's
+unavoidable because it's kind of hard to
+make everything work. So So I'm going to
+add a new salary slipped right for this
+employee. Okay. And then I'm going to
+say this is going to be monthly start.
+Usually if you on this particular month
+then it's going to auto you know
+starting from the first day of the month
+to the last day of the month uh uh
+automatically. So you don't have to do
+anything much. Uh so next stop I'm going
+to check the payment. Okay. So so right
+now see this one 24 working days. So
+right now even if you know you notice
+that this is the this is not even the
+whole month yet right but then this one
+is saying that he's working for 24 days.
+So I guess 24 day is the uh uh counting
+all the working day without the weekends
+and also the holiday. Okay. Oh sorry the
+working day is the day uh without the
+the the the holiday and weekend and then
+the leave too. Okay. So uh it's counting
+the day uh uh regardless of the
+attendance because this is how uh this
+is how the payroll is based on. Okay. So
+there are many ways to count how many
+days people come to work and this one is
+based on the leave. So if we if he has
+four day of leave and there are 30 days
+total then he only work for sorry there
+are there should be like 28 days total
+in January for working day and then he's
+skipped four days of leave and then
+that's why he's working for 24 days.
+Okay. So if you set the payroll based on
+attendance that means that it's going to
+check the attendance and then it's going
+to report a different number. Okay. So
+this is kind of like the option uh that
+you can do. Uh for this he only worked
+24 days because he has 4 day leave this
+month. Okay. And then if you go to on
+here you're going to see that he has the
+uh earning of 20 20,000 B right. But
+then income tax, this is where the tax
+slap comes in and it gets calculated
+automatically. And uh you know what I
+don't know if I Yeah. So I I have to
+trust that this one's correct. Uh
+because I set the rate to be you know
+like a amount a progressive rate. So I
+have to kind of go back and check uh I
+guess in the individual items right. Uh
+but keep in mind that the income tax is
+actually per year. So uh whatever number
+you got uh from that percentage you have
+to divide it by 12. So it's actually per
+year. So that's why number seems a bit
+less than uh if you were to uh you know
+take like 5% off his income. This is uh
+and then you have to further divide by
+12. Okay.
+Something like this. Okay. So right now
+you know this is seem to be working.
+Okay. Right. It can calculate the
+payment day. Right. it can uh it
+calculate the uh income uh earning and
+deduction and then the total that I'm
+going to pay him if I were to pay him it
+will be this much uh this month
+something like that. Okay.
+All right. So, uh I can save certainly I
+can save I can submit but I'm not going
+to do that because this is not really
+the way to do like the the the the I
+standard way to do is to go through
+what's called the payroll process. Okay.
+If you create the salary strip for each
+employee, that's kind of like the manual
+way of doing. But the the better way is
+actually to do what's called the
+payroll. So the payroll is like the uh
+the the tools to to pay everyone at
+once. Okay. So let me show you how to do
+payroll. Okay.
+All right. So I'm going to not submit
+the salary slip. So I'm going even going
+to delete it. So actually I don't have
+anything because I haven't saved it yet.
+All right. So I'm going to go to the
+payroll entry right here. So this is the
+last thing we're going to do today.
+Okay. So if you are tired then we're
+almost done. Okay. So so as the uh I
+guess the HR uh HR person then every
+every month I have to uh create the
+salary slip for all the employee right.
+So if I have to do it one by one it's
+too tedious. So the payroll is uh the
+process where I can do things
+automatically. So, I'm going to go to
+the payroll entry for this month, right?
+I'm going to add the payroll entry and
+this time I'm going to say this is going
+to be the monthly period. So, it's going
+to select the 1st January the 1st to
+January the 30th automatically. Okay.
+And then I can go to I can save right
+now. Okay. Save.
+Okay. But and then once I saved it, you
+can see this one get employee. So it's
+almost like this is kind of like the the
+template, right? And then what what am I
+going to uh apply this template to? So I
+can go to my employee uh tab right here
+and then I can filter. So let's say I
+have a lot of employee but then I want
+to pay particular department like
+account. So I choose accounts in here,
+right? And I get employee.
+So see uh the the system will go through
+the the employee and choose the one that
+you know satisfy this future. So, for
+example, like I can choose like I just
+going to do the payroll for the accounts
+department since we only have one
+person. So, that's the only guy we have,
+right? And once we're done, then we can
+create the salary slips. So, so as you
+can imagine that if you have like 20
+person uh 20 people appearing right
+here, then if I hit this button, it's
+going to create the salary strip for the
+all the 20 employees uh at the same
+time. So, that's super convenient. Okay.
+So I can say create salary slipp right
+here. Okay.
+And then once I created it then uh I can
+uh go to my connection tab right here.
+So uh so I don't want to submit them
+right now. So this one uh I want to
+inspect what the salary slip is going to
+be. So what I can do is that I can go to
+the connection tab right here. And you
+can see that I have salary slip uh
+created it. So I can goes in here and
+then I can see that you know this is a
+salary slip from this person right here.
+So if I click into it then I can see
+that this one is similar to what we had
+before right 20 24 days earning and
+deduction similar to what we have right
+okay so we don't want to submit the
+salary individually right we want to
+submit everything at once when we once
+we inspect the salary strip right so
+we're going to go back here okay and
+then we're going to hit this button
+submit salary slip so this one is
+particularly useful if you have a lot
+employee. So, it's going to submit all
+the slip at once. Okay. So, I'm going to
+submit it like this.
+Boom. Okay. And then uh again, it's
+going to email the employee. So, it's
+yelling at me that it cannot it cannot
+send any email because you know the
+system not setting up. Okay.
+So, when we submit the salary slip then
+we can go back to the uh the journal. uh
+we can see that there is uh the final
+step after you submit the salary slip is
+actually to uh make the payment to the
+employee itself and in order to do that
+you have to go do it and then you can uh
+uh you can record that into what's
+called the journal entry okay so it's
+called the bank entry so let's do that
+right now okay bank entry
+right okay and in order to do that you
+have to say what's the account you're
+going to get it from. So you can do from
+catch something like this and you can do
+bank entry. Oops, there is something.
+Yeah, I got this error from time to
+time. I don't know why.
+Let's see. Make bank entry. Yeah, I
+don't know why. It's weird. Right. So,
+uh again, uh from the payroll, uh you're
+going to jump back into the journal
+entry. And this is actually the first
+document that we do. I think like I was
+telling you that if you want to change
+anything in your uh accounting ledger
+then you can do the journal entry and
+this one is uh uh for the payment to the
+to the employee right you're paying uh
+cash right for example you are paying
+cash to the payroll payable with this
+amount right and you can imagine that if
+you have many many employee then this
+amount is the amount the total amount
+that you have to pay for everyone one,
+right? Something like that. So, you can
+go ahead and submit it.
+Oh, okay. You hit the reference number,
+whatever. Just type it in something
+random and the date and you're good to
+go.
+Okay. Something along this line. Okay. I
+know I I I went a bit too uh quite fast,
+but uh uh but but again, this is this is
+the way that that you know the payroll
+is doing. So every month it's uh coming
+up with the entry of the payroll and
+then it generate the salary slip
+automatically and then you make the uh
+kind of like the journal entry to to
+tell the system that you already pay to
+the to the employee and things like
+that. Okay.
+Okay. Um Okay. So I I don't expect you
+to to to kind of you know like remember
+all of this because it's kind of
+complicated like even for me when I when
+I first encountered this it's kind of a
+lot of headache for me. So uh I just
+want you to kind of know I get the
+general idea of like the flow and the
+you know the the kind of activities that
+that happen and in the end you know it's
+reflects back into the journal entry
+that you can inspect you know what you
+do every month in terms of your payment.
+Okay.
+Um okay. Um uh at the I guess for me
+this is uh the kind of like the uh the
+topics that that I want to cover. But I
+want you to to show you one more thing.
+This is kind of cool because uh usually
+when you interact with the system right
+uh you do it through the web interface
+like this. It looks like this. You know
+if uh if you do like even if you view it
+through the uh through the cell phone
+it's it's going to look like this. It's
+kind of I guess it's it's okay right?
+This this is a view that you would see
+from your cell phone. It looks okay, but
+it's uh kind of tedious or it's not as
+use user friendly to do this, right? So,
+uh so Frappe HR also built another view
+for the for the mobile devices. So, let
+me show you how to do this. It's kind of
+cool. Okay, you can do it or you can
+watch me do it. It's okay. Optional,
+very optional. Okay. So,
+I have my cell phone
+open right here because I want to show
+you from the actual cell phone. So, this
+is uh my Android over here, right? So,
+what I can do is that I can take um uh
+let's see, let me just close my first.
+Okay. I can take the link from uh the
+the main link. Okay. You can also
+attempt you can do this from your cell
+phone too. Okay. If you want. So this is
+my main link right for you it will be
+different right I want to do this I want
+to add HRMS into it
+and if you type this link uh on your uh
+web browser on your cell phone uh you
+should be able to access a different
+view a different like uh mobile app
+version per se okay so let me do that
+for you okay so I'm going to uh right
+here if I open my web browser on my cell
+phone. Okay. Right here. Then I type
+this particular link which I already
+did. You know, I will be greeted with
+something like this. Okay.
+And it even it event going to tell me to
+install the Frappe HR for better
+experience. So, I can do that, too. So,
+I'm going to install. Hit install. Okay.
+And then it's it's going to ask me to
+install this this app onto my uh home
+screen. Okay. So, I want to install.
+And once I did that, then if I go back
+to my home screen, I should be able to
+see Frappe HR uh somewhere in my cell
+phone. Where is it?
+Uh this one right here. So, this guy.
+See, I got the new icon like like an
+apps, per se. So, you you can try that.
+It's kind of it's kind of cool.
+It's kind of cool.
+Oh, sorry. Did I uh Okay. So, make sure
+you type in your main link and then
+slash HRMS. Okay? And the first time you
+visit this link, it's going to ask you
+to install. So, if you hit install, then
+it's going to create like icon for you
+uh in your somewhere in your app
+drawers, I guess.
+I'm using Android, so I'm not sure. Uh
+what about the iPhone? I'm I'm pretty
+sure it works on iPhone, too, because
+this one is called the progressive web
+app. So it should work both uh devices.
+Yeah. Okay. So if you so so later on
+right as an as an employee. So let's
+let's let's imagine that I'm an employee
+right. So I can always uh you know hit
+my personal FPE HR apps right and sign
+in. So right now you cannot sign in yet
+because you don't have account for the
+employee right. For example, in my um in
+my system, right, I have one employee
+called Tom Smith. Oh, let me go back
+here.
+If I go back to my like a main HR page,
+right, and I set up my and I see my
+employee. So, right now I I want to
+simulate that I'm this guy, right? This
+guy need a login. So, right now, if I
+click into his account employee, right?
+He doesn't have user yet. He needs the
+user ID. Okay. So, we're going to have
+to create the user for this guy. Okay.
+So, why don't we do that so that we can
+simulate being him. Okay. So, I'm going
+to create the user. Oh, sorry. Actually,
+um uh actually let's go to create from
+here better. So, I'm going to go to
+Frappe Frameworks. Okay. And I'm going
+to go to users right here. User and then
+user. So essentially just create a new
+account uh for for the employee. Okay.
+Right. So right now I only have one
+right. So add a new users and this time
+it's going to be uh let let's use the
+same email that he has. So for me it
+will be Tommcu.com.
+First name Tom submit.
+Okay. And saved. So for you it will be
+something else that you uh came up with.
+Okay. So, right now I have this guy in
+my user entries.
+Okay. Okay. So, I'm going to uh so
+normally uh we like there's going to be
+email sending to that uh like email
+sending to that address and then you do
+the password reset and and whatnot. Uh
+but for for now uh we don't have email
+system so we're going to have to reset
+his password uh manually. So in that
+we're going to go to settings
+and we're going to set the password to
+something else. So we can change a
+password here. So I'm going to say you
+know something that I always use. Okay.
+So you can come up with something that
+you that you remember. Okay. And saved.
+So make sure you reset the password so
+that you can log in from the mobile
+device.
+I think.
+Okay. So, settings, change password.
+Okay. And once you're done, you can go
+back to the uh the employee list. Okay.
+And link his employee to this particular
+users. Okay. So, I'm going to go back to
+HR
+and uh find the employee. Okay. it it
+can there's many ways you can access
+this employee list but go to employee
+and the one person that we have and now
+when I go to the user detail I can now
+use this name right see I can see that I
+have an account for him now so why don't
+we just set his account in here
+okay and then uh make sure this one's uh
+enable create this is the right uh This
+is the right one. Okay. So, hit save.
+That's all. So, that's all I need.
+Right. So, it means that you already
+have uh account associating with
+employee. Okay. So, it's a different
+things. It's kind of confusing, right?
+Because we already have employee but
+then he cannot log in.
+Okay. And once you did this, then uh you
+can go ahead and log in in the
+application uh for real. Okay, the
+mobile apps basically.
+So I'm going to say tom at cmu.com
+and the password that I reset.
+There you go. See this? It's kind of
+nice. This is like a mobile app thing
+that you can uh interact with the HR
+system. I'm quite impressed with this
+actually.
+Wow. It's good. It's good. Okay. Yeah.
+So, uh and and again, if you uh see uh
+the the information in here, it's
+something that you already did from the
+system, right? For example, I can see my
+sick leave, right? I because I uh you
+know, there's a application that got
+creating under my name, right? And then
+it got approved. But typically if you
+want to create the the application uh
+you can do it from here. So maybe we can
+do it from here too right we can make
+the leave application from here. So, I'm
+going to go to the leave application uh
+here, right? And I can request a leave
+right here. And then I can, you know,
+just do it from here, which is kind of
+cool, right? I can do it from here. And
+then maybe 27, right? Okay. And I want
+to do uh which part I want to do casual
+one more time, right? And I want to
+save.
+Right. This is how I submit my own leave
+application. Right. And then uh the
+approval process will become through the
+email of the approver. Right. So right
+now I can see the process of my leave
+application
+still open. Right. Come here. And right
+now if I refresh.
+Okay.
+See I when I view the list then this one
+still open. Right. And if I were to uh
+go into my system and then maybe I can
+ask the admin I can approve his
+application from here leave and leave
+application open and I can view it and
+approved it.
+So approve, save and I go back here. And
+if I refresh, then it should be uh
+approved like this. Something like this,
+you know, like I can. So this is
+typically uh how you would do it from uh
+from the application, right? And another
+thing that you can do is check in. You
+can check in from the mobile app too. So
+I go to attendance, okay? And I can see,
+you know, my uh calendar and then I can
+uh check in. Where's where do I check
+in? I don't remember. I I remember I
+remember that I can check in. Uh
+where is it? Uh oh, right here.
+Actually, on the first page, I can check
+in like this. I can check in and then
+confirm.
+And if I confirm my checkin, I can go
+back to the system and see if that's
+true. So I go to my shift and attendance
+and do employee checkin and I think my
+check in is right here. I just got it in
+the system too. So yeah check in is
+done. That's kind of nice, right? You
+don't even need the biometric if uh you
+have this app. So you each employee can
+check in although it's kind of not a
+foolproof uh system, right? Because
+anyone can check in from anywhere. So
+might not be that useful if you need
+like a actual
+uh if you need to trust you need to
+trust your employee in that case. Okay.
+Uh another thing we can do is I can even
+view my uh salary because I just submit
+my payroll. So I go back to the salary
+tab in here.
+Okay. I can go to my salary and I can
+check that. Oh, right now I got uh
+almost uh 20 uh 20,000 B, right? And I
+can see all of my uh information here
+and kind download PDF and things like
+that. So, uh pretty standard, but I
+thought it's uh it's done quite well. Uh
+and this this uh application was uh
+developed quite recently. So, I'm quite
+impressed at the uh the effort to do
+this. Okay.
+Okay. And uh one of the things that I
+haven't told uh uh have time to do uh
+this class is called the expense. So you
+can claim expense, do do advances and
+things like that. So there are uh more
+more stuff to do. Okay. Uh but uh I
+guess that's uh kind of like a smaller
+points in here.
+Okay. So I think that's will be it for
+uh today. Uh I guess just to remind you
+that next class is going to be project
+presentation. So I I expect that you
+guys uh come come in ready with some
+presentation and just present it. Okay.
+And uh there will be some like questions
+and uh question periods and and that's
+done. So if uh if we finish soon then I
+can uh teach you a little bit more about
+the uh uh other things like
+customization maybe uh until and well
+depends on the time. Okay. But um what
+we'll see but you know be prepared with
+uh your uh your presentation. Okay.
+Okay. All right. Thanks a lot.

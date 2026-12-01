@@ -1,0 +1,812 @@
+All right. So, uh welcome to the uh the
+first session of I guess the second part
+of the uh course software for
+accountency. All right. So, uh the the
+all the resources that you're going to
+be uh using uh you know throughout my my
+my part is going to be uh can be
+accessed through the website on your uh
+left top left. Okay. It's cmu.to and
+sfa68. So software for accountancy and
+68 is like the Thai calendar year. Just
+uh make sure that you can remember or
+take this uh text this uh address down
+somewhere. All right. And if you uh go
+to this link, you should be seeing
+something like this. If not, please let
+me know. Okay. Maybe I put in the wrong
+link. Okay. Uh again, I am recording the
+video right now. So after this class you
+should be able to access this video in
+this uh lecture video playlist. Right
+now it's not available yet of course
+right and also I will be adding more uh
+topics uh once we you know go towards
+the uh you know like go through some of
+the topics that I listed here. All right
+so uh let's get started shall we?
+And again uh my lecture is in you can
+download the HTML or PDF version. I
+don't think it matters in in this course
+that much. Uh for me, I like to use HTML
+just because it's kind of easy to uh
+scroll through. Okay. All right. So,
+let's go. All right. So, just uh first
+uh a little bit of administrative stuff.
+My name is again
+if you want to call me that, right? Uh
+I'm not in uh business school. I'm in
+the uh industrial engineering
+department. I'm you know I'm an
+engineering uh in faculty. Okay. And um
+I guess what am I doing here? Okay.
+uh because I just uh happen to be
+involved uh using uh I guess involved uh
+in uh ERP system enterprise resource
+planning because uh in industrial
+engineer what we are doing is that we
+try to make the process better in the
+engineering sense and it just happened
+that in a lot of the uh industry uh you
+know even like business and then in
+factory using ERP is one of the way to
+make the process better because you have
+everything digitalized
+and everything is more transparent and
+everybody can access the same data that
+is updated all the time and that is
+usually one of the I guess one of the
+best way to uh to make sure that your
+business become you know scalable and
+more productive and you know become less
+uh you know less uh wasteful basically
+so and so and I just happen to be you
+know using this ERP solution for for
+some times and and that's I um I I was
+asked to uh maybe you know present this
+uh this software or the uh the the
+philosophy behind it to you uh and and
+hopefully we can kind of learn from one
+another because I'm I'm I'm from the uh
+industrial engineer side. So I'm more of
+like engineer guy like I look at the
+system in a way I look at the uh uh in
+the company in a way of like a system or
+or a process. But you maybe you come
+from the uh accountant side. So maybe
+you are more detail oriented or uh look
+into the the financial part of the of
+the system. So maybe if you have any
+specific things about accounting uh I
+I'll be very happy to look that up for
+you. You know I I want promise that I
+can answer all your questions but I have
+person to ask which is uh the other
+instructor. I'll ask them for you. Okay.
+All right. So if you want to contact me
+uh we have Mango. I'm not sure if that's
+uh is that something you uh I mean I
+guess if if I want you to submit the
+homework probably that will be the best
+platform. So let let's check it out.
+Okay. Let's check it out. And again uh
+you you guys can uh access my on my
+lecture through uh the website on your
+top top uh top right. Okay. Okay. If I
+go to my Mango, I believe I created uh a
+site for this class. Maybe I'll just
+check real quick if you guys are already
+in the in the site.
+I think something here. Okay, I went put
+in some photo. Okay, I don't usually do
+that. Okay, if I look at people, I
+usually I I us should see
+six people's in here maybe. Okay. Wow,
+that's a lot. How come there's so many
+peoples in here? I mean, are you guys in
+here? If you guys in here, I'm I'm I'm
+okay.
+Uh the uh I guess the course uh
+wait why why is there so many people?
+That's kind of that's kind of uh that's
+kind of strange. Hold on.
+&gt;&gt; That's a tie section. Okay, but are you
+are you guys uh in Okay, let me show you
+the uh the course banner. Hold on.
+Okay, now it's now it's uh it's broken
+for some reason. Okay. Okay. I I create
+a course for you uh with this banner. Do
+you see this banner?
+Okay. I I supposed to do Okay. And if I
+click in here, I just make sure that
+this is the right one. Maybe I can
+filter just the international section.
+Maybe that uh you your your name will
+show it up. Maybe.
+Wow. So, if I post something here, then
+all of the Thai people will actually see
+it. It's kind of weird, right? Okay. Um
+wait
+interesting. I have uh a lot of students
+actually. Okay.
+Too many too many students basically.
+Yeah. I have 200 students for some
+reason. And then I don't have Oh,
+there's a sections in here. Okay. Um
+which section are you in?
+&gt;&gt; 701. Okay. Hm. I need to filter the
+section.
+I don't know how to do that. Where do I
+filter all the sections? All right. So,
+I'll I'll I'll sort it out. Okay.
+Because we're we're not using this for
+now, but I mean eventually maybe if for
+me and for the next instructor, maybe uh
+we want to assign you something then you
+can, you know, submit in here. So, we
+we'll figure things out. But this one
+definitely too many students in here.
+All right. But for now, uh if you want
+to contact me, then you can reach me. Uh
+the best place would be to Microsoft
+team. Okay. So let me just show my face
+real quick.
+All right. Um okay. I am this person
+right here. Okay. If you want to see my
+face, I mean we met, right? So yeah,
+this is me, Nick Run. Okay. Just search
+for me. And this is for probably the
+best uh the best way to contact me.
+Okay.
+Okay, let's move on.
+Okay, so uh what are we doing? Okay, uh
+we'll be uh together for five weeks. Uh
+but I think we're going to exclude
+holiday for obvious reason, right?
+Nobody would want to be here, right? Uh
+so uh within this five weeks, uh we're
+going to learn about ERP next, which is
+the open source ERP software. uh I guess
+after me you will uh you will learn
+another one that is uh quite popular
+among it's a commercial one it's called
+SAP which is very popular but uh open
+source is one of the you know better I I
+guess uh attractive alternative now
+today because of the fact that it's free
+and it's not it's like in in terms of
+feature it's actually quite comparable
+okay you you will see you will see okay
+uh so throughout the you know the five
+weeks I will spend maybe four weeks you
+know just learning some of the core
+modules for example accounting module
+right you guys are I guess very familiar
+with accounting right uh sales and
+purchase is something that very very
+relevant to accounting right of course
+uh but then we'll go to something of uh
+a little bit more like my side which is
+like inventory like in industrial
+engineer we worry a lot about inventory
+we want to be able to calculate you know
+the uh the the the price or the cost of
+your inventory correctly and this module
+is very very nice for for these things.
+Okay. And you know if we have time I
+I'll go through other module because
+there's so many uh that that um that's
+available right off the bat. Okay. And
+then uh I want to end uh you know our
+our section with the presentation
+because we only have six uh peoples in
+here and you guys can uh maybe create a
+mock company and then you guys can uh
+can maybe present you know how you would
+uh I guess conduct your business process
+like buying selling things moving things
+around your inventory and if you have
+time maybe we can even go through like
+HR module which is like huge module like
+how do we pay salary how do we track
+attendance how do we do leave requests
+and things like that. So there are many
+things that you can do with ERP uh if
+you you know you want to simulate the
+like the business process. So I I think
+I want you to be able to like maybe
+create your mock company and and present
+it in front of class. Okay. So uh don't
+don't worry about it. You know I'm not
+I'm not I'm not expecting you to
+understand everything in ERP because
+that that takes years. Okay. just uh
+just the over overview or just the uh
+just the main process that's enough.
+Okay. Uh again I am going to introduce
+you to the ERP system uh especially the
+particular the particular brand is
+called ERP next. Okay. But first let me
+talk to you let me tell you a little bit
+about ERP first. Okay. So ERP stands for
+enterprise resource planning. The name
+doesn't make sense at all. Like even for
+me now, like I used it for many years.
+It's it's kind of like a strange name,
+right? Like why why does it call
+enterprise resource planning? I mean I
+guess it makes sense to me a little bit
+more. But it's weird name, right? But
+for me, I want you to think about it as
+a software. First is a software, right?
+What does this software do? It collects
+information from all departments in your
+business in your business and I guess in
+your organization if it's start to get
+you know big bigger you should have
+accounting financial sales uh purchase
+you should have inventory you should
+have HR you should have asset management
+you should have CRM customer relation
+management so there's all kind of people
+doing different things in the department
+like even though you have a small
+business you are the one who do
+everything and in a way you are doing
+all kind of things in the department
+anyway right you just you just do it on
+your own right so this software the the
+goal of it is to be the one and only
+software I guess will be the only main
+software in your business it's going to
+be the one that your business throw all
+the information into it and manage all
+the process inside okay again if you
+read the the bullet that's what I'm
+describing right It's unifying critical
+business function together like all the
+accounting, sales, purchase, inventory,
+things like that, right? And what it
+provides you once you do all of this,
+it's really hard to do. It's really hard
+to make it work. But if you make it
+work, you will have the visibility and
+that's the key area that every business
+owner want. Like if you own the
+business, you want to know what happened
+to your business right now. What who are
+my who are the customer that haven't
+paid me?
+How is my inventories doing? Do I have
+enough stock to produce something that
+my customer wants? Do I have to pay
+someone right now? Do I have supplier
+that I haven't paid right now? Do I have
+do have do do I need to contact my
+customer to remind them about something?
+That kind of things. You need something
+that provide you this kind of visibility
+in order to make you know process more
+efficient. Okay. And especially when
+your organiz organization get larger all
+of this vis all of the information is
+going to be spread among different group
+of people and you you have to ask
+everyone about all each different
+information is too much. You want single
+place that shows you everything and that
+is the promise of ERP. Okay.
+All right. So uh in terms of you know uh
+function of the software is divided into
+different module okay and usually it's
+uh kind of follow the department uh in
+in the typ typical organization for
+example that will be you know and a
+department that deals deals with
+financial like accounting uh probably uh
+somebody might deal with the buying
+stuff you know that we purchase okay
+somebody might be selling things selling
+the products it will be sales
+department. Somebody might be
+controlling or you know uh taking care
+of the uh employees human resource right
+somebody might be uh producing things it
+will be MRP so manufacturing okay
+somebody might be going out and you know
+keep contacting the uh the potential
+customer it's called lead and
+opportunity that will be CRM customer
+relation management somebody might be
+taking care of the stock it's called
+inventory you know and things like is so
+usually the function of ERP are divided
+among different module okay and you know
+usually the ER when when you use ERP it
+means that you have everything okay that
+that's the promise of ERP it has to have
+it has to be everything if it's not
+everything then it's kind of defeat the
+whole purpose of having you uh providing
+you the visibility okay
+okay you know ERP is not the only
+software ware that you can use to manage
+your business. Oh, far from it. Right?
+And what happened is that if you uh if
+you're starting the small business uh we
+call themme in Thailand, small and
+medium enterprise, right? You might not
+reach for ERP right away. You know, most
+people actually start from software like
+this. These are the accounting uh
+software that are available very very
+cheap in Thailand. Usually like for
+example like this one, peak accounts
+actually online. So you don't even have
+to install anything. Just sign up and
+start using it right away which is nice
+and it actually solve a lot of the
+problem. Okay. Uh this one is the
+classic uh uh software for Thai industry
+uh Thaime. It's very uh it's very uh
+quite quite old actually. Okay. But um
+this software uh it's uh it's fine you
+know it's good at what it's doing right.
+uh but what I what I have seen right
+once you start to get more and uh like
+your company start to get bigger and
+bigger uh you are you you're not going
+to be involving just just this
+accounting definitely not right you're
+going to start to have stock problem
+because usually when you start buying a
+lot of things when you start to produce
+a lot of things and then you have to
+ship things and you kind of lose track
+of how many things you have in your in
+your in in your warehouse and this
+software will you outgrow this software
+uh eventually. Okay. And that's when
+people actually start to look for ERP
+and that's actually my experience. So
+when I came into the industry, I look
+for the company that's actually start to
+get bigger and when I when I usually
+they use something like this uh together
+with Excel. So they might uh uh they
+might uh handle their inventory
+transaction with Excel and once it get
+out of hand then maybe they start
+looking for ERP and that's that's a
+valid path too like you don't have to
+start with ERP right away because it's
+way too complex. Sometime you just want
+to manage your business just to survive
+first just to make sure that you can
+sell something but then once it's you
+know start to get you know more and more
+complicated maybe it's worth investing
+in the real ERP later and that's another
+thing that you can do. So I'm not
+suggesting that everyone should use ERP
+right away. Nope. Okay. Not never the
+right solution. Okay. You have to kind
+of look through uh your problem first to
+see maybe this one solve it for now.
+Yeah. use it and then later you can move
+to another one. There are also uh there
+are also software that deal deals with
+other things other than just accounting.
+Uh usually accounting is the first one
+that uh that the business owner look for
+because that's the most important thing
+to get started. But then maybe they
+reach for something else. For example,
+this one is called the POS is point of
+sale. Like if you go to cafe everywhere
+they usually have like a monitor and
+then they key in all the orders and and
+print you all the the receipt you know
+that the software like that is usually
+managed by you know company like this
+food story is one of the popular brand
+uh for the POSOS system in Thailand.
+Okay. And also uh maybe you can have uh
+my CRM which is the customer relation
+management software. This one for if you
+have a sale team and you want to manage
+you know uh the the potential customer
+things like that. So this one or if you
+have a project this one is for project
+management this one is for transport
+management for the uh delivery things.
+So there are many software that you know
+do specific things in in the module in
+the ERP sense and this software is doing
+it its job very well and you can also
+use this one too. But once in a while
+once your business get uh larger you're
+going to find out that when the soft
+when you have many many software and it
+doesn't talk to one another managing the
+information become harder and harder and
+that's when maybe it's a good time to
+migrate to the real ERP. Okay.
+All right. So this um I'm just uh kind
+of uh make a comparison between you know
+ERP or like a standalone software. So
+both of them do do uh do have their
+merits and they have their their use
+case. Okay. Both of them are good for a
+specific context. Okay. Like I try to I
+mean I guess in the beginning I try to
+introduce ERP very very very
+aggressively to the small and bis uh
+medium businesses. It doesn't work.
+Okay. So right now I'm a little bit more
+uh acceptance of you know all of this
+standalone software. I think you should
+be more strategic meaning that maybe you
+don't have to use ERP all the time. So
+right now I'm a little more lenient and
+uh I do consider other types of software
+too when I talk to uh business owner.
+Okay. Sometime I even tell them to just
+you know uh uh apply for an account in
+the uh peak account over there and you
+are done with it you know and that's all
+you need to do to start selling
+something or something like that. Okay.
+Okay. So the benefit of ERP uh there's
+many things but as I was telling you the
+most important things for the business
+owner is visibility. this guy. This is
+the this is the hardest thing to get,
+right? And like I and the the
+unfortunate truth is that even you have
+ERP, you might not have the visibility
+that you want because in order for you
+to have a complete visibility, it means
+that somebody needs to key in the data,
+right? And it become quite tedious. So
+you have to strike a balance between how
+much data you want in your system and
+how much effort it takes to actually you
+know keep updating that data. Sometime
+if you want want to see everything like
+you're going to you're going to make
+your your employee too much work
+basically just have to key in everything
+all the time. So it's a it's a fine
+balance that uh as a business owner you
+need to kind of make uh so that you know
+you don't overwhelm your worker like
+even if you have ERP it's still a
+challenge to to make it work for you.
+Okay. So that that's why it's not easy
+and that's why I sometime do not
+recommend ERP to small business because
+it's just too much uh management. uh you
+just you should go and sell your you
+should go and make your business grow
+first and worry about this one later.
+Okay.
+All right. And also with ERP there are
+challenges. Okay. It's not like you know
+a ro uh like all happy path all the
+time. Right. First uh there's budget
+concern. Okay. Uh so ERP traditionally
+is commercial meaning that it's you know
+expensive. It's very expensive, okay?
+Because the the the customer for ERP is
+usually uh medium to large enterprises.
+So, they're going to charge you a lot,
+right? And I mean, to be fair, it that's
+not charging you just for the sake of
+charging, right? They're charging you a
+lot because when you use ERP, you want
+stability. You want somebody to be there
+to fix your pro to fix a software when
+it's broken 10 years from now. Like
+that's the that's what the enterprise
+want, right? So in order for you to
+offer this kind of promise like I my
+software will be will be like I will
+support my software for the next 10 year
+that's a big promise and that's why the
+real ERP like commercial ERP is quite
+expensive because of the reliability uh
+promise that you you need to keep so to
+be fair I'm not blaming you know like
+you know the commercial vendor for ERP
+that charge a lot there is a reason for
+it right uh but nowadays you know there
+are more a better alternative if you are
+cost concerned because like today I'm
+going to teach you about ERP next it's
+actually free though free is good right
+free is the best right all right so even
+if it's free it's not happy all the time
+because you're gonna you're going to
+find out very quickly to today that it's
+actually quite hard to use takes some
+time to use right like even for you who
+are the business owner like even if it
+takes you a week to learn you can
+imagine that it will take your employee
+a month to learn because they don't want
+to learn it. Like you want to learn it,
+it still takes you some time. For those
+who doesn't want to learn, it will take
+them even longer. So it's hard to make
+everyone be able to use it well. Okay?
+And also it's a complex system. So it's
+not like you install it once and it's
+done. Nope. You have to maintain it. You
+have if you don't if you don't have
+anyone to if if you cannot maintain
+yourself, you have to hire someone to
+maintain it for you. So usually in a
+large company there are IT resources
+like IT people or you can you know you
+can hire the com uh the company to take
+care of it for you is called the vendor
+like implementer and usually they charge
+you a lot because again reliability is
+pricey. Okay. And also uh if you have
+you know like a process that is
+non-standard uh it might be a lot of
+customization. Usually uh ERP it's not
+like a one-size fit all. Usually you
+have to do some a little bit of
+customization. So the more your company
+kind of deviates from how the normal
+enterprise function then the the more
+customization you have to pay upfront
+before even using the ERP. Okay.
+All right. So uh so what are the ERP
+products uh in the market uh I guess
+nowadays. Okay. Uh this is uh by no mean
+the complete list of it. There's many
+many uh vendors that do this, right? Uh
+but then I want you to kind of focus in
+the uh the top part which is here.
+Okay. And there's a bottom part which is
+here. Okay. All right. So the top part
+is more like a traditional commercial
+ERP. Uh as you can see there's one
+called SAP. So that's the one that you
+will be learn uh with the next
+instructor. Okay. And you know it's a
+good software like it's the SAP is
+around for a long time and it's proven
+battle tested perfect right it's just
+that um it's quite expensive okay very
+expensive along with the other brand
+like uh Oracle uh Microsoft dynamic sage
+in tech so all of these uh uh target the
+enterprises customer so for example if
+you want to install maybe like maybe
+implement ERP in your says they'll
+charge you uh in the order of a million
+taibot. So that would be maybe like uh
+$30,000.
+That's something that's very normal.
+Okay. So you have to pay upfront fee for
+like a million bot first and then along
+with the uh the monthly fee usually per
+user. So you can see that you know your
+um your company better make a lot of
+money if you want to use ERP like this.
+And usually you know like a big company
+uh this is not that much okay so that's
+fine right but what what this company
+needs is reliability like your ERP
+better be there 10 years from now
+somebody need to fix them 10 years from
+now that's a high price right uh the
+bottom tiers are uh for us the small and
+business um uh enterprises right uh so
+this one is called open source okay
+there's a word open source so open
+source meaning that is free. Uh you can
+use it. Uh no, nobody's going to charge
+you anything, right? But you just set
+you on your own. Okay? You have to kind
+of maintain your own install by your
+own, right? So if you use the open
+source ERP like what I'm uh telling you
+today, ERP next, then yeah, it's free.
+Okay, that sounds like a good deal,
+right? Okay. Uh there is a little bit of
+price right here because the company
+that owns this I guess the company that
+is uh responsible for this software they
+do uh uh you know they make business
+through the cloud service. So if you
+don't want to maintain this software you
+can buy the cloud service but usually
+it's not that expensive because it's
+aimed at the small and medium
+enterprises anyway. So the price is
+quite um quite lenient, right? $25 per
+user, $50 $50 per month. That's
+something that uh small and medium
+business can pay. Okay. All right. So uh
+ODU and uh ERP next is one of the
+popular choices in Thailand and and
+probably globally. I think now these two
+has been uh neck to neck for a while.
+Okay. And they are quite comparable in
+term of the feature. So uh in a way you
+know I can teach you you know I I have
+to choose right one of them because I
+cannot teach you both but uh I did
+choose ERP next for uh for a certain
+reason so let's check it out why okay
+all right so odo right so as you can see
+that it's free right but there's a catch
+here so what is free is the community
+version Okay. Uh community version is uh
+is a polite word for limited. Okay. So
+that means that if you they want to pay
+uh your software will have limited
+functionality. All right. What about
+enterprise? They they do charge you per
+month. So that that's a red flag for me.
+Like I don't want to teach you something
+you have to pay. I want to use something
+that's like you want to do it just use
+it. Nobody's going to charge you
+anything. So that's the red flag for me.
+Okay. Uh what about ERP next? Okay. uh
+it's free and when it's free it's
+actually full version. Okay. So what
+what you are using right now is actually
+the full version that they offer a
+service for. So they do offer you a
+cloud service. If you don't want to take
+care of the ERP system which is quite a
+lot like it takes a lot of uh you know
+like special type of knowledge to do it.
+they only charge you $50 per month which
+is quite generous because 50 $50 per
+month for the entire ERP module. I think
+that's a great deal. I think that's a
+great deal. But anyway, if you don't
+want even want to pay anything, it's
+there for you the the full version. So
+that's that's what I think um it's quite
+attractive for me uh to introduce this
+one to you. Okay. And uh before we go,
+just don't get me wrong, okay? when you
+see the price in ERP in the software
+world price doesn't mean more
+functionality right maybe if you buy
+something else like if you know in in
+another context things that are more
+expensive is better than things that are
+cheaper maybe that's true but in terms
+of software maybe that's not true
+especially in this uh in this uh in this
+area more expensive means more
+reliability Okay, if you go for the top
+tier, this company will be here 20 years
+from now. They will take care of your
+software if you pay them by the way.
+Right. The bottom tier is free meaning
+that it's not worth in any way the
+functionality similar but no tomorrow
+this company can go down. You cannot do
+anything about it. If they stop
+supporting this software, they don't if
+they stop developing this software, you
+cannot do anything about it. You're on
+your own. And that's the price for being
+free. Okay? It's rei reliability. And it
+just happened to be that in the ERP
+context, reliability is actually the key
+because think about it, you have a
+company that rely solely on this
+software. Like if you if if one day you
+turn up on in the morning and ERP
+doesn't work the it's hell it's a
+hellish thing that day right so you want
+things to work every day all the time
+and that's the reliability issue so
+that's why you know this company are
+charging a lot okay
+&gt;&gt; it's open source
+&gt;&gt; yes you can actually look into their
+source code I can show that to you and
+You can copy them, use them modifying
+and even sell it to another guy like
+they don't care. You can modify the
+software and sell it commercially. You
+can do anything with it. Okay. Mhm.
+Yeah. It's uh in in the world of
+software de development, open source is
+pretty big. Uh a lot of software that
+we're using today is actually open
+source, right? That that's that's
+another story. This it's kind of a uh
+amazing story I think. Right? You do a
+lot of things for free in the world of
+software. Uh when you know like in
+business point in in business size you
+never do things for free. Right? But
+people people actually develop software
+for free a lot too. Okay. And we
+actually uh I'm grateful for that.
+Right. Okay. All right. So why are we so
+that that kind of conclude why the
+choice for uh you know introducing the
+ERP next to you because it's 100% open
+source. Okay. And actually the nice
+thing about this is that it's actually
+quite uh extens extensive. You can ex
+expand this uh functionality a lot more.
+If you uh learn about how the software
+work under the hood, you can actually do
+a lot of things, do some customization.
+Okay. Uh we're not going to go through
+that, but um I'll be happy to talk to
+you uh if you need more information.
+[cough]
+And also um this software it's a bit uh
+I would say that it's special in a way
+that usually when you build software you
+build software right away right but
+because ERP is so complicated that they
+don't build ERP right away they build
+the software the the foundation first is
+called the framework this framework is
+the framework that build another
+software so it's like a two layer things
+so they first they bu uh foundation just
+like a general framework to build
+another software and that software is
+called Frappe framework. Okay. So and
+then they use this Frappe framework to
+build ERP next. Okay. So what happened
+is that once they once they kind of you
+know put a lot of uh effort in ERP next
+and they kind of done like they let the
+ERP next get developed by the community
+then the the main developer actually go
+back to FP framework and start building
+other things. So it turns out that uh in
+the in the world of fatbased framework
+which is this uh framework there are
+many many type of software that you can
+use uh for free uh in addition to ERP
+next uh they are something like this
+like this they call the uh uh
+productivity apps. So basically they are
+mimicking uh cook uh cooken uh suite
+basically they have uh the drive that
+like similar to cooken drive they have
+something similar to the mailing system
+they have something similar to like uh
+chat system uh a lot of things that that
+they're using to kind of replace the the
+Google products uh it's kind of a
+amazing story actually and you can use
+all of this software for free okay uh if
+you want to check out uh what they're
+doing. You can check out this link right
+here. So, uh, so they're they're kicking
+off the uh kind of like the the
+ecosystem of software that is being
+built by this frappp framework. Uh, in
+addition to the ERP next, they're
+introducing a lot more and all of them
+are all free. Okay. It's very cool.
+Okay. So, I'm I'm I'm quite amazed at um
+at the direction that they're taking
+because it's quite different from like
+you know other company want to charge
+you. This one go ahead and use it. All
+right. It's pretty cool.
+Okay, so that's uh that's the
+introduction to ERP and ERP next.

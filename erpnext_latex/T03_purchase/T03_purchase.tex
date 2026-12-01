@@ -1,0 +1,444 @@
+\documentclass[12pt, a4paper]{article}
+
+% ── Shared preamble ───────────────────────────────────────────────────────────
+%   lecturenotes.sty and guide.sty live one folder up, in erpnext_latex/.
+\makeatletter
+\def\input@path{{../}}
+\makeatother
+\usepackage{lecturenotes}
+\usepackage{guide}
+
+% Screenshot style: img = red boxes, img-spot = boxes + dimmed background
+\renewcommand{\imgdir}{img}
+
+% ── Document ──────────────────────────────────────────────────────────────────
+\begin{document}
+\loadcaptions
+
+\begin{center}
+  {\LARGE \textbf{Chapter 3: The Purchase Cycle}} \\[0.5em]
+  {\large ERPNext Step-by-Step Guide}
+\end{center}
+
+\vspace{1em}
+\hrule
+\vspace{1.5em}
+
+\tableofcontents
+\listoffigures
+\clearpage
+
+\noindent In this chapter we buy goods from a supplier and record every step
+in ERPNext: the order, the supplier's bill, the payment, and the arrival of
+the goods. Along the way we look at what each document does to the
+accounting ledger and the stock ledger.
+
+\begin{notebox}
+  \textbf{How to read the screenshots.} Red boxes with numbers
+  (\badge{1}, \badge{2}, \dots) show where to click or what to look at.
+  The numbers in the text match the numbers in the picture.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{The Purchase Cycle}
+
+When a business buys in bulk from a supplier, four documents are involved.
+Everything starts from the \textbf{Purchase Order}; from there the cycle
+splits into a \emph{financial path} (bill and payment) and a \emph{goods path}
+(receiving the items).
+
+\begin{figure}[H]
+  \centering
+  \begin{tikzpicture}[
+      doc/.style={draw=mainblue, fill=boxbg, rounded corners=4pt, thick,
+                  minimum width=3.6cm, minimum height=1cm, align=center, font=\small\bfseries},
+      arr/.style={-{Stealth[length=3mm]}, thick, mainblue},
+      lab/.style={font=\footnotesize\itshape, text=gray}]
+    \node[doc] (po) {Purchase Order};
+    \node[doc, right=1.8cm of po, yshift=1cm]  (pi) {Purchase Invoice};
+    \node[doc, right=1.4cm of pi]             (pe) {Payment Entry};
+    \node[doc, right=1.8cm of po, yshift=-1cm] (pr) {Purchase Receipt};
+    \draw[arr] (po.east) -- ++(0.6,0) |- (pi.west);
+    \draw[arr] (pi) -- (pe);
+    \draw[arr] (po.east) -- ++(0.6,0) |- (pr.west);
+    \node[lab, above=0.05cm of pi] {financial path};
+    \node[lab, below=0.05cm of pr] {goods path};
+  \end{tikzpicture}
+  \caption{The purchase cycle. The names in the boxes are the ERPNext document names.}
+\end{figure}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{p{3.4cm}p{6.2cm}c}
+    \toprule
+    \textbf{Document} & \textbf{Meaning} & \textbf{Ledgers?} \\
+    \midrule
+    Purchase Order    & We ask the supplier for goods at an agreed price. & --- \\
+    Purchase Invoice  & The supplier bills us; we now owe money.          & Accounting \\
+    Payment Entry     & We pay the supplier.                              & Accounting \\
+    Purchase Receipt  & The goods arrive in our warehouse.                & Accounting + Stock \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+Only the last three documents change the ledgers. A Purchase Order is just an
+agreement, so you can draft and change it freely.
+
+\begin{notebox}
+  A formal purchase usually starts even earlier with a \textbf{Supplier
+  Quotation}. ERPNext supports it, but we skip it here to keep the cycle short.
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Create a Supplier}
+
+To place an order we first need \emph{master data}: the supplier we buy from
+and the item we buy. Let us create the supplier first.
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the \textbf{Buying} workspace and click \badge{1} \textbf{Supplier} in the sidebar.
+\end{enumerate}
+\shot{buying-workspace}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The list is empty. Click \badge{1} \textbf{Add Supplier}.
+\end{enumerate}
+\shot{supplier-list}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A quick-entry dialog opens. Type the \badge{1} \textbf{Supplier Name}
+        \texttt{Pen Factory}, leave \badge{2} \textbf{Supplier Type} as
+        \emph{Company}, and click \badge{3} \textbf{Save}.
+\end{enumerate}
+\shot[0.7]{supplier-quick-entry}
+
+Open the new supplier from the list. The \badge{1} \textbf{Overview} is empty
+for now, but once you start trading with Pen Factory it shows every quotation,
+order, bill and payment. The \badge{2} \textbf{Connections} tab links to all
+related documents.
+\shot{supplier-form}
+
+On the \badge{1} \textbf{Accounting} tab you can give this supplier its own
+\badge{2} default payable account. We leave the defaults for now.
+\shot{supplier-accounting}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Create a Purchase Order}
+
+\begin{enumerate}[leftmargin=*]
+  \item In the Buying sidebar click \badge{1} \textbf{Purchase Order}, then
+        \badge{2} \textbf{Add Purchase Order}.
+\end{enumerate}
+\shot{po-list}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Choose the \badge{1} \textbf{Supplier} (\texttt{Pen Factory}) and the
+        \badge{2} \textbf{Required By} date --- when you need the goods.
+\end{enumerate}
+\shot{po-header}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item In the \textbf{Items} table, type \texttt{Pen} into \badge{1}
+        \textbf{Item Code}. The item does not exist yet, so pick \badge{2}
+        \textbf{Create a new Item}. You don't have to leave the order to
+        create master data.
+\end{enumerate}
+\shot{po-item-create-new}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Enter the \badge{1} \textbf{Item Code} \texttt{Pen} and the \badge{2}
+        \textbf{Item Group} \texttt{Products} (we buy and resell it), then
+        \badge{3} \textbf{Save}.
+\end{enumerate}
+\shot[0.7]{item-quick-entry}
+
+\begin{warnbox}
+  In real life the item code should be a short, unique code (an SKU such as
+  \texttt{PEN-BLU-05}), not a name. Names are easy to duplicate; codes are not.
+\end{warnbox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Enter the \badge{1} \textbf{Quantity} (500) and the agreed \badge{2}
+        \textbf{Rate} (10 THB per piece).
+        The \badge{3} \textbf{Amount} is calculated for you. The unit of
+        measure \texttt{Nos} (pieces) is filled in from the item.
+\end{enumerate}
+\shot{po-items}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Scroll down and check the \badge{1} \textbf{Grand Total} (5,000 THB).
+        Taxes are left out in this chapter.
+\end{enumerate}
+\shot{po-totals}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Press \textbf{Ctrl+S} to save. The order is now a \badge{1}
+        \textbf{Draft}. Click \badge{2} \textbf{Submit} to confirm it.
+\end{enumerate}
+\shot{po-saved-draft}
+\shot[0.7]{po-submit-confirm}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The status becomes \badge{1} \textbf{To Receive and Bill}: we are
+        waiting for both the goods and the supplier's bill.
+\end{enumerate}
+\shot{po-submitted}
+
+\subsection{Send the order to the supplier}
+
+Click the \badge{1} printer icon to open the print view. From there you can
+download a PDF and send it, or use \textbf{Email} once an email account is set
+up.
+\shot{po-print-button}
+\IfFileExists{\imgdir/po-print-company-details.png}{\shot[0.7]{po-print-company-details}}{}
+\shot{po-print-preview}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Record the Supplier's Bill (Purchase Invoice)}
+
+ERPNext does not create the bill by magic: when the supplier's invoice arrives,
+someone has to record it. Luckily we can copy everything from the Purchase
+Order.
+
+\begin{enumerate}[leftmargin=*]
+  \item Open \textbf{Buying} $\rightarrow$ \textbf{Purchase Invoice} and click
+        \textbf{Add Purchase Invoice}. Then choose \badge{1} \textbf{Get Items
+        From} $\rightarrow$ \badge{2} \textbf{Purchase Order}.
+\end{enumerate}
+\shot{pi-get-items-menu}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Tick the \badge{1} Purchase Order and click \badge{2} \textbf{Get Items}.
+\end{enumerate}
+\shot[0.75]{pi-select-po}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The \badge{1} supplier and the \badge{2} items are copied from the order.
+        Check them against the supplier's invoice, then save and submit.
+\end{enumerate}
+\shot{pi-filled}
+\shot{pi-submitted}
+
+\begin{notebox}
+  \textbf{Shortcut.} You can also open the Purchase Order and choose
+  \menu{Create > Purchase Invoice}. The result is the same.
+\end{notebox}
+
+\subsection{Attach the original document}
+
+Keep the supplier's original PDF together with the invoice, so anyone who
+opens it later can see the source. Click \badge{1} \textbf{+} next to
+\textbf{Attachments}, drop the file in, and click \badge{1} \textbf{Upload}.
+\shot{pi-attach-button}
+\shot[0.7]{pi-attach-upload}
+\shot{pi-attached}
+
+Every document in ERPNext has this attachment panel --- journal entries,
+orders, receipts --- so it works as a simple document management system too.
+
+\subsection{What happened in the ledger?}
+
+Open \badge{1} \textbf{View} $\rightarrow$ \badge{2} \textbf{Accounting Ledger}.
+\shot{pi-gl-menu}
+\shot{pi-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    \badge{1} Stock Received But Not Billed & 5,000 & \\
+    \badge{2} Creditors                     &       & 5,000 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\textbf{Creditors} is a liability: we now owe Pen Factory 5,000.
+\textbf{Stock Received But Not Billed} (SRBNB) is a temporary account that
+links the bill to the goods. Think of it as ``the supplier owes us goods''.
+It is cleared when the goods arrive (Section~\ref{sec:receipt}).
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Pay the Supplier (Payment Entry)}
+
+You could open \textbf{Accounting} $\rightarrow$ \textbf{Payment Entry} and
+fill everything in by hand, but it is faster and safer to start from the
+invoice.
+
+\begin{enumerate}[leftmargin=*]
+  \item On the Purchase Invoice choose \badge{1} \textbf{Create} $\rightarrow$
+        \badge{2} \textbf{Payment}.
+\end{enumerate}
+\shot{pi-create-payment}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The Payment Entry is pre-filled with the \badge{2} supplier. Choose the
+        \badge{1} \textbf{Mode of Payment} \texttt{Cash}. The mode decides which
+        account the money leaves from.
+\end{enumerate}
+\shot{pe-mode}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The \badge{1} amount (5,000) comes from the invoice. Save and submit.
+\end{enumerate}
+\shot{pe-amount}
+\shot{pe-submitted}
+
+\begin{notebox}
+  Other modes of payment (bank transfer, cheque, \dots) must first be linked to
+  an account in the Chart of Accounts. \texttt{Cash} works out of the box.
+\end{notebox}
+
+Click \badge{1} \textbf{Ledger} to see the entries:
+\shot{pe-gl-menu}
+\shot{pe-gl}
+
+The debt goes down: \badge{1} \textbf{Creditors} is debited, and the money
+comes out of \badge{2} \textbf{Cash}. The invoice status changes to
+\textbf{Paid}.
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Receive the Goods (Purchase Receipt)}
+\label{sec:receipt}
+
+When the pens arrive, inspect them and record the receipt. The arrow in the
+cycle comes from the Purchase Order, so we start there.
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the Purchase Order and choose \badge{1} \textbf{Create}
+        $\rightarrow$ \badge{2} \textbf{Purchase Receipt}.
+\end{enumerate}
+\shot{po-create-pr}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Check the \badge{1} \textbf{Accepted Quantity} and the \badge{2}
+        \textbf{Accepted Warehouse}, then save and submit.
+\end{enumerate}
+\shot{pr-items}
+\shot{pr-submitted}
+
+A Purchase Receipt touches \emph{two} ledgers. The \textbf{Stock Ledger}
+records 500 pens coming into the warehouse:
+\shot{pr-sle-menu}
+\shot{pr-sle}
+
+and the \textbf{Accounting Ledger} moves the value from the temporary account
+to an asset:
+\shot{pr-gl-menu}
+\shot{pr-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    \badge{1} Stock In Hand (asset)          & 5,000 & \\
+    \badge{2} Stock Received But Not Billed  &       & 5,000 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\begin{notebox}
+  A stock ledger is what separates an ERP from plain accounting software.
+  Every movement in or out of a warehouse is a ledger entry, so stock can only
+  change through a document that explains why.
+\end{notebox}
+
+\subsection{The whole picture}
+
+Open \textbf{Accounting} $\rightarrow$ \textbf{Chart of Accounts} after the
+full cycle:
+\shot[0.8]{coa}
+
+\begin{itemize}
+  \item \badge{1} \textbf{Stock In Hand} holds the 5,000 of pens --- a real asset now.
+  \item \badge{2} \textbf{Stock Received But Not Billed} is back to zero.
+  \item \badge{3} \textbf{Creditors} is back to zero --- we owe nothing.
+  \item \badge{4} \textbf{Cash In Hand} went down by 5,000.
+\end{itemize}
+
+\begin{patternbox}
+  \begin{tabular}{@{}ll@{}}
+    Purchase Invoice: & Dr SRBNB \quad\ \ Cr Creditors \\
+    Payment Entry:    & Dr Creditors \ \ Cr Cash \\
+    Purchase Receipt: & Dr Stock \qquad\, Cr SRBNB \\
+  \end{tabular}
+
+  \smallskip
+  Money flows Cash $\rightarrow$ Creditors, and value flows SRBNB
+  $\rightarrow$ Stock. After all three documents, only Stock and Cash have
+  changed.
+\end{patternbox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{When Things Don't Go Perfectly}
+
+Real deliveries are not always complete or perfect. Let us buy 1,000 pencils
+at 5 THB from a new supplier, and receive them in two parts.
+
+\subsection{Create the supplier from the order}
+
+On a new Purchase Order, type \texttt{Pencil Factory} in the \badge{1}
+\textbf{Supplier} field and choose \badge{2} \textbf{Create a new Supplier}.
+Every link field works this way.
+\shot{po2-create-supplier}
+
+Finish the order (item \texttt{Pencil}, group \texttt{Products}, 1,000 $\times$
+5 THB), submit it, then create and submit the Purchase Invoice and the
+Payment Entry exactly as before.
+
+\subsection{Partial receipt}
+
+Only 900 good pencils arrive. Create a Purchase Receipt from the order and set
+the \badge{1} \textbf{Accepted Quantity} to 900.
+\shot{pr2-partial}
+
+Back in the Purchase Order list, the order is \badge{1} still
+\textbf{To Receive}, and the \textbf{\% Received} bar shows 90\%. ERPNext
+keeps track of what is still outstanding.
+\shot{po-list-partial}
+
+\subsection{Rejected goods}
+
+When the rest arrives, create another Purchase Receipt from the order. It is
+\badge{1} pre-filled with the 100 pencils still outstanding.
+\shot{pr3-prefilled}
+
+Half of them are defective. Set \badge{1} \textbf{Accepted Quantity} to 50 and
+\badge{2} \textbf{Rejected Quantity} to 50, and choose a \textbf{Rejected
+Warehouse}.
+\shot{pr3-rejected}
+
+\begin{warnbox}
+  \begin{itemize}[nosep, leftmargin=*]
+    \item Accepted + Rejected must equal the quantity delivered (100 here).
+          Entering 100 accepted \emph{and} 50 rejected gives an
+          over-receipt error.
+    \item The rejected warehouse must be different from the accepted warehouse.
+  \end{itemize}
+\end{warnbox}
+
+The Stock Ledger shows the two warehouses: accepted pencils go to
+\texttt{Stores}, rejected ones to the rejected warehouse.
+\shot{pr3-sle}
+
+\begin{notebox}
+  In the accounting ledger the rejected pencils are still valued as stock ---
+  they are simply kept in a different warehouse. Writing them off, or returning
+  them to the supplier, is done with separate documents (see the Stock chapter).
+\end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Exercises}
+
+\begin{enumerate}
+  \item Run the full cycle again with a new supplier and two different items.
+  \item Pay a supplier in two instalments: create two Payment Entries from the
+        same Purchase Invoice. What does the invoice status show after the first one?
+  \item After each document, open the Chart of Accounts and predict the
+        balances before you look.
+\end{enumerate}
+
+\end{document}

@@ -1,0 +1,15 @@
+\contentsline {section}{\numberline {1}The Purchase Cycle}{3}{section.1}%
+\contentsline {section}{\numberline {2}Create a Supplier}{3}{section.2}%
+\contentsline {section}{\numberline {3}Create a Purchase Order}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Send the order to the supplier}{11}{subsection.3.1}%
+\contentsline {section}{\numberline {4}Record the Supplier's Bill (Purchase Invoice)}{14}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Attach the original document}{16}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}What happened in the ledger?}{18}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Pay the Supplier (Payment Entry)}{18}{section.5}%
+\contentsline {section}{\numberline {6}Receive the Goods (Purchase Receipt)}{21}{section.6}%
+\contentsline {subsection}{\numberline {6.1}The whole picture}{24}{subsection.6.1}%
+\contentsline {section}{\numberline {7}When Things Don't Go Perfectly}{26}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Create the supplier from the order}{26}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Partial receipt}{26}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Rejected goods}{27}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Exercises}{30}{section.8}%

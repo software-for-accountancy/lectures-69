@@ -1,0 +1,1058 @@
+[snorts]
+Okay. So, next up, uh let's uh uh let's
+get our hand dirty on ERP next. And you
+know, specifically, I think we're going
+to start with the accounting module.
+Okay. So, you know, I guess the for the
+first thing we're going to kind of
+setting up the system a little bit and
+get to know, you know, how do we
+navigate among uh different places.
+Okay. Uh you should be greeted with uh a
+page that looks like this,
+right? If not, let me know. Something
+like this, right? Can I can I just see
+your screen real quick? Let's make sure.
+Okay, something like that. All right, so
+yeah, ERP next, right? Uh first of all,
+there's a lot of things to click and
+that usually the first sign of uh kind
+of things that throw people off like too
+many things to click like where do I go,
+right? Uh again you you will have the uh
+the tab your left tab will be a module.
+Okay. So maybe first you can kind of see
+there are different module that we
+talked about right accounting of course
+right uh buying and selling is like
+purchase and sell right uh stock is for
+inventories right asset it's uh asset
+management things right manufacturing is
+a big thing for for me industrial
+engineer okay quality project support
+CRM something like that. You kind of you
+can click around to see, you know, what
+uh what what items uh they offer in
+here. And we we'll go through some of
+them. Probably not all. Takes a lot of
+uh takes a long time to to click through
+all of them, right? Okay. Uh but the
+first thing I want you to do is actually
+customize your system a little bit
+because right now, if you were to lock
+out, you should see something like this,
+right? It looks boring, right? This one
+look
+okay. Let me uh let me just pause my
+video for a second.
+Okay. So, the first thing we'll do is
+this thing looks too boring and
+non-personalized and it could happen
+that your friend can access your site
+and we don't want that to happen. So,
+let's fix that. Okay. So, first you have
+to log in again. Sorry. [laughter]
+Lock in again, please.
+Okay. 1 2 3 4 me. Okay. Uh, by the way,
+what I'm using I'm running on my local
+machine. Uh, that's all. But for you,
+it's running on the cloud. Okay. So,
+let's uh let's fix the password first.
+Okay. We're we're going to go to ERP
+next and then there should be something
+called Frappe framework.
+Okay. Like like I was telling you,
+right, this ERP next is actually built
+on the framework to build another
+software called Frappe. So, this is
+where we're going. So this is kind of
+like the baseline of the uh
+administrations. Okay, we're going to go
+to users right here. User.
+Click user and then we're going to go to
+user. So user FP framework user and
+user. Okay.
+Okay. You should see uh administrators.
+So I I'm actually seeing more because
+I'm an super admin, but you should see
+administrators. Okay. So let's click
+into it.
+Okay. And there should be a tab called
+settings. Settings.
+Okay. I should make it bigger. Okay.
+Settings. And scroll down until you see
+password. I miss it. Change password.
+Okay. So, just type things in here and
+then just click uh saved. There's a
+saved button here. And then save right
+here.
+Now your site is secure.
+Site is secure
+but not against power outage. That's my
+ultimate enemy.
+All right. So, let's test if your system
+works. Uh if your new password works or
+not. You don't have to log out. Okay.
+What you can do, you can create uh open
+another incognito tab. Usually, if you
+use Chrome, you can uh open this thing
+here. So, this one will act as a new
+user and you can test if uh your new
+login works or not. You don't you don't
+have to log out here, you know. That's
+another trick you can do. Okay. So, I'm
+going to click add new incognito. So,
+this one is like new user like
+completely new, right? And I go to my uh
+URL. So, type into your address bar
+local host. For me, it it's something
+different from you. Okay.
+And you can, you know, see if you can uh
+sign in with a new password. Okay. just
+to check because I I have uh over I have
+the the the super password that can
+overwrite everything. So if you happen
+to forgot it, forget it. I can override
+the password for you.
+Well, I suppose this is easy for you,
+right? The same for every system. It's
+like this, right?
+All right. So, uh do do stop me if I go
+too fast because uh we only have six
+people. So, we should be able to uh I
+should be able to accommodate your
+needs.
+All right. So, next up, let's uh uh
+personalize the system. I'm going to go
+to
+website
+and I'm going to go to website settings.
+website and website setting here.
+Okay. So, what I'm seeing here is like
+this. Okay. I want to change uh what
+what's uh written on the login page. So
+this name frappe is going to be the name
+that shows on your login page. So maybe
+you just change to something that um you
+can recognize. Maybe I can say like nit
+runs ERP or something like that,
+right? So So next time you you uh go to
+your site and you know the login page,
+it should say something that you
+recognize. That's kind of a good way for
+uh like if other people just
+accidentally drop by, then they know
+that that's not their system, right?
+Okay. And we go through this by website
+and website settings, right? And you can
+hit save. And you can test by going to
+the incognito tab. So close the the uh
+existing tab, incognito tab, open the
+new incognito tab, and then see if your
+login uh screen changes.
+And if you want, you can even attach a
+logo just to make things even spice
+things up.
+You can do that later. Yeah.
+Okay. So, for example, I save, right?
+And then I just go to incognito tab and
+then visit my sites again. Then you
+should see it runs ERP, right? Instead
+of just like default frappe.
+Okay, that's it. Bye.
+That's the end. Bye.
+It's too fast, man. Too soon. Too soon.
+Too soon.
+&gt;&gt; Uh the the part uh which part the change
+password or the change uh the login?
+&gt;&gt; I saved it. I saved it. After that,
+&gt;&gt; I try logging logging in again.
+&gt;&gt; Uh, okay. So, you can uh can you turn on
+the incognito tab? Do they have it in
+age? I do. I think they have it. Can you
+press the Okay, let let me let me pause
+the recording first. I don't want to
+take over too long.
+Okay. Uh, if you if you want to create a
+new like a new login, then you can you
+certainly can. Okay. Uh right here you
+can go to users and then user and then
+you can add new user basically right so
+let's say I'm I'm going to add new email
+like my
+email.acample.com example.com right like
+that right and then uh first right but
+uh the the thing about the the account
+is that there is a permission right so
+you want this user to become
+administrators so you have to create the
+account and then add in the permission
+later so let me show you how to do it
+you don't have to do it with me okay but
+just to show you that is kind of
+standard way to do it right so so I
+create a new user and I got the first
+guy right here right and then I can go
+to row and permission and I want to give
+him everything like this is the part
+where uh so because ERP is very uh
+designed for like multi-users and each
+user will can have different permissions
+so these are the permission for the user
+like so you want to give this guy
+everything so that once you log in as
+this person you can you can use
+everything in the system so that that's
+the downside like it kind of it's a
+little bit more complicated but not too
+complicated right just add give him all
+uh permission right like this and now
+you can and now you can log in as a new
+user
+&gt;&gt; which is kind of cool that's how you
+limit
+&gt;&gt; yeah yeah yeah exactly exactly and this
+is and there are ways to limit even
+finer grain than this this one is very
+coarse like just the module but there is
+a way to limit like diff like different
+document like you don't want this guy to
+see this one only something like that so
+there are more than this actually oh
+right I just saved it and then
+and you have to go and change a password
+for this this person. So usually the way
+that this system is designed is you have
+to uh connect to the email service and
+it's going to email that uh email that
+user and there's a one time password
+link all all kind of standard
+authentication thing is built in here
+already but uh but if you don't mind
+just use uh the thing that I gave you
+always work
+okay all right
+so next we are going back to ERP next
+right everybody already on page with me,
+right? All right. So, let's uh let's
+see. This is uh this is my company,
+right? So, where is my uh my company in
+here, right? So, you can uh you can
+search for the company. I think it's in
+accounting, right? I I I believe
+sometime I don't remember everything. I
+think it's in the accounting tab. And
+there should be a company right here.
+So, accounting company. So, so check out
+our company first. Shall we?
+Okay, if you click in here then uh right
+now you should have one company. So uh
+as a default when you uh set up this
+system you have to have one company
+first but it doesn't limit you to uh
+more than one just one company. So uh
+let let's click into it to see what uh
+what information do we have in our
+company. Okay. Right. So our first
+company so my so I I guess I name my
+company software for accountancy for
+you. It will be like PM something.
+Right. And you can see that there are
+different things that are kind of uh you
+know default to the company like tax ID
+domain and things like that. And again
+you can have settings that are specific
+to this company. For example like buying
+payroll accounts and things like that.
+And even holiday if you ever get into
+the HR module the holiday will be big
+because leave attendance uh all kind of
+things depends on whether it is holidays
+or not. So you can do default holiday.
+Okay. Uh but there's nothing preventing
+you from uh creating a new company. For
+example, if I go back just hit back one
+time, right? I can create a new company
+and it's very common like even for like
+enterprises to have like multiple
+smaller company that do different things
+like they might have a special company
+for manufacturing the other one for
+selling different type of products. So
+it's very common and the way that it's
+handled different multi company is that
+every company will have the separate
+balance sheet and ledgers. So it's uh
+it's very easy to do uh you just
+everything separated so it's very clear
+uh which one we are dealing with. Okay.
+So no problem multi company supported.
+Okay. But let's just do one company for
+now shall we? Okay. And the other thing
+I was told as the accountant you should
+look at the fiscal year. I was told that
+is very important right when you do the
+transaction very important to lock the
+fiscal year. So let's check our fiscal
+year first. Okay,
+it should be in here too. Fiscal year.
+Okay, so let's check out what uh what
+the setting right now is. Okay, so right
+now you should have the same fiscal year
+as me, 2025. But then if you uh take a
+look in here, you can see that the
+starting date is from October to uh
+September. And this is the fiscal year
+for Thailand. Usually in Thailand, the
+fiscal year does not start on January
+the 1st. What about you? What about your
+country?
+&gt;&gt; January. Okay. What about Myanmar?
+January. Okay. So, Thailand is a is
+weird. All right. We start from October.
+So, cannot help. So, that's that that's
+that's the thing. So, usually if you uh
+if you if you do transaction and then it
+passes the fiscal year, then you cannot
+do you cannot lock new transaction onto
+your ledgers. you have to come here and
+add the new year which is quite common I
+I believe in in accountants. Okay.
+Okay. The next thing is that once you uh
+I guess have the company right you need
+the uh the accounts right and that's
+where the uh the setup the big setup I
+guess for the new company is to set up
+the accounts for out type of the
+transactions and you can inspect the
+account uh in the exchange of account.
+So that's going to be accounting and
+then charge of account. So this is
+probably the uh the first thing I guess
+to look at when you are setting up ERP
+system, right? So let's check it out.
+All right. So uh as you can see that um
+there are different types of accounts,
+right? And actually you can uh you can
+expand it right to see that there's a
+lot more. Okay. And uh just just to just
+to make sure you you've learned about
+you know all types of you know like
+equity, income, expense and things like
+that already, right? Double accounting.
+You're good. Okay. You're probably
+better than me. Okay. [laughter]
+Okay. Maybe you can let me know if I
+make some mistakes, right? Because I
+look at it from like I learn all of this
+because I want to understand it, but I
+don't learn it from the theory point. I
+learned it from using this software
+actually. So, okay. So uh as you as you
+might notice there are five types of
+accounts right there are um assets
+liability, equity, income and expenses
+right and you can expand them. If you
+get too lazy you can expand all just to
+see how many are they are. I was told
+that this is actually not enough for the
+real company. I was told that there
+should be more. So uh you can you can
+take my word for it or you can find it
+out. I'm not sure. Maybe you can confirm
+that like for real company there's like
+a thousand accounts when they have to
+set it up at the first time. I'm not
+sure. Okay. But this seems like a whole
+lot to me already. Okay.
+All right. So, uh if we want to do any
+so so in this account there are separate
+ledger for it and you can kind of see uh
+once in a while, right? So let's uh
+let's uh go through the process of
+setting up a company and maybe we'll uh
+we'll go through some of the uh sales
+and buying and things like that using
+just the accounting module. Okay. So
+what are we doing today? So at first you
+know I I prepared some of the uh uh
+information about the uh accounting
+stuff like this but since you already
+know it so let me know if you need me to
+go through this but I'm sure you should
+be able to do some of this. Okay, I will
+pass just to make sure that um I don't
+waste your time. Okay, but let's do it.
+Okay, so I have uh uh a very basic
+example. So let's see you are investing,
+right? You're opening company and I I
+assuming you have to have some investor.
+So let's say John and Mary wants to
+invest in your company, right? Uh very
+cheap 2,000 and 3,000 B. Okay. So how do
+we do it in the accounting in ERP next?
+Okay. So first we have to look at the
+account right. So I guess if you are
+investing right that will be go to
+equity right and then if they I guess
+they investing cash then the cash will
+go to assets. So you have you kind of
+have to know you know where you're going
+to put things in different side of your
+account right and the way to do that the
+way to create the the transaction in
+accounting is to go to journal entry.
+So, that is the main thing for
+accounting. So, I'm going to go back
+here to accounting and I'm going to go
+to uh journal entry
+right here. This guy right here. Okay.
+So, accounting
+and journal entry. There you go.
+Okay. So, let's check it out.
+Okay. Uh so, right now it's empty
+because you don't have anything here.
+Okay. So, let's uh let's create
+something. journal entry. Okay.
+So, you you you're going to be familiar
+with a look like this, right? Because it
+looks the same everywhere, but take take
+a note what you are actually filling in,
+right? You are filling in journal entry.
+So, just just be mindful of where what
+you actually typing in. Okay. So, right
+now, uh you know the the type is journal
+entry. That's correct, right? And then
+uh I was told that this one can be very
+specific depending on different type of
+documents. Uh but we'll just keep things
+like this for now. But you can certainly
+add more uh ways of naming your document
+and numbering it. Okay. I was told that
+it's very specific and if you mess it
+up, it's very uh it's quite messy. Okay.
+All right. So the posting date, yeah,
+you want to if you want to change the
+posting date, that's also uh another
+option. Okay. Uh and and the uh the
+actual transaction is going to go in
+here. Okay. So first we have to choose
+the account. So if somebody wants to
+invest then you have to choose the
+account that lies on the equity uh part
+right. So maybe I'll just open another
+tab for you to look at. You don't have
+to do that. You don't have to do this.
+I'll just show you. So I'll just uh go
+to another tab and then just look
+through the um charge of account. So
+charge of account. Okay. I'll just go
+here first and go here. Okay.
+Okay. If I go here and then I look
+through the uh equity then there are a
+couple things that I can use right uh
+you can choose anything the system will
+not you know prevent you from putting
+thing in any of this although it has to
+make sense from your standpoint so feel
+free to choose any of this name for
+example let me I don't know like for me
+I I it doesn't matter to me right but
+probably going to matter to you if I was
+to choose like capital stock okay
+then the system will allow me to do it
+So I will come here and I'll just say
+capital.
+See right here. So you just have to know
+the name. Okay. And then you can just
+search in it. Okay. But uh feel free to
+choose other ones too, right? It's up to
+you. Uh whatever makes sense to you in
+terms of the account the accounting.
+Okay. Equity part. Okay. So I'm going to
+I'm going to say capital stock, right?
+Okay. Something like that. Okay. And
+then uh somebody investing. So that
+means that um I have to put in the
+credit part, right? So maybe uh 3,000
+uh have to number. Okay.
+Like that. And then uh the other ones
+you have to do the double accounting. So
+you have to add another row. And as you
+can see that it automatically balances
+the uh the credit and debit because it
+knows that that has to be the case. So
+where is the other one go?
+Uh let's say they invest the uh cash
+just give you some cash, right? It
+should go to your assets. Okay. So let's
+check out the assets to see if we have
+something already made for for us. Okay.
+So I'm going to go back to assets. Okay,
+in the assets there are current fixed
+investment uh and then so I think
+current asset and there's a one in catch
+in hand and it's called catch. So as you
+can see that you can you can be as
+detailed as you want like you can you
+can have many many folders that you know
+organ you can be you know as organized
+as you want. Okay and I was told that
+this part gets really crazy for like
+real company. So yeah. All right. Right.
+So, I'm going to go for cash because
+somebody's handing me cash, right? So,
+I'm going to do that.
+Right. So, I'm going to say cash again.
+You just have to search for it. That's
+all. Okay.
+That's it. All right. So, I'm going to
+hit saved.
+And uh so first thing is that once you
+hit save uh the document will go to the
+draft states. Okay. Right here. So when
+it's draft it means that it has not
+affect the ledger yet. It's just the
+temporary documents. Okay. So somebody
+needs to come in here and confirm it. So
+the action or confirm that it's called
+submitting. Okay. So if you hit submit
+again that will start to affect your
+company's ledger. Okay. So let's do just
+that. Like it even is going to ask me if
+I want to do it like it asked me so many
+times. So I suppose it's important
+right. So hit yes. Okay. And then yeah,
+this will be a sound like that. Okay. So
+once it's submitted actually cannot be
+deleted. Okay. It can only be cancelled.
+Okay. So so that's the part like uh
+maybe you can organize your business in
+a way that somebody key in your
+information like and then uh there's
+already maybe you as the business owner
+confirm it. Okay. And this system has a
+very very um like it actually locks
+everything. If you scroll down
+at to the bottom there will be activity
+and if you have many many uh like many
+accounts you're going to it's going to
+tells you who create this who edit this
+and then who submit this. So that
+information may be useful later on like
+and that's kind of the visibility that
+this uh software offer you. Mind you,
+this one is very common though, right?
+In all all kinds of ERP, they should
+have this type of uh of activity logs.
+It's it's common, but it's nice to have,
+right? And you can even comments in here
+like too if you want to comment in here
+like who made this one or something like
+that, then you can do that too. You can
+try you can try comment something in
+here too. It's kind of fun. Okay. And
+you can like it. I don't know why you
+would like this one, but you can like
+this too,
+right? So, so what happened once we uh
+we do all of this, right? So our uh our
+balance in you know these accounts
+should change right. So let me just go
+back or maybe you can go back and this
+is another way to introduce you to how
+we navigate through this software
+because if you always going to do this I
+want to go back to charge of account. I
+always go back to account and then go
+here. It's too it's too slow right? If
+you already know that you want to go
+back to charge of account you can just
+type into the search bar. This search
+bar on top is very powerful. I can type
+anything in here. Uh charge of account
+and it's gonna open all of this. Like
+you can search for documents, for menu,
+for all kind of things. It's actually
+quite uh quite expensive. Okay. So, so
+later on I'm going to start doing
+something like this. So, if I know the
+name of what I want, I just type it in
+here and just jump into that that place
+right away. It's much quicker. Okay. So
+I'm going to go back to my chart of
+account and right away you can see that
+I have something non zero
+right
+okay so you have something you you have
+some transaction in your system okay and
+if you want to uh you know d uh uh uh
+dive down uh uh drill down into this
+then you certainly can right you can
+kind of go in here and oh okay it's in
+here okay so this is kind of like a
+summary right but I mean for you you
+might want to see like the actual
+transaction is called the general
+ledger. Okay, so let's check that one
+out. Okay, so now I'm going to go back
+to the to the top first because I want
+to show you where it is. But later on
+I'm going to jump here. Okay, so general
+ledgers is this guy right here.
+As you might have seen, you know, from
+Excel like Excel is like a lot of
+transaction. Yeah, this thing is similar
+to Excel.
+Okay, general ledger.
+Okay. So right now it's uh it might not
+look uh I guess it's yeah so that's
+something that you already put in right.
+So there are two things happening
+because uh it's always double
+accounting. So there are always two
+things for I guess for transaction.
+Okay. And you can see that there are the
+debit side and the credit sites. And you
+can see that you've in all of the
+transaction entries there's always going
+to be the documents that associating
+with that. Okay. If I were to go to my
+right, you're gonna see that there are
+something called vouchure, right? So,
+voucher type is the whatever type of
+document that is, right? And that's
+going to be this link right here that
+that you can kind of click through to go
+back to whatever that transactions
+coming from. Okay? So, you can kind of
+jump around, right? Once you see the
+transaction, you can always kind of see
+the detail of that in this particular
+document. If you click at this one, then
+you just jump back to that journal entry
+that you just input, you know, a second
+ago. So that's that's actually nice and
+you're going to see that it's quite
+useful when you want to find things and
+jump around. It's actually uh quite fast
+uh if if you use them a lot. You know,
+they designed it quite well. Okay.
+Right. So for example, I can click here,
+right? And then oh, this is where I
+input, you know, who did this? Oh, this
+guy. Oh, I just did it myself. Wow.
+Okay. Something like that. Okay. Right.
+Okay. So, so why don't we uh invest some
+more in your uh company, right? But
+right now, I think I want to you can try
+uh creating more accounts, right?
+Because maybe you want more. Okay. So,
+shall we invest some more? But then we
+need the new account for it. Okay. So,
+I'm going to go back to my charge of
+account. Okay.
+Okay. But but for now, I don't think I
+want uh the one in here, right? I want
+to create a new uh account that's
+specific for this particular investor.
+So maybe I can uh pay them later or
+something, right? So I can come here and
+I can add child. So this one will create
+the new uh account for uh for this
+particular uh folder. Okay, I'm adding
+child, right? And uh you can add the
+name anything you want. So I must add
+like John. So maybe I just create a new
+account for John. So maybe he invest and
+I want to make sure that I uh compensate
+him later once I got profits. Okay. So
+John okay uh the account number doesn't
+really matter if it's like real bank
+account then yeah you can uh put
+something in here. Okay but what's
+important is actually right here account
+type. Okay as you can see that um if if
+you want account to behave correctly
+then we should put it at the right uh
+category. So this one is called equity
+because it's equity, right? So uh so
+we're gonna I'm gonna put equities in
+here. Okay. And what happened if uh is
+that if you put the wrong type of
+account then it might not showed up
+where you want it to be when you search
+for it. Sometimes it will be uh like
+this particular field only valid for
+account that is equity. So if you put it
+at the wrong type sometime it might not
+showed up uh later on. That's all right.
+Uh that's all. So I'm going to put
+equity
+and uh there are you know currency and
+things like so just leave it like that
+and then I'm just going to create new
+see and right away I have a new uh
+equity account for John. So maybe John
+want to invest in my company uh more
+okay and maybe you can uh create another
+journal entry to uh put some I guess
+take some money from John putting back
+into your cash shall we? So John
+invested more. So right now I have three
+3,000 B, right? This is in Thai
+currency. Then maybe you can help me uh
+in your system. Okay. Create more
+journal entry for for John or whoever
+you uh you want in your in your system.
+You wantever
+trapped in us.
+Okay. So where what where you want to go
+is called journal entries. Okay. If uh
+if uh anyone want to try, you can just
+type journal entries in here and there
+you go. It's a journal entry list. You
+just add new one in there.
+So what you are
+Okay, I I think you uh probably some of
+you has already done this. So, let me
+let me do this too. Okay, so I go to
+journal entry list. Okay, and you know
+there's one already here and I want to
+create a new one. Okay, so yeah, so
+let's do that. Uh I can type John in
+here. It will come up. So it's pretty
+cool, right? And then uh I can do
+credit. So maybe John invest in 2,000 B
+more it's very small right and then uh
+this one you can go anywhere in your
+assets right it the system will not
+check that for you you have to check it
+for yourself you know whether it makes
+sense or not right so to catch
+yeah and that's it okay I can save and
+then submit okay
+another another uh uh quick navigation
+that you can do is Actually, you can do
+view right here.
+Okay. And you can do ledger. So, if you
+do view ledger, it it's going to jump
+into a general ledger to same place.
+Okay? But this one uh more specific,
+right? If I click view and ledger,
+you're going to see that right now it's
+showing my particular transaction in the
+general ledger. But keep in mind that
+what you're seeing right now is
+particular to this this uh document
+right here. Okay. So that's why you only
+see two entries, right? You can see that
+for general ledger there are many uh
+filter type like you can filter by a lot
+of things like dates and account type,
+right? But you can also filter by the
+documents. So keep in mind that if you
+open general ledger and you don't see
+anything much, it's probably going to be
+because you already put some filtering
+on the top. So for for this example, see
+I have this particular uh document
+number on it. So it only I only see two
+rows, right? But see this, if I were to
+delete this, I can also delete this.
+Oops, sorry. Now I'm seeing more, right?
+because uh it's actually pulling uh all
+the information in my system. Okay. So
+uh I I suppose you want to see you know
+what will be keeping track of the
+general ledger. So uh it's good to be
+able to filter things so that it's not
+too overwhelming.
+Okay. So right now if I you know delete
+the voucher number which is like that
+particular document then I see four rows
+which you know the two transaction that
+I made. Okay.
+Uh okay. And uh you know the nice thing
+about this system is that you know you
+can certainly export this. If you want
+Excel, you can have Excel. So I can go
+to this dots right here and I can export
+and then Excel. So you know if you have
+a a need to do you know like phat table
+whatever you want from uh from the
+previous class then you do you do have
+that option. Just download the Excel and
+just do whatever you want with the with
+the with the data. Okay.
+And this is actually uh valid through
+all the reports you're going to see in
+this system like you can export
+everything in Excel. Okay. So your Excel
+skill might come in handy. Okay.
+All right. Um so another thing that you
+might be interested is uh I usually do
+balance sheet. I don't know what you
+would usually look at but once we start
+to have some assets or a liability then
+balance sheet might be another financial
+statement uh that you want to look at.
+Uh so actually if you uh click right
+here and you're going to see that there
+are you know payable receivable uh
+certainly we'll go through that some of
+them but financial reports is one of uh
+I guess for you should be familiar right
+uh you can you can click through all of
+this right but on and once we have a lot
+more transaction it will start to make
+more sense but right now just check out
+the uh balance sheets okay see what
+happened
+okay now is quite big. Okay.
+Okay. So, right now uh sometimes the
+balance sheet might not be the most
+updated because it's catching the
+results. So, if it's not uh if you think
+that it's not displaying the right
+result, you can just refresh it once.
+Okay. There's a button for refresh right
+here. Sometime it might get you know uh
+the old data or something. You can just
+refresh it if you if you want to make
+sure. Okay. But right now, yeah, I don't
+have anything except for the somebody
+invest in my system. So uh in my company
+so yeah my asset is like this right but
+then we're going to start doing
+something else and maybe your uh
+business will change in terms of your
+health right
+okay so let's do something right so
+maybe we'll uh have some expense okay
+that's another thing we can do let's
+check out the uh account charge of
+account one more time to see what should
+we put the expense on okay so I'm going
+to go back to charge of account.
+Okay. Of account,
+okay. And let's check out expenses.
+Okay. There are indirect expense and
+direct expense. So, uh so for ERP, it
+usually aim at company that can do
+manufacturing. So, uh direct expense
+would be like the cost of your raw
+material or yeah, something like that.
+cost of uh the your product cost that's
+will be direct expense but then indirect
+expense will be other things like office
+rent you know the uh employee salary and
+things like that so I'm going to look at
+my indirect expenses and you know check
+it out to see you know how many uh it uh
+the entries that they have and you can
+certainly add more if you want like you
+can even add it right now add child okay
+so let's do some uh expense in our uh
+lock some expense in our system. Shall
+we? Again, we go to our good old journal
+entries.
+I typed the wrong things.
+What?
+You
+okay, right here? [snorts] Okay. And I'm
+going to add journal entries.
+And here I want to What should I do? I
+want the uh rent
+fifth. Uh so again if you type just type
+in rent that should already be uh the
+account for you. Uh but then if you want
+to create new new ones you certainly can
+right. So this one office rent. Okay.
+So uh for an expense uh we should uh
+this is something I'm not used to but as
+I remember it goes for
+which part?
+&gt;&gt; Debit. Debit. Okay. Debit. Right. Debit.
+500. Okay. And then another row should
+be maybe I'll pay by cash then uh it's
+cash, right? Credit something like that.
+Okay. You get the idea.
+Okay. Very nice. Okay.
+And uh maybe I'll just add one more
+thing. is paying salary to my employee.
+the salary. Okay.
+And then so sometimes if you uh if you
+want to uh I guess you can also create
+new from here like sometimes you want to
+create multiple documents you don't want
+you don't have to go back to the uh like
+the the top page to the list wheel you
+can also new journal entry from here. So
+like with like in the current document
+you can also create the new one from
+here which is kind of like save you
+extra click too. Okay. So I'm going to
+create new journal entry and this one uh
+let's do salary. Okay.
+Okay. So I'm going to say salary. Okay.
+You already did. Good job. Okay. Uh just
+do like 200 200 bats. Okay. So, debit
+and then we'll just do uh catch.
+Okay, there you go. All right. So, since
+we already have expense, then we should
+have some loss in our system. So, let's
+check that out to see if it works. Okay.
+Uh I'm going to go back to my balance
+sheet.
+So, you see if I remember the name, I
+can just type it in balance sheets,
+right?
+And right now it's not updating right.
+Uh so if it's not updating you can click
+uh the refresh button. It should uh
+refresh the new data. Okay. Then you
+should see some lost in your system.
+There you go. See I have 700 but lost.
+Okay. So so remember just keep in mind
+that uh do refresh the the the report
+from point time to time. Okay. Okay. Uh
+what else can we can we do? Uh well
+maybe we can have some income, right?
+Just make sure we kind of cover
+everything, right? Income. Okay. So
+let's say right now we don't have any
+like goods and uh like a raw uh like a
+product we going to sell. So maybe we do
+some service. Okay. So let's do just
+simple income. Okay. Then we can go back
+to our journal entry again. Journal
+entry.
+Okay. And then we can go to another
+journal entries. Okay. And then we can
+look for uh income. So uh again I should
+show you the account uh the chart of
+accounts. Right.
+Okay. Uh another point is that sometimes
+if you revisit the website sometime you
+might hit this page. Okay. This is kind
+of like a default website. Uh you can
+click apps in here and then go back to
+ERP next this way. So if you ever
+encounter something that looks like this
+in the future then just please be aware
+that you can kind of click here click go
+back to ERP next. Okay. Uh I want to go
+back to charge of accounts and then I'm
+going to go to income. Again there are
+direct and indirect income. I believe
+that my uh yeah service there's some
+service in here. So I can maybe I can
+put it in here.
+Okay. So service
+Okay. So, let's say I have a service and
+I have income 2,000 B, right? Where
+should I where should I place it at
+credit, right? This is something that
+throw me off at the beginning, right? I
+always thought that income should be
+debit, but yeah, I learned that. Okay.
+So, 2,000 B. Okay. And then maybe that
+can go to my catch something like that.
+Okay. So, I think I should have some uh
+some profit now, right? Balance sheet.
+And then see again, it's not updating.
+No worry. Okay. I'm just going to
+refresh it and then I got the profits.
+Okay. So, uh you know if you want to do
+more then you can certainly put in the
+liability. For example, you owe
+government some tax or you need to uh I
+guess uh buy things from your suppliers
+then you start to get liability in your
+system. Okay, something like that. So,
+as you can see that journal entry is a
+very flexible documents that you can do
+anything in here. Although it's kind of
+not the way that this software is
+designed for. So it's it's it's there
+for you to put something kind of
+customized custom for you. But in most
+of the action in the ERP system, you're
+not going you're not going to be dealing
+with journal entry uh directly. you're
+gonna be dealing with with the uh other
+type of document that relates to your
+business flow but behind the scene it
+will create something similar to journal
+entry like a jour uh the transaction in
+your ledger similar to what the journal
+entry does. Okay. So uh it's there but I
+mean I guess throughout my my uh I guess
+my experience with ERP like I never
+touch journal entry directly. I usually
+do it through I it it's kind of happen
+indirectly through other types of
+documents. Okay. So that I think that's
+what I'm going to show you like once we
+do this steps what what does this step
+actually affects the uh the general
+ledger. So similar to how you would do
+this but in a more I guess more um
+automated way. Okay. All right. So just
+to wrap up uh things in here maybe we
+can explore some uh financial statements
+that maybe you all uh look at it for
+many for uh very often right so I go
+back to my financial statement I assume
+that um as the accountant you would
+probably going to be using this things a
+lot in my experience I don't do that
+because I'm not accountant right but I I
+was told that yeah this things are
+important right trial balance
+Right. But right now if you click into
+it then it's not going to see anything
+much because you don't have much
+transaction. So maybe we'll uh we'll
+hold on to it uh until we you know start
+to do some purchase and and sell then
+you start to have like liability uh
+income expense and things like that then
+then this thing will probably it's going
+to make more sense right but yeah trial
+balance right and uh uh profit and loss
+statement right something like that
+where this is uh yeah what and then uh I
+guess cash flow something like that
+right and I think something that I
+recall from uh from the first time I was
+here with the other instructor. I think
+you have something like a uh age thing
+with the like uh I don't know like your
+debt that has different ages and things
+like that. then you can go through these
+two thing payable and receivable right
+so if you want to check you know who
+hasn't uh I guess uh which sale invoice
+hasn't been taken care of there are uh
+reports that is something like this like
+account receivables
+that you can do so we we'll go through
+that later uh once we start to have more
+you know sales order sale invoice
+purchase invoice but yeah something like
+this age right this is listed by the uh
+the age of your invoice Okay. The one
+the one that you did with the patt
+table, but yeah, this already in here.
+So yeah, so it's kind of automated for
+you uh you know in in the standard stuff
+already, right? Even if you go to like
+payable, then you can see that there are
+account payable that has similar feature
+with the with the H in there. Okay.
+Okay. Very good. All right. Okay. So
+let's take uh 10 minute breaks and uh
+we'll just kind of finish thinging up in
+the uh toward the end of the class.

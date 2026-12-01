@@ -1,0 +1,1829 @@
+Okay, for the uh the remaining of this
+class, we'll be uh diving into inventory
+and manufacturing modules. Okay, so um I
+have a very very short presentation for
+you because usually just hands-on
+things. Okay, but uh just kind of a
+guideline for me basically not for you.
+Okay.
+All right. So, uh if you go Oh, okay. I
+need to log in.
+Oh, one thing I want to mention real
+quick because I think this this is more
+like a bug in the system. So last time I
+have problem with a point of sale and I
+figure out the way to get around it.
+Although this is probably a bug. So
+usually an open source system like this
+they're generally a bug because the
+system is so complicated. Sometime they
+change one thing and then it kind of
+affects the other thing and but then
+usually people finds it and reports it
+and then it get fixed uh at some point.
+So uh right now this system it's not the
+most updated version. So if I were to
+update it uh it this bug might be gone
+away or not. I'm not sure. But right now
+I don't want to update anything because
+actually they just change the entire
+layout of the of the site. If I were to
+update it then it will look different
+and then you guys will get disorienting.
+So I I'll just keep it like this. But I
+I'll let you know uh I was just going to
+show you uh the problem and then how I
+get around it.
+Okay. So what happened is like last time
+I was trying to do a point of sale. So
+usually when you do point of sale I do I
+go to selling right and I create
+something called the opening entry. So
+think about you know in the morning you
+open the cashier with some change right
+that's the opening and then at the end
+of the day you close the sessions. Okay.
+So so right now let's say I want to open
+the new sessions right. So I just click
+on it right. Uh you don't have to do it
+after me. just I just want to record
+this so that you're aware of this
+particular back right. So uh I add the
+opening entry. So usually if things go
+well then I usually get this which is
+start date right and then usually it'll
+just fill in this particular user that
+needs to be the cashier right so that's
+something that I expect automatically
+right and if that's the case then
+nothing's uh there there's no problem
+like I can create the profile so this
+profile is basically saying you know
+what what type of products do I want and
+then what type of you know what accounts
+do I do do I associating with the write
+off uh money and things like that. Okay.
+So I just create the cashier uh so
+profile and then I saved right and I
+submit. So no problem at all. Right. And
+then I can go ahead to perform my my
+actual sale by going into POSOS and
+there's going to be a new menu that that
+I mentioned that there's no link on the
+on the navigation because I don't know
+why this one is specifically from there.
+But I can I can use it. No problem.
+Okay. And let me show you that if I were
+to perform the point of sale, right? I
+choose customer and then I uh just pick
+one products. Okay. Like that. And then
+I check out. Okay. No, nothing no
+problem here, right? And then I just do
+uh complete order. So this guy I collect
+money from him. I you know give him the
+the stuff. Okay. And then when I'm done,
+so let's say I do this many many times
+throughout the sessions and I want to
+close the sessions, right? So I just do
+uh here and then just close POS. So
+close the cashier for today. Basically
+that's what I'm doing. Okay. So I close
+the cash here which uh there will be
+another summary where I can see you know
+what have I sold and then if I you know
+return the the same amount of change
+that I took at the beginning and things
+like that and if there's a discrepancies
+I will just do uh write off account.
+Okay so anyway I'm just going to submit
+right okay okay and this is where the
+little bug occurs. So if I were to open
+another uh opening entries, right? I go
+to selling and then I go to uh POSOS
+opening entry. So same same process like
+last time like like what I just did,
+right? But here's the thing. If I were
+to add right now, actually it doesn't do
+this. Okay, which is fine. I mean this I
+can always uh input it in. But the
+problem that I have is that this this
+particular field is not filled in
+automatically. And if I you know like
+last time I was trying to okay so I want
+to input my account because I'm going to
+do it right and it doesn't show up and
+that's the problem. Okay. So this
+problem is uh it's I you know I I
+speculate that it has to be something
+through the filtering system right here.
+So this one for for some reason if I
+were to do it again the filter get
+modified or deleted or something and it
+just happened that I cannot search for
+my account which is quite quite strange
+right I want to do it like it doesn't
+let me right and here here's a
+workaround which is quite uh I mean I
+guess understandable but very very
+random which is if I were to just uh go
+back here right to this page and I just
+refresh my entire site
+Now it works.
+Okay. So, so what I did it just refresh
+the page. So, so my speculation is that
+maybe during that closing of the POSOS
+something in the memory got changed. So,
+then when I open the POSOS entries
+again, then maybe that that change that
+got into the memory, it uh it kind of
+breaks uh the the the form. Okay. So but
+then if I were to the do the the full
+refresh so then that clear everything
+pull everything back from the database
+and then it works again. Okay. So this
+type of bugs is generally present and
+it's possible that this thing is present
+because if something breaks after a
+certain step then it's hard to catch
+bugs. So usually people test it a lot
+right and if there's a bug that is very
+glaring then usually it gets fixed right
+away. But something like this where if
+you have to do a lot of things and then
+this thing occur then that's is a more I
+guess obscure bugs and you know if I you
+know if I want to help the the community
+I should report this and I I I in the
+past I did report something like this
+and it get fixed too. So it's a
+community effort. So, so maybe if I go
+through this one a little a little more
+in detail and can describe how to
+reproduce the bug, I can submit it and
+then uh people will get uh get take a
+look at and then fix it. So, something
+like that. So, that that's uh um that's
+what it is. Okay. So, which is so so
+this doesn't happen to me uh previously.
+So, it must have you know get introduced
+by other changes in the system because
+this is so complicated that it can
+occur. Okay. So that's another thing
+where if you own a company like
+multi-billion dollar company, you want
+somebody to take care of it right away
+and that's the price that you pay for
+like really expensive software like they
+have to come and fix you right now. But
+for this nobody will help you, right?
+Because nobody you not you you don't pay
+anybody's money. And that's another
+thing to to be concerned, right? If you
+uh if it's if you're going to use this
+for real. Okay.
+All right. So uh let's go back to
+inventory right or stock maybe uh
+somebody call stock I call it inventory.
+Okay. So, we're going to uh take some
+take take a quick glance into the stock
+module. Okay. And you know already you
+have you know uh you have used it under
+the hood you know throughout your sales
+cycle and purchase cycle. You have
+already you know modified the stock
+transaction and you already use it. But
+we're going to take a look into how
+we're going to manage it uh maybe in a
+more uh I guess uh from from the stock
+uh stock manager point of view. Okay. So
+first uh stock like when I think of
+stock I think of it almost like an
+accounting. It looks the same to me in a
+way that in an in an accountant
+accounting you have account where you
+store some number right in the stock you
+have warehouse where you store some
+number but it's just a it's not the the
+transaction money right it's just a
+stuff that you have inside your
+warehouse items basically right and in
+the accounting you have account ledger
+that's that and that keep track of the
+transaction like how does the uh the
+things are changing your account. In the
+stock module, you have stock ledger
+where you have the entry that dictates
+how the number in the warehouse will
+change. So, it's almost like parallel
+things with uh to me between the stock
+and the accounting ledger. But the uh I
+think I might have mentioned this before
+because in the system where you have
+dedicated stock ledger and the
+accounting ledger, it gives you more
+flexibility in uh managing the stock and
+the accounting in a more uh flexible
+way. And this is something that is not
+present in the accounting software. In
+the accounting software, you will only
+have accounting ledger. You will not
+have stock ledger. And that sometimes
+can be problematic when you have a more
+uh I guess more complicated requirement
+in terms of your stock something like
+that right so this one's very very
+flexible but then also come with a lot
+of complexity okay so first where is
+your warehouse right like it's the same
+thing when you do when you set up the
+company you do charge of account when
+you set up your stock you do warehouse
+that's the first thing you should look
+at okay so I'm going to go to stock and
+I'm going to go to warehouse
+this guy right here.
+Okay.
+All right. So, let's check uh what kind
+of warehouse do we have in our system.
+Okay. And again, it looks like just like
+accounting because it's just a lots of
+uh things that are nested in a
+hierarchical structure, right? And right
+now we have uh four warehouse warehouses
+in our system. Okay. The one that you
+have been doing without knowing it is
+this guy right here store. Okay. So
+whenever you buy something and you
+receive your goods, it already get put
+into the store. Whenever you deliver
+something, it already get taken out from
+the store without you knowing it. It's a
+default. Okay. But then there are other
+ones that you can be you might be
+interested. For example, if you're doing
+manufacturing, when you transfer your
+raw materials for manufacturer, usually
+we put it in a warehouse called the work
+in progress. And people usually refer to
+this as WIP. This is quite a common
+terms in manufacturing uh context. Okay.
+And whenever you produce something from
+the from the factory, it doesn't go into
+store, it goes into finished good. So FG
+is another common term that people
+talked about when they in a factory.
+Okay. So uh work in progress and
+finished goods is something that uh
+relevant for the manufacturing module.
+Okay. And also if you were to I don't
+know want to keep track of things during
+the transit goods in transit would
+probably be the one uh to to think
+about. Okay. So for example you might be
+uh I don't know maybe if you think about
+this uh warehouse as your truck. If your
+trucks is actually moving and then it
+deliver things then maybe you can put
+things in good in transit or maybe it it
+actually depends on you. Okay. It
+doesn't it doesn't restrict you but it's
+just a place where you will store a
+number of things that you know
+correlates to whatever there is in the
+real life. Okay. All right. So maybe
+just for a kick create new warehouse
+shall we? So we're going to uh add the
+child right here.
+I just create a new one because usually
+when you set up your warehouse uh you
+know I've seen company that have like
+several hundred warehouse but uh it
+actually correspond to like multiple
+shelves on the same room. If you want to
+be that detail uh be be my guest. Okay.
+So it doesn't have to be a you know a
+room a separate room. No it can be like
+a shelf a cabinet things like that. So
+I'm going to just create a new one. I
+don't know it's just called the uh shelf
+or something. Doesn't really matter.
+Okay.
+Like there. Okay. So, just create
+something new for now. Okay. And you can
+even create more. If you want to go
+crazy, you can do like folder and things
+like that. Right.
+Okay. So, once you got the warehouse uh
+set up, then you can go back into uh
+item. So the item will be the next thing
+that um that you should pay attention
+to. Okay. So let's uh go to the item and
+then look at things in a more specific
+uh detail. Okay. So right now you know I
+think we buy pens and pencil for me. So
+I do I do have pens and pencil right but
+let's just maybe create a new one just
+to see you know what are the things that
+more relevant to the stock uh
+management.
+Okay. So I'm going to go for full form.
+Okay.
+All right. So, uh as I was mentioning
+item code, so this is usually uh what's
+they call as the stock keeping unit.
+Okay. And usually they have a code for
+it. Okay. So, let let's be a little more
+realistic, shall we? So, if I were to
+maybe do another item, I want to be
+maybe eraser because I have pens and
+pencil, right? So, maybe I can do uh er
+and 001 or something like that. So, so
+maybe we can try something a little more
+uh realistic and then you know if you
+can if you deal with multiple system and
+you have the same stock keeping unit for
+all the item that's the best because
+think about this when you export this
+you know item to the other software it
+can identify you know the particular
+number right away by this code. So
+usually we keep it uh uh this thing we
+we try to keep everything um unique per
+for example. Okay. So it actually it
+doesn't make sense to me as so I'll do
+eraser. Okay. But then I don't know 001.
+So it usually be like a code something
+like that right and then but then the
+name it can be eraser like it can be the
+actual human readable easy to read name.
+Okay. And then the group. Okay. So we'll
+pay a little bit a little more spe uh
+attention to the group. Okay. for the
+group it's uh if if you just uh you know
+trading then maybe everything for you
+should be product but then if you
+producing something then maybe something
+can be raw materials the other thing can
+be product things like that so this one
+doesn't really affect uh the the the
+usage of the item it's just the way to
+categorize it and of course you can put
+more item groups if you want you can
+make more item groups okay
+another thing is the unit of measure
+Sure. Okay. So, this one is NOS meaning
+that it's the by piece, right? But feel
+free to explore uh something more. For
+example, I can have tons of things in
+here. And if you if this is not suffice,
+then you can create new one. Okay. So,
+basically uh there's a uh unit of
+measure uh list that you can create. So
+uh if you want you can go into that
+later but you know just pick something
+maybe that's not um maybe I just pick
+box I don't know maybe eraser. So I want
+this particular things to be sell by
+box. So I'll just say box. Okay. Right.
+But keep in mind that when you specify
+the default unit here, it's going to be
+fixed in terms of like everything every
+number that associating with this
+product is going to be by the box. So
+this one cannot be changed. So think
+about it. I mean I guess think you have
+to kind of decide it right now. If you
+start using it then you cannot change
+it. If you want to change anything uh
+you have to create new one. So you have
+to disable this one and create new one.
+And that's very and that's very common.
+You know, it's okay to change thing, but
+usually in the system like this, you
+typically disable the item and create
+new one. You don't delete it because
+it's going to be tied into, you know, a
+lot of things in the system. Okay. All
+right. And you know, if you want, you
+can also uh you know, do the opening
+stocks, right? Uh and but but I'll just
+keep it zero for now. I want to show you
+how to how we you know put things into
+the uh the warehouse manually, but this
+one it's just going to do it uh
+automatically, right? And also the
+valuation rate. This one is how much how
+much it cost. Okay. Uh you can put it in
+now if you know the the values of it. uh
+but usually I don't put it here because
+throughout the process of bringing the
+stuff in the system will figure out how
+much it cost through for for example of
+purchase if you that's how much you buy
+it from and even if you going to bring
+it in by yourself then you have to
+specify the valuation rates okay so this
+thing can change so this one is just the
+beginning so you don't have to set it
+okay and again the selling rate is how
+much it cost uh how much uh the the
+price okay again if If you set it now,
+it will use that number. If you set it
+later, it will just fill it in later.
+So, doesn't have to do it now. Okay. All
+right. And then uh the other thing that
+maybe I mentioned it last time or uh
+couple times ago is that this one means
+that if you maintain stock, it means
+that it's going to start counting the
+number of that in your warehouse. If you
+put it uh if you unselect it, it means
+that it doesn't care how how many are
+there. Okay. So item like services would
+be a good one to unselect this one
+because you don't count service or
+something that um that you usually get
+for I guess for free or it's like you
+don't count it like water uh like for
+example if you have like drinking water
+factory they don't really track how much
+drinking water there are because usually
+they get it from the tap water so the
+water is not the stock item for example.
+Okay so we'll just keep it right now
+like this. Okay.
+And another thing that you can uh go
+into it is inventory tab. Okay. So this
+one has more detail on the stocks uh
+particular attributes like shelf life
+and things like that. So this one uh
+will affect the uh when you start to
+track things by batch and serial number
+if you have the expiration date and
+things like that it will start uh be
+become relevant right right now. And
+also you can do weights. Okay. And waste
+is something that can be calculated
+during the delivery. So if you want to
+go in depth into how you package things
+into uh what's it called the packaging
+slip then uh it can the system can
+calculate how much this things going to
+weigh because that will be dictate how
+you're going to pay for your shipping
+and things like that. So that's kind of
+the things that are relevant in here.
+Okay. So that's a lot of things that uh
+that you can do and also if you uh if
+you have barcode scanner you can also uh
+uh interact with your item through the
+barcodes. It also support this too.
+Okay. Like you can do like barcode and
+put the typing in things like that. So
+it actually works. Okay. Uh all right.
+So the rest I I'll go through later when
+I uh when we get into that particular
+things. Okay. But right now you know
+just hit save for now. Okay. Oh, see
+when I uh when I have barcodes uh rows
+on then they they start asking for it.
+So, let me say where is it? It's like
+here. I should delete this one. Okay.
+All right. There you go.
+Okay. So, uh you know, let's uh let's
+manage this item uh in in the uh from
+the in inventory management points of
+view. Okay. So, right now, if I were to
+go to my uh first, I want to see how
+much stuff do I have in my in my
+warehouse, right? How do I see it? There
+are a couple things you can do. Uh the
+one that I like for the quick glance, uh
+it's stock summary. So, I go to stock.
+Okay. And then I I'm going to go to
+stock summary. Okay. So, this is the one
+to uh to get a quick glance on it. Okay.
+So right now I go to stock summary and
+again it only show the item that you
+know that has nonzero amount. So eraser
+is not present here. Okay because you
+can imagine that in a real company
+there's like a thousand uh items. So if
+you see so if you you know show
+everything is too much clutter. Okay.
+And I don't have I don't have eraser in
+me. Okay. So that's the first thing I
+want to check. Okay. So the first step
+is you know maybe you know I have a
+company and I want to start with some
+amount of item but then I mean that item
+doesn't really come through purchase
+because maybe if you already have your
+item and you want to kind of import that
+item into your stock like you don't
+really create a purchase order because
+you don't you already have it right so
+how do I bring this one in and that's
+the power of having the the separate
+stock ledger like if you have an
+accounting software you want to bring
+stocks in you have to you have to
+purchase it. There's no way other than
+purchase things. But for here, you can
+bring it in by using what's called the
+stock entry. Okay? So that's that's the
+main thing we're going to do today. Like
+anything you want to manage your stock
+on, you use stock entry. It's almost
+like journal entry for accounting. Okay?
+So I'm going to go to stock. Okay. And
+I'm going to go to stock entry. So that
+will be the go-to document uh for the
+stock managements. Okay.
+All right. So, right now it's empty.
+Okay. So, let's create new one.
+All right. So, uh stock entry. So, the
+first thing is to determine the type.
+Okay. So, think about your activity. We
+want to bring uh the item into our
+warehouse. Okay. So, it's called
+material receipt. So, I want I want to
+bring it in. Okay. So, the the type
+would be material receipt. So, that's
+the first thing you have to know. the
+type of uh your stock entry. Okay. And
+then the time and everything, it's just
+uh pretty standard, right? And also uh
+if you were to uh you know having to
+type a lot of where like specifying the
+warehouse, this one would be the one to
+go to the default warehouse. I want to
+skip this one for now. Okay. And also if
+you are for the real I guess for the
+real uh uh operation, you can also use
+barcode here. If you have the barcode
+scanner, it's actually works. Okay. But
+you have to set it uh throughout uh
+through the item master first. Okay.
+Okay. So right now I have item uh table.
+Okay. And when you receiving something
+you want to tell what the target
+warehouse is. The source warehouse
+doesn't matter. The system doesn't care
+where it comes from. It only cares when
+you are receiving something. You know
+where to put this thing into. So the
+only field that you need for the uh the
+the warehouse part is called the target
+warehouse. Okay. So, I'm going to create
+the target warehouse and then I can put
+it anywhere I want, right? So, let's do
+uh store, but you can certainly put it
+anywhere. Uh doesn't really matter for
+now. Okay. And the item code. So, right
+now it will be a good time to start to
+use the eraser item code, right? So,
+that that would be something uh that
+would be a partic uh the the the the
+view that you would see if you actually
+use a real uh item SKU code something
+like that. Okay. So you you go by the
+code, you don't go by the name. But you
+can also type in the name. It will just
+filter for you. Okay? Like that. And
+then the quantity. So I will just do I
+don't know 500, right? I have a lot,
+right? Okay. Uh so the other thing
+that's is required is actually this one,
+the basic rate. So the basic rate is how
+much it cost. So even though you don't
+purchase it, but the system actually
+requires to know how much it cost,
+right? because or else you know it will
+just be a free stuff, right? It it has
+to cost something for you. So that
+that's the part where uh you have to do
+some estimation. So just the best guess
+you can, right? Even though you already
+have it, it's you probably buy it, you
+know, at some point in in the in the
+past, right? So that's something that
+you have to tell the system how much it
+cost. Okay. So I would just say four
+four bot piece a piece. Okay,
+but keep in mind that when I say four
+bot, you know, this one is per unit that
+I just that I just put it in uh in the
+item master. So, it's actually four B
+for per box. Okay, it's not per pieces
+anymore. So, keep in mind that that
+particular default unit that you use,
+that's the one that you will associating
+with this particular rate. Okay, so
+maybe it doesn't make sense to do four
+bat because usually in a box there are
+many many pieces. So maybe I'll just do
+40 just to make it more realistic. Okay.
+Not not four but 40 something like that.
+Okay.
+And yeah that's it. That's all you need
+to do. So let's save. Okay. And then
+again if you save then it will go to
+draft and then you can submit it. Okay.
+Okay. All right. So congratulations. You
+already uh managed your stock. you have
+managed the first uh the first thing in
+your in your stock. Okay. So we have to
+have so right now we already bring stuff
+in. So how how does it affects uh the
+underlying ledger in the system. Okay. I
+can always go to this view and this is
+something that I want you to uh to to
+inspect you know when you do the project
+if it actually makes sense or not. Okay.
+But for example in this case I go to
+view and then there are two things.
+Okay. Even though this is just a stock
+module but you know everything's based
+on accounting anyway because stock is
+also the assets. So it actually going to
+affect the accounting ledger too. Okay.
+But let's uh let's do the the the the
+the obvious one first which is the stock
+ledger. Okay. Right. So in this
+particular uh documents you're going to
+see that there are there there are there
+is one item right erasers and in
+quantity which is you know coming in
+right and where does it go it goes into
+store right here okay so there's uh this
+item this much this many this many I
+guess uh amount right and then uh this
+is the location where it goes okay and
+also another thing that I want you to uh
+kind of uh uh pay attention uh later on
+is the value of it which is called the
+valuation rate. Okay. So this part is
+the the cost of that particular uh item.
+Okay. So 40 B each. Okay. All right. So
+that's the thing that affect the stock.
+So you can as you can imagine if you uh
+inspect the stock summary then you
+should see the item available uh in in
+your warehouse now. So, let me do that,
+shall we? So, just to make things
+easier, I'm gonna I'm gonna actually
+copy my link and open in another tab so
+that I can switch around between the
+stock summary and then the the actual
+documents. Okay,
+that's another thing I always do, which
+is have two tabs open, right? The the
+other one for for reports. Okay, so I'm
+going to go to stock summary. Again, I
+can always just type it in if I know the
+name. I don't have to go through the
+navigation again.
+Okay, stock summary. And then right now
+I should have eraser, right? Right. This
+guy here. Okay. And again, it's in the
+store. Okay. And uh you have uh the
+amounts, right?
+If uh sometimes this this particular
+page needs some refresh because it
+catching the data quite aggressively.
+So, uh feel free to refresh the whole
+page if you think the data is not
+updated.
+Okay. So, yeah, stock ledger is done. Uh
+pretty straightforward, but then it
+actually affects your account ledger
+too. So, yeah, how does it affects your
+account ledger right here?
+Okay. And again, the uh the value that's
+going in it's uh 20,000 B, right? It's a
+interplay between the two accounts
+types, right? The first thing is stock
+in hand. Can you guess which uh which
+category this is?
+The stock in hand is the assets. Okay?
+Because we we just bring stuff in. So we
+got the uh the assets of this much,
+right? But then the other part is where
+I I was telling you about you have to
+estimate the cost. The cost is stop
+adjustment. This one is in the expense.
+Okay. So in a way it's almost like
+buying, right? When you buy something
+it's like expense, right? But then this
+one it just go into another type of
+expense called stock adjustment. Okay.
+So again, you do pay for it like you you
+do have to take into account how much it
+cost, but it go through another account
+type, right? This one is doesn't have
+anything to do with purchase, but it
+come from something that, you know,
+happened in the past maybe and you just
+kind of, you know, combine all the
+effects and put into the stock
+adjustment. Okay.
+Okay. So tell me if that doesn't make
+sense or you expecting something else
+that will be also interesting. uh
+learning experience for me too. But I've
+been I've been kind of inspected this
+thing for a while. So that for me I
+accept that this is how it's done. Okay.
+Okay. So what else can we do? Right.
+Another another direction for the our
+goods is to uh I guess deliver it right.
+So uh you get rid of your stock by
+delivering to your customer. But through
+the stock management, we don't have to
+go through the sales cycle. We can just
+make it gone. All right. So, we can do
+that, too.
+All right. So, I'm going to go back to
+my stock entry. Okay. Maybe like here.
+Okay. And I want to I don't know, for
+some reason, uh even even better, I want
+to give away my eraser for free. Like,
+how do I even manage this transaction,
+right? It's gone. But I don't sell it. I
+just give it away, right? I can do that,
+too. So I'm going to go to my stock
+entry and instead of do receipt I'm
+going to do the other direction. It's
+called issue.
+So this one.
+Okay. And uh let's see. When you issuing
+something the system only care about
+where you're issuing it from. It doesn't
+care where it goes to because it's
+already out of the system. So the only
+field that you need to do for the
+warehouse is the source. So it only care
+about where the s uh where the the items
+are, right? It doesn't it doesn't care
+about the target. So I already know that
+I have eraser in my store. So that so
+this one you have to have a nonzero
+amount. Okay. In order to issue
+something. Okay. And again the item code
+would be eraser for me.
+Okay. Okay. And then maybe I'm just
+issuing the 20.
+Okay.
+Right. So something you can notice right
+away again there is a basic rate. Okay.
+Uh but this time you're not allowed to
+change it. Okay. If you even if you even
+if you try to change it, it will just
+not allow like you cannot change it. And
+this is the part where uh this number is
+quite important in terms of uh to to
+make sure that you calculate your stock
+value correctly. So if things that go
+out doesn't it's not the same price as
+the thing that's going in then you have
+some discrepancy in your uh in your
+accounting system. So that's why this
+one is uh locked at 40 because this is
+the this is the cost of it when I bring
+it in. Okay. Again, if you were to buy
+the item, then that will be the price
+that you pay for the uh for the item.
+Okay. So, that that's that's fixed.
+Okay. All right. So, you can save and
+you can submit it.
+Okay.
+And again, if I check my stock summary,
+I should have less eraser in my
+warehouse. So, let's uh let's check if
+that's the case. So, right now, I can
+refresh the whole page and see the
+number changes. Okay.
+right here. It's 480. So now it's uh
+and something that you might notice but
+uh I'm not sure if you see the same
+thing depending on your uh state of your
+uh sales and purchase. For example, I do
+have some things in here that has two
+number, right? Uh the number that's on
+your right is the actual uh number
+that's in your warehouse. But then
+there's number on your left. I think
+this one is the the one that needs to go
+or someone that I think the uh in the
+sales order but you haven't delivered
+yet. Okay. So the system do track you
+know how much you have and how much you
+are supposed to deliver. Okay. But I
+forgot for some reason what this number
+is. So I'll check the advance for you
+real quick. Okay. After the break. Okay.
+But um so there are there are ways that
+you can kind of inspect you know how
+much you need, how much you need to
+order and things like that too. Okay.
+All right. So one oh okay and another
+thing is you know again if you go back
+to the uh mater uh stock entry then
+there are two things you know that get
+two ledgers that get affected right the
+stock ledger is quite straightforward
+because you just deliver uh you just
+issue things out. So the negative
+quantity for the particular warehouse
+right that's one very straightforward
+but then what happened in your
+accounting ledger like once you uh once
+you issue your item right
+again you have stock in hand so that's
+your assets so once your stuff gone from
+your warehouse then you get the credit
+uh which is I guess your you have less
+asset in your in your accounting uh
+category Right. And again this one is
+also the expense. So it's actually the
+reverse expense I would say. Right. I
+guess you have more expense basically.
+So that's how it works. Okay.
+Okay. And the last thing is to um
+transfer. Okay. For now. Okay. Because
+you get things in, you get thing out,
+but then you can move things around. And
+that's pretty common in uh in the big
+company, right? Move things to different
+warehouse. Okay, so let's do that, shall
+we? Okay, so first I'm going to go to uh
+stock entry again. And this time I want
+to move my eraser to somewhere else.
+Okay, so somewhere else meaning the
+other warehouse. Okay, so I'm going to
+go to the stock entry type. And then
+this one is going to be material
+transfer.
+Okay, very straightforward, right?
+Okay. Uh again for the transfer then you
+actually need both the source and the
+destination. Okay. So I want to transfer
+from the store which I know where my
+eraser is right and then it's going to
+go to the target warehouse which is the
+new one maybe the new one that I just
+created. So shelf. Okay. It can be
+anyone uh any warehouse that you that
+you prefer. Okay. And then the item code
+which is eraser. Okay.
+Okay, maybe I just move uh 20.
+Okay. And again, when you're moving
+things, you're not supposed to change
+the value of your um of your uh
+inventory cost. So, you're fixed with
+$40. You cannot change that one. So, if
+you change it, then your account uh
+balance will be will be will be a mess.
+Okay. And then yeah, let's do it. It's
+saved and submit.
+All right. Um, again, if I go through my
+stock summary, then I will see that I do
+have uh two eraser entries. I have the
+one in shelf and the other one in the
+store as expected, right? And as you can
+imagine that if you have a thousand
+items and you every you have things that
+are spread around different warehouses
+this thing is going to look really
+really clutter right and that's when if
+you place thing in the right categories
+and then you can do filtering quite
+easily for example I can do item group
+and if there are products right and
+things so uh in in the larger system
+then you know create the item group
+would be a good way to you know make
+things more more uh digestible. So that
+that's the reason why we do placing in
+your different item groups. Okay.
+So so filtering would be a good a good
+one to to to use for the large number of
+items. Okay.
+Okay. And what happened uh for the
+material transfer in terms of the
+ledgers stock ledger. Okay. So when you
+transfer things there are two entries.
+One is going out of course. So I'm
+moving things out from my store. So you
+can see that - 20 out from the store.
+But then you have another positive
+number that goes into the shelf
+warehouse. Okay. So pretty
+straightforward, right? When you move
+thing things go out from the other one
+go in. Okay. Similar to like the the
+money going out and in into the another
+account, right? Okay. But here's the is
+interesting part. Okay. If you if I were
+to go back here and I go to accounting
+ledger.
+Uh what I'm not sure if you expecting
+this.
+Do you expect this
+empty?
+Nothing happened.
+Is that weird?
+I uh I was confused about it for a
+while. Not for but for for for a bit.
+Okay.
+Can you guess why? Can you guess what
+happened here? It's nothing here.
+&gt;&gt; Yeah. Almost. Okay. So let me show you
+this one. Uh so right now all the
+accounts all the warehouse is I guess
+associating with uh a particular account
+in your chart of account. So I can do
+something like this. Maybe I go back to
+my uh to my warehouse again. Stop right.
+I go to my warehouse.
+I'm not sure if they allow me to change
+this one after I made some change but
+let's try. Okay. So if I go to my uh
+maybe the new one that I just created
+store right and I edit it
+there's actually the one that's called
+account in here. Okay so this one this
+particular field uh tells uh tells the
+system to associating that particular
+movement of your stock value like what
+what what that particular field the the
+movement of your stock value is going to
+go into which account. Okay. And the
+default one, if you don't have anything,
+it's it's going to go into stock
+adjustment.
+You remember like when I when I do the
+material receipt and material issue, you
+always going to have something uh like
+in your expense account, it's always
+going to be your stock uh stock
+adjustment. Okay? But you can always do
+something else. For example, if I were
+to choose something else
+actually, sorry, I was wrong. Okay? This
+one actually associating with the asset
+account. Sorry, sorry, not the expense,
+the asset. So, so right now if you don't
+do anything, it's going to go to your
+stock in hand account. Okay. But maybe I
+can do something like this. If you want
+to do with me, that's fine. If you want,
+if you doesn't want to do it, that's
+fine, too. Okay. But maybe I can go to
+my charge of account. Okay. And right
+now if I go to my assets right I there's
+one account that's called stock asset
+and this particular one is the one that
+we have been the system has been using
+so far when they put things into your
+asset and take things out from your
+store right it always subtract from here
+okay but what happen if I were to create
+new one for example like this and then
+let's just say like
+stock to or something right stock to
+stock uh stock inhand tool I going to
+just make sure that it's another one,
+right? And then I'm going to shoot
+account type as the stock.
+Okay. And then I'm just create new one.
+Okay. So basically I want to distinguish
+between you know different movement of
+of my stock asset, right? So I want to
+create a new account for that. Okay.
+Okay. So you I can always do this. Okay.
+And then I want to come back here to my
+uh to my warehouse, right? And I want to
+make sure that my new warehouse shelf,
+okay, it's actually associating with
+that movement into the stock in hand
+too. Okay, so I want to make sure that
+whatever transfer into my shelf
+warehouse get the transaction that goes
+into the new account asset account
+called stock inhand 2. So that's what
+this field is, right? And hopefully it
+allows me to save. If it doesn't, I'll
+just have to create a new one. Okay. But
+let's see if it allows me to save it.
+Okay. So that's fine. All right. Okay.
+So now I want to go back here again to
+my stock entry.
+Stock entry. So I'm going to go to here.
+Okay. And let's do another material
+transfer. Okay. So material transfer.
+Okay. I'm going to go from source. It's
+going to be store where I know where my
+erasers are. And then this one's going
+to go to shelf. Okay. Eraser.
+And then maybe just do another 10.
+Okay. And then saved
+and submit.
+Okay. And hopefully if I get this
+correctly, my account ledger should be
+like this. It's not empty.
+See what it does. Okay.
+&gt;&gt; Okay. Please.
+&gt;&gt; Oh, okay. I think this is because uh the
+the period closing voucher. So maybe we
+can cancel that one. You go back to
+accounting.
+This one uh at the last as at the end of
+the last class. I think you do something
+with this. No, no, no. one and you need
+to cancel. So click click into here and
+you cancel.
+Yes. Yep.
+Yeah. Cuz you you close for for this
+year. So you're not allowed to make any
+adjustment to your account. Yeah. So
+yeah. So that that's the thing that I
+was mentioning like if you do the the
+the period vouching uh clo period
+closing voucher that mean you're done
+for this year. So you're not allowed to
+to type anything new into your even
+though if you do stock, right? But it it
+still affects your account balance. So
+it doesn't allow you to do that. Okay.
+So that's uh that's a pain. I know.
+Yeah.
+All right. So I just want to uh point
+out that you know the the reason that
+last time it's empty because the debit
+and the credit side goes onto the same
+account. So this one is typically it's
+just meaning that you are moving your
+asset around and if the the balance just
+happen to be on the same account and
+then it cancel right to zero then it
+just show you nothing. Okay and this is
+the point that I get comments by the
+real accountant. So for example like
+when you do manufacturing and uh and you
+move things into the work in progress
+like in ERP next by default you will not
+get any transaction because it cancel
+one another and the account then was
+complaining like why like I want to like
+I want to track that particular
+transaction in my another account and
+that forces me to kind of look into here
+and oh okay we need to uh make sure we
+have separate uh stock account for each
+of the warehouse and that way you can
+track all the transaction for the
+material that get moved internally. So
+that that's a thing that I found. Okay.
+So that little things but uh could be uh
+a pain point for the accountant. Okay.
+Okay. So uh maybe you can spend uh you
+know your time 10 minutes or so uh take
+a break or you can uh experiment with
+the stock movement. Okay. In your in
+your free time. Okay. We'll be back in
+uh 10 or 15 minutes. Okay.
+&gt;&gt; Okay guys. Uh so uh in the I I want to
+spend a little bit more time in the in
+the sock module just to show you the
+some of the inner working and how things
+are calculated um in terms of the uh the
+cost of your of your goods because
+actually keeping track of the number is
+one thing. a text sheet that's I mean I
+I guess will be relatively easy like you
+when you if you imagine if you want to
+keep track of number you can just put
+all the transaction make sure the number
+is right you know and then keep
+subtracting thing adding things that
+should be relatively easy but I think
+the one that is quite difficult is
+actually to figure out how much thing
+costs in your in your warehouse and just
+to show you I want to do another
+transaction where let's just imagine
+that I I bring in another eraser for me.
+Okay. And then I will make the price uh
+the cost of it much much difference.
+Okay. So I'm going to go to stock entry.
+Okay. I'm going to add in material
+receipt. Right.
+Okay. And then this time I'm I'm so when
+you receiving something you should
+specify the target warehouse. Okay. So
+I'm going to do store example. Okay. Uh
+this one is going to be eraser. And
+let's see, I don't know, maybe like 100.
+Okay. And before it was 40 because it is
+actually remember uh how much it cost
+from last time. So that's quite
+convenient. But this time it will make
+will make it much much cheaper. Okay. So
+let's say 10 B per box. Okay. For some
+reason this this time is much much less
+in terms of the costs, right? Okay. So
+I'm going to create saved uh saved and
+submit. Right.
+Right. So, as you can imagine, I order I
+I, you know, bring the material in two
+times, okay, with different prices.
+Okay. So, first thing, how much does our
+stuff cost in our warehouse, right? If I
+want to sell something, I want to make
+sure that I sell it for profit, right?
+And that's the job for the stock balance
+report. I think that will be the best
+one to go through. So, I'm going to go
+to my the other tab because I think it's
+more convenient. I'm going to go to
+stock and then uh the stock balance. So
+that's the that's my I guess my go-to
+place where I want to check the the cost
+of my stock. Okay.
+All right. And this one is a report. So
+you have to generate the reports. Okay.
+Like that. Okay. As you can see that
+there are many things but I what I want
+to know is that you know there are
+erasers right but then there are two
+entries here for me because I just move
+it to store uh to the shelf. So uh your
+items actually uh get separated by the
+location too. Okay. So I want to pay
+attention to the stuff that is my store.
+So so this is going to be the second to
+last row. Okay. And if I go to the
+right, I will see that my valuation and
+this is the price for my uh the eraser
+that's in my store warehouse. So, as you
+can see that right now, the one that is
+in my um shelf, it's actually 40 because
+that's one I transferred some times ago.
+But the one that just came in combined
+with the one that's already exists then
+give me this many this much uh this cost
+at the at the current cost at the at
+this particular warehouse. Okay. So that
+that that's good right? So we want to we
+want to make sure that we don't uh sell
+something for loss. Okay.
+And I want I want to show you something
+more because what happen if I were to
+issue things out okay from the store
+warehouse. Right. Okay. So, I'm going to
+create another document, right? This one
+is going to be material issue. So, let's
+say I want to
+I don't know reduce my stock. I give it
+away or something, right? Get it out.
+Okay. And again, I will do source. So,
+if you issuing something, you you have
+to specify the source. Okay. So, source
+warehouse going to be store. Okay. And
+eraser. Okay. All right. So right now if
+I were to maybe just do 10, what
+happened?
+So right now as you can see that if I
+were to uh issue my eraser out from the
+store uh 10 boxes, the price is 40,
+right? So notice this behavior. If I
+were to do more, what happened? I do
+100.
+Okay, still 40, right? Let me do 200.
+Oh, okay. Actually, I need to hit save.
+I think maybe 300. I'm not sure. I'm not
+sure how many I have like 500. Yeah,
+right here. So, if I start to do more,
+you can see that my price actually
+reduces. Okay. And this particular
+things uh has to do with the FIFO
+because you can do you can imagine the
+system actually tracks you know when the
+stuff coming in, right? And then when
+you want to take the stuff out, it has
+to take care of the cost. But then since
+you already have multiple round, so it's
+going to take the first round, the the
+the oldest round and the oldest round,
+the cost for my eraser is 40 bucks per
+box. But then once I start to issue more
+boxes now, it's going to eat up, you
+know, the newer rounds, which is
+cheaper. So, and this is the part where
+I think if you if you try to do this
+manually, this one is going to get
+really complicated, right? You got to go
+through your history, make sure that you
+know whichever I guess whichever batch
+you are taking things in and then take
+the price from that and then combine
+with the one that are newer if you have
+to you know uh take the stuff from the
+two batches and things like that. I
+think that part is pretty uh it's pretty
+difficult to to see and I would guess
+that the code for doing this would be
+quite complicated you know but you know
+that this is uh the I guess the the
+convenient things about using the
+software with the stock uh management in
+mind like it does all of this for you
+under the hood. Okay. Right. So I can
+just safely uh I guess I guess I'm um
+I'm more uh I guess for me for this you
+know you can be sure that at least your
+accounting balance doesn't get you know
+discrepancy because you do taking uh the
+stock value uh in a more I guess
+accurate manner. Okay so let's just
+saved and submit. Okay, I guess the the
+the part where you do, you know, like
+typing things in is not that difficult,
+but the the part where you have to
+calculate how much things that are going
+out without breaking all of the
+accounting balance, it's pretty hard.
+Okay. Like even I don't want to do it
+manually for sure, right? Even in Excel
+too, right? Okay. So that's that's a
+good part that I like. Okay. Another
+thing is you know I've seen businesses
+where if you're dealing with heavy stuff
+like even when you transfer things from
+one warehouse to the other one it's
+actually costly and there are some
+certain uh situation where you do want
+to take care of that cost meaning that
+if you moving things too often your
+product become more expensive. Okay. So
+and and that kind of things can you can
+take care of that in this uh documents
+too. So let me show you. Okay. So, I'm
+going to do another stock entry. And I'm
+going to add another one. Okay. And this
+one, let's do transfer. So, I mean, if
+you're transferring eraser, probably
+that doesn't take that much uh cost,
+right? But think about like I I I used
+to deal with the steel uh distributor.
+Steel is pretty heavy. Like, if you have
+to get the truck, carry it from
+warehouse A to warehouse B, it's
+actually quite expensive. And every time
+they do that, the price the increases
+the cost in increases, right? So let's
+let's just so I'm going to do material
+transfer. Okay. And then uh let's do
+source going to be store. Okay. And the
+target is going to be shelf. Okay. So
+this one will keep track of the things
+that going out going in. Right? And then
+uh I'm going to do eraser which is kind
+of a trivial example right now. Okay.
+Let me transfer maybe 50. Okay. And
+again when I transfer it doesn't um I
+cannot change the price sorry I cannot
+change the rates because the rate is
+fixed by FIFO uh mechanism. Okay. But
+then when I transfer this there is
+actually additional expense that occur
+for this transfer. You can do that here.
+Additional costs. Okay. So let's let's
+let's explore that a bit. I think it
+might be relevant to you at some point.
+Right. Okay. So uh we're going to add in
+some uh costs expense that occurred. So
+right now you can select anything in
+here. These are the expense account
+basically. So you can come up with a new
+one if you want or you can use existing
+one that um that that's that's relevant.
+So maybe I'll just use uh I don't know
+this a freight transportation.
+I'm not sure that this probably not not
+the best one but you can select some
+expense accounts in here. Okay. And then
+you can say this one is for uh like
+transportation like okay uh
+transportation.
+Okay. And let's say amount uh I'm moving
+I don't know how much uh I'm moving 500.
+So it's going to be 500 worth. So I
+don't I don't want it to be too much. So
+I just say maybe 50. Okay, just
+Okay. So let me save and uh submit it.
+Okay.
+All right. So first thing is that I want
+you to notice that um the uh this part
+doesn't deal with the expense at all.
+Right? This part is just purely the uh
+the amount of stuff that get like the
+the the stock asset that get moved
+around. Right? But then once you start
+including costs then you see the
+difference like this one has to go
+somewhere right without the cost then
+you get the equal amount stuff going in
+stuff going out equal amount right but
+now we have this thing so you have to
+take care of this thing somewhere right
+so but first I want to show you this one
+so I'm going to go to uh oh I forgot to
+submit sorry so submit it okay
+and let's let's check out the stock
+ledger real quick and see what happened
+okay so right Now, I'm moving things out
+from my store for uh 50 50 boxes, right?
+And then it goes into my shelf for 50
+boxes. But check out the valuation
+here. See what happened here? So, the
+stuff that goes out, it goes out for 10
+bats each, right? But then stuff that's
+going in, it's actually more expensive
+because you include the transportation.
+Okay? Okay. And that's a scenario that
+that uh the company that I mentioned
+once like every time if they manage
+thing incorrectly then your product
+suddenly become more expensive every
+time you move things and this is the
+mechanism for keeping track of that too.
+Okay. So yeah you can do something like
+that. It's pretty uh it's pretty cool
+that if you have again if you have to do
+this manually then start to become too
+complicated real quick right. Uh again
+let's uh for the uh accounting sake uh
+let's do ledger to see you know what are
+the things that um involved in this
+right as you might notice right and you
+might expect too right there are the
+asset account right and there are stock
+in hand which is the uh the normal
+expense for the stock part but then now
+you are adding things the uh another
+additional expense to your to your uh
+ledger to your accounting ledger too
+okay so that uh I guess that's pretty uh
+that's pretty nice, right?
+Okay. So, uh in your project, if you
+want to be more I guess more realistic,
+then you can start, you know, adding
+this type of uh uh charts to your to
+your movement too. Okay? And and again,
+it doesn't it doesn't have to be for the
+transfer. It can be your uh stock uh
+stock receipt or stock issue. You can
+also add the same thing. It it's also
+work the same way. Okay.
+All right. Um maybe the last thing I
+want to do with the stock is actually
+dealing with units because this one is
+pretty common. Okay. So let's say I have
+a paper then maybe you know I want to
+deal with it in a different way right
+one. So I can have a paper in terms of
+pieces but then usually you sell things
+by or you buy things by uh another unit
+like ram rims and also maybe you even
+buy by box right. So how do we deal with
+this kind of things? So, let me just
+show you real quick and then I'm I'm
+sure this one will come up, you know,
+very very com like very very uh soon,
+right, for you if you want to actually
+trying to sell something, right? Okay.
+So, uh let's let me go back to my stock
+and then uh item one more time. Okay.
+So, this time I'm going to I'm going to
+have paper in my item. So, I'm going to
+add new item.
+Okay. So, uh usually I have to go to
+full form in order for something like
+this. Okay. So right now uh let's let's
+let's do a code just make it more
+realistic like paper I don't know 001 or
+something. Okay. And then paper. Okay.
+And then this item group. Okay. It will
+be okay. So I'm going to use this for uh
+manufacturing too. So I'm going to place
+this as the raw materials. Okay. Just
+just just for the uh the subsequent
+things that we're going to go through do
+do through do through do through do
+through do through do through do it
+today. Okay. So I'm going to place this
+as raw materials. Okay. And I'm I'm just
+going to keep the uh the default unit as
+pieces. Okay? Because this one, you
+know, it's not too bad. Sometime I want
+to deal with in pieces, right? Um again,
+but here's the thing. I want to make it
+so that I can I can handle it with
+different units too. So I'm going to
+expand the unit of measure table. Okay.
+And then I'm going to add row. All
+right. So right now I want to add one a
+ram rim unit which is uh 500 pieces.
+Okay. So if you search for it I don't
+think it's there.
+Yeah. So we're going to create a new
+unit of measure here. Okay. So you can
+do it here or you can do it uh you know
+elsewhere. Uh you can do it from uh the
+actual list. But let's do something like
+this. Rim.
+Let me check spelling one. Rem. Okay. So
+that's it. Okay. And one rim uh equates
+to 500 pieces. So I just say 500 in
+here.
+Okay. And I want to do box too. So I
+think I know that box's unit is already
+there. So I'm going to say box. Okay.
+And one box equates to 2500 pieces.
+Okay. So 2500. So that's how you do the
+unit. Sorry.
+So something like this pretty common now
+I I mean in in your transaction, right?
+Okay.
+And let's see what happen if you try to
+maybe buy something. Okay. So when I go
+to purchase uh just purchase order is
+enough to to experiment with this. Okay.
+Okay. So I'm going to go to purchase
+order to see what can I do with this
+purchase order. Right. So this one way
+back at the beginning. Okay.
+Okay. So, uh supplier and and it doesn't
+really matter. Okay. Just pick one
+supplier. Okay. But we want to come here
+and we're going to try to buy some pipe
+bind the paper.
+Okay. Uh required by doesn't matter.
+Okay. And here's the thing. Right now,
+we're dealing with units. Okay. And
+right for now it doesn't show you uh I
+guess you can change your unit right
+here right for example you can now
+starting to change it om uh maybe I I
+say rim right okay okay like that okay
+and okay let's let's think about it so
+maybe if the paper maybe cost uh I guess
+one bot each just to make it easier to
+uh to to figure out so one rim is 500
+bot Okay.
+Okay. And maybe you know inspect a
+little bit. So there is actually the uh
+the pencil here, right? So let's let's
+see the detail of what this is. Okay. So
+when I buy what when I buy with
+different units, okay, you can see that
+I specify the unit to be where is my
+units?
+It doesn't say here. Where's my unit?
+Okay, I think I should stay in here.
+Okay. Okay. And anyhow, okay, as you can
+see that I put 500 here, right? But
+here's the thing. See this the system
+still treat uh the the actual cost of
+your item to be the original unit, which
+is pieces. So I buy things by rim,
+right? I put in 500 per rim but
+internally the system actually converts
+it back to one B each for each pieces
+for each piece because the original unit
+or like I should say the default unit is
+piece piece okay it's NOS okay so one
+thing you have to keep in mind is that
+when you can deal with multiple units
+but underlying uh in the underlying
+stock ledger any transaction uh internal
+transaction it will convert things back
+into the default unit. Okay. And that
+that that's that's how it works. Okay.
+So, so let me let me show you. Okay. So,
+I'm going to continue with this. Okay.
+All right. So, this one is the 500 per
+rim. I just buy one rim. All right. So,
+I hit save and I submit.
+Okay. All right. So, right now it
+doesn't really affect the stock entry or
+wait. I forgot the Oh, okay. So, I
+already put in the rate. That's fine.
+Okay. So, right now, let me just make
+sure that this one goes into our
+warehouse. So, I have to do the purchase
+receipt. But the purchase order doesn't
+do anything to your ledger. It's just
+the uh the agreement, right? If you want
+to affect your stock ledger, you have to
+receive it. So, I'm going to receive it.
+Okay. again if I received it. Yeah,
+everything's the same, right? Let me
+just save
+and submit.
+Okay, so take a notice that I accept
+one, right? One one rim. Okay, this is
+what I typed into my uh stock uh you
+know purchase order. But what happened
+if I view my stock ledger? Do I see one
+or do I see 500?
+I see 500.
+Okay, I want you to understand this
+first because it can get confusing like
+because if you look at your stock ledger
+and you see a number and your item has
+multiple units that it can be really
+confusing of like what unit exist. So
+one thing keep to keep in mind I think
+this one applies to all the ERP because
+I would not know how they handle
+multiple units otherwise but the the way
+that ERP next uh handle unit is they
+always going to revert everything back
+into the default unit which we specify
+at the beginning to be piece per piece
+right so even though we buy one rim
+internally the stock ledger going to
+going to transcribe to be 500. Okay. So,
+doesn't matter what unit you use, right?
+It's going to convert it back into the
+default unit in the end. And I think
+that makes things a little more easier
+to uh to reason with and to to remember
+things by. Okay. Same thing with how you
+sell. Okay. So, so maybe I should
+actually this one is too little, right?
+I want to sell things by box. So, it's
+not even enough. But uh let let me let
+me just bring it bring the stuff in real
+quick just to make sure that I have
+enough for selling. Okay. So let me just
+do another purchase order.
+Okay. So I'm going to buy what is I just
+see like a lot of number. Okay. Nothing
+here. So I'm going to see uh paper.
+Yeah.
+And required by today. And then maybe
+I'll just scan I just get 20 rims. Okay.
+And I'll just change it here.
+Okay. And this one 500. Okay. So yeah, I
+got a lot of things in here. And then
+saved. Oh, I need supplier. Okay. So I'm
+just save supplier.
+And again I I just ignore the uh the
+payment part. Okay. I'm just hopefully
+this is not yeah it's not happening like
+you get things without paying okay and
+then I'm going to create purchase
+receipt so that I can you know affect my
+stock ledger okay and again I accept 20
+rims right but as you can guess if I
+were to submit this and look at my stock
+ledger the number that's how he get
+recorded it's actually per is pieces
+okay it's not re at all okay so So I go
+to my stock ledger and again the things
+that got recorded it's actually 1,000.
+It's not 20. Okay. I hope that's clear
+that and actually that will be uh if you
+if you if you keep that in mind when you
+uh I guess when you uh inspect the stock
+ledger it will it will be more I guess
+it will be more clear what this number
+signifies right okay again when you sell
+right I can I can create sales order
+too.
+Okay, you don't have to sell by units.
+You can sell by any units you want, too.
+So, let's just show you real quick how
+that works. Okay, so I just create my
+customer, right? And then uh uh paper.
+Okay, and deliver by. And again, right
+now you might you might be seeing that
+wait, I don't have uh units to choose
+from, right? And it's actually hidden.
+Okay. So, first if if you are looking
+for something in more detail, you can
+always click this little pencil here and
+actually everything's in here. Okay.
+Again, if you want to find it, it's in
+here, which is om. So, I I can always
+select it to be something else. But if
+you think that it's not, you know, it
+makes more sense to display here, you
+can always click at this little button
+right here.
+Okay. So, let's let's explore this
+option a bit. Okay. might make uh make
+make it more convenient later on. Okay,
+so I'm going to click this one here and
+then I'm going to add more fields. Okay,
+so that's going to be om. So let's uh
+click this one, this guy right here. So
+there are stockom and then so stock is
+the default one which is piece and then
+the oom is the one that you are
+selecting right now. So I'm going to
+click add. Okay. And before you click
+update, there are some certain
+restriction where this one has to add to
+like 12 or something. If not, it's going
+to yell at you. So before I go, I'm I'm
+just going to reduce the width for this
+one to two just to make sure that it can
+accommodate all the columns. There do
+have some column width limitation. Okay.
+And hopefully I can do it. Yep, I can do
+it. Now I can have M in here, which I
+can choose to be something else. for
+example box.
+Okay.
+And again I can uh I can sell it too,
+right? So you can you have to imagine
+like one box 12 to uh 2500 pieces. So I
+mean I should sell it a little bit more
+expense uh more than 2500 B. So I'm
+going just do like 2800
+just make sure that it's more uh I have
+things in profit for things like that.
+Right.
+Okay. again sales order if you save and
+submit it doesn't do anything to your um
+to your ledger you have to deliver it
+okay so again you have to go through the
+the payment and things like that right
+but to to to affect the stock you have
+to deliver it so that's going to be
+delivery note so I'm going to create the
+delivery note okay
+and this one's going to uh get the stuff
+out from our warehouse okay and Again
+this is where maybe uh you can take take
+some special uh in uh I guess attention
+to the where your stuff is getting out
+of right so right now you have many
+warehouse and you do have option to set
+that if you don't do anything it's going
+to always bring stuff out from your
+store right but then you can always set
+your source warehouse to be something
+else if that you know suits your your
+production to your operation. So you can
+choose that or you can even go into
+different. Oh, actually it's right here,
+right? You can choose where each item is
+going to come out from. So maybe you
+have three item and each item can come
+out from different warehouses too. If
+that's what you want, you can do that.
+Okay? Something like that. So but I know
+that everything's in my store. So I have
+to do that, right? Again, what I'm going
+to get it out from my warehouse is one
+box. So one number one right but what's
+actually happened uh under the hood in
+the stock ledger is actually 2500 okay
+as you can see right here
+2500
+again everything works under the hood in
+the default units although you can have
+many many units to deal with during the
+sale the purchase and also during the
+stock movement you can deal with things
+in any unit you want it's just that the
+underlying ledger will always going to
+be based on the default unit. Okay.
+So I I do I do expect you to maybe try
+something with the units because that's
+pretty common when you buy and sell
+stuff in your in your business. So so so
+do do explore this possibility. Okay.
+And uh just just to uh make sure that
+everything's uh uh more complete, I want
+to go into the item setting and show you
+that you can even set the default unit
+when you sell and you buy because
+sometime it's can be different, right?
+So let me go back into my uh stock and
+the item.
+Okay. And let me show you that if I
+select paper, I can always do this when
+I when I purchase, right? I want to make
+sure that it's going to be in rim
+like this. But when I buy, I don't know,
+when I sell, sorry, when I buy things, I
+buy in rims, which is kind of weird. I
+should buy in box. I buy things in bulk,
+right? But then when I sell, I sell
+things in rim. That makes more sense,
+right? You take out the box and you buy
+things in rim. You can even do that. And
+now when you go to purchase order and
+sales order, it's going to default to
+this particular unit right away, which
+is kind of cool. Okay,
+so uh I go so this one is the item
+master. So go to go to the item and you
+can set your sales and purchase default
+units. Okay. And this is kind of nice
+because sometimes you know like what
+what usually happen is that you want the
+default unit to be the smallest one but
+when you sell and purchase you want to
+buy things in bulk. So you don't so
+you're dealing with the the bigger units
+but the underlying stock ledger is going
+to be depends on the smallest unit. So
+that's something that generally uh quite
+uh a common practice. Okay. Although you
+can do the other way around but it's
+going to be infraction. So people don't
+like it. like you can do default to be
+the big units and you deal with things
+with smaller unit can do that but now
+you can deal with fractional value so
+not recommended if if that's you know
+that's uh I don't know but you can you
+certainly can design things this way too
+okay so I'm going to save that and trust
+me if you now uh uh go and try to do the
+purchase order now your units will
+default into the one that you set it
+here okay and another thing before we go
+from here I know a lot of things
+uh the the thing that people can make
+mistake is that sometime they choose
+unit that's not available like we don't
+like right now in our paper right we
+only set two type of units in here that
+that are I mean the this one is the
+default one so we don't talk about it
+yet right but we set the additional one
+to be this one right but then if you go
+to a purchase order or sales order right
+now the units that you can choose is
+actually everything which is too uh I
+guess it's too much, right? So, another
+good option for this is actually go to
+the setting. I don't know why this is
+not the default, but uh usually I I do
+this. So, I go to setting and I go to
+stock setting. So, right here, setting
+and stock setting.
+And then I go to uh quite uh towards the
+end. And I only uh I make sure that this
+one is take.
+Yeah, this one
+it's allow uh allowed uom with the
+conversion rate defined item. So this
+particular uh long option is saying that
+like it doesn't let you select the other
+unit that you didn't define in your m
+table which is I think should be the
+default but for some reason it's not. So
+with this option selected and if you go
+back to your purchase order for example,
+okay, let let me just show you. If I go
+back to my purchase order
+and I try to select another unit like it
+doesn't let me like for example I do uh
+oh not this one I do item, right? And
+this one's going to be paper.
+Okay, like that. And now if I try to
+select another unit, it doesn't let me
+like it only allow me to select the one
+that I have in my item master. I think
+this one makes more sense. Like I don't
+know why it's not this the default.
+Maybe because uh maybe people get
+confused if they don't see anything. If
+empty then maybe they uh think it's a
+bug or something. So but I I like this
+option, right? So make more sense to me,
+right? So yeah, do uh do consider this
+uh this setting.
+Okay. So, I think that will be uh pretty
+much for the stock module. Uh we have
+some time for the uh manufacturing. So,
+I I'll go through them uh rather
+quickly. Uh because I don't know, are
+you guys going to do factory? I don't
+know. You guys in factory? Maybe
+trading. Mostly trading, I would
+believe. Okay. I I'll show you. I'll
+show you. But, uh let's just take a
+quick minute break. Uh couple minutes
+break, shall we?

@@ -1,0 +1,353 @@
+Good afternoon everyone. So welcome to
+the third session for uh ERP next. Okay.
+So today uh I have uh inventory and
+manufacturing module for you. But let's
+uh first talk about the project which is
+uh the actually the actual score that I
+will give you. Okay. So let's just jump
+right into uh the last section first
+shall we?
+Okay. So uh I guess it might it probably
+appropriate uh you know when you learn
+about ERP to actually try to use it for
+the uh fictional or actual business.
+Okay. So I named this project ERP next
+business simulation. Okay. So you can
+base uh I guess your uh your process on
+the actual business like could it you
+know if it's if you have uh you know
+family business that would be the best
+because you you have access to all the
+information but know if you don't then
+fictional company would be fine. Okay.
+All right. So the project uh uh the
+overview with uh this is going to be in
+individual projects. Okay. and uh you
+are going to implement you know a small
+business you know doesn't have to be
+small but small is easier for like the
+data that you have to input at the
+beginning so you know small business
+inside ERP next okay and you know when
+you come up with your business then you
+h you have to prepare your master data
+right I'll I'll talk about it in in a
+minute so configure the master data for
+the ERP system and this is going to be
+the same thing you know even if you go
+to uh the the next session it's for SAP
+you're going to have to do the same
+thing and then you can see you can see
+you know how how the uh the master data
+or or where where is how the system is
+designed you know in comparison with ERP
+next I think that might be a good um a
+good learning [snorts] experience okay
+and then once you configure the the
+system for a business process then you
+can start running the key operations uh
+which is basically just going through
+the uh the process that we've been
+through the purchase the sell uh today
+we're going to go through inventory ries
+and also manufacturing if uh if that's
+what you choose to do. You know, you can
+have company that buy things and sell
+things. But if you decide to produce
+goods and products, then this thing is
+pretty uh pretty detailed uh and and and
+can uh go into a lot of uh interesting
+cases. Okay. And also uh next time we're
+going to do the big big module human
+resources. That's uh that's a really big
+one and again human is the hardest thing
+to manage. So HR is the biggest thing.
+Okay. All right. So uh I want you to run
+through key operations and you know you
+can you can go easy on in in terms of
+everything went according to plan but uh
+I will give you you know extra extra
+points if you try to think about the the
+thing that can go wrong. For example,
+what if the customer doesn't pay? What
+if the customer wants to have multiple
+payments? What if they want uh you know
+multiple delivery? what if they return
+things and things like so the more I
+kind of like age cases that you include
+I guess the more um the more points uh I
+will be rewarded for for your project.
+So uh make it a little more realistic
+rather than just very simple cases that
+I present you in classes that will be
+the best. Okay. All right. And uh since
+this is uh software for accountants,
+right? So I want you to uh maybe take a
+look take a special uh notice on what's
+happening under the hood in terms of the
+accounting ledger. Okay. So whatever you
+do uh pay attention to what's happening
+and in terms of accounting ledgers and
+also the financial reports. Okay. And
+see if it makes sense in terms of what
+you are your expertise. Okay? And I I do
+want you to make a comment on you know
+when I do this you know and I see
+something happening and that makes sense
+or if it's uh if it doesn't make sense
+then we should be aware of it right so
+uh that that is a special thing that I
+ask for you for for this class okay and
+and let's go into more details on on
+what you you will be doing okay uh so so
+first the the selection for the business
+again can be real or fictional could be
+your family business could be something
+else Okay. And usually you have to pick
+the type, right? It's going to be trade,
+just buy things and tell sell things.
+And uh if you want to go into you want
+to be more challenging, you can do
+manufacturings too. Okay? Or or both or
+even do services. You know, services
+also uh quite challenge because uh not
+not challenge but it require a different
+uh handling of the stock because usually
+you don't keep track of how many
+services you have in your warehouse. But
+can be a little bit more can be
+different. Okay. like hotel you want to
+do hotel that that's possible okay you
+know uh basic process flow okay from
+purchase delivery uh cash collection
+things like that all right and uh if you
+want to be uh I guess you know if you
+want to base your company in Thailand
+you don't have to do anything much
+because I set it up uh the the system
+based on Thai currency and and the Thai
+um I guess the the local the local for
+for Thailand uh if you want to do some
+uh any other currency uh the system
+supported. Uh you have to do a little
+more customization at the beginning like
+what currency should be uh the country
+local and things like that. Uh feel free
+to ask me you know outside the hours to
+to to help you set up uh to tell you the
+truth. I haven't tried that myself but I
+you know I I'm willing to give it a try
+if you want to maybe set your company uh
+for like other countries based on other
+countries. you know and and you know
+what I can do is also to set up the new
+system for you uh right at the beginning
+that based on another local that will be
+another way to go because when I set up
+your the the site for you I have to pick
+the the country first and I pick
+Thailand for obvious reason but I can
+always pick another country if you want
+and actually that will be uh that might
+be interesting to see you know what you
+uh came up with with the uh the other
+local okay so talk to me about that.
+Okay. All right. Uh so master data setup
+uh basically company uh right now you
+know in all the sites there has to be
+one company uh as a default but if you
+want to do multi- company there's
+nothing prevent you from doing that you
+can just add new company each company
+will have a different uh accounting
+ledger stock ledger and everything
+separated although it's in the same uh I
+guess the same application you can do
+multi-comp business too okay uh cost
+center and project uh we'll go to uh
+cost center I mentioned uh already last
+time but hopefully we'll have time to go
+to projects uh maybe next time if uh HR
+module went well okay if not you know
+doesn't doesn't it's not that important
+I guess for for this class okay uh you
+probably should do items and warehouse
+uh which is which we will talk about
+today it's a stock module okay and then
+customer and supplier and uh I recommend
+trying to dive into HR a little bit
+because HR is probably the most
+complicated of all. Human is very
+complicated. Okay. So, uh try try try uh
+to some extent I would I would I would
+say. Okay. All right. Um and then you
+know uh for especially for this class
+which is accountant right. So I want you
+to pay attention to the accounting
+ledger and reports you know and all of
+this maybe you should mention that after
+you do this operation and then what are
+the uh the results in terms of the
+reports financial reports that you found
+and whether it you know you expect
+something like this or or not okay and
+if you know if there's something else
+that you want and it's not available
+then maybe you can uh you can discuss
+you know I'm I'm very interested to see
+what your findings are. Okay. And again
+determine if the report is uh is
+accurate or not. Right. And then is
+there any room for mistakes or fraud?
+Right. Because usually ERP is built in
+such a way that it pre it makes it make
+the process easier you know like rather
+than just typing everything into the
+journal entry which required a lot of
+you know concentration to make things
+correct right everything's go through
+purchase order purchase invoice and
+things like that. That's the pro that is
+a process that make the accounting uh
+less daunting. But then maybe I'm
+interested to see if you identify a
+certain places where people can actually
+make mistakes. Okay. So that another
+thing if you you can comment on that
+that will be pretty awesome. Okay.
+All right. So the format for the
+presentation uh it would be in class and
+that's going to be we we have plenty of
+time. So I'm not going to put some time
+limit on you like a strict time limit.
+Okay. But just for the uh you know just
+for a number then maybe 15 15 to 20
+minutes would would suffice. Okay. I
+mean that's including questions and
+everything. So m so maybe I would say
+around you know no longer than 15
+minutes would be appropriate for most of
+the presentation. I I I saw longer than
+that yeah I I guess it will be uh too
+much right. And then uh the date would
+be 15 of January. So uh next week that
+would be no class obviously right and
+the week after that will be the last
+kind of like the the core uh the core
+the core information which is going to
+be HR module and then the week after so
+that's going to be the 15 uh the January
+15. Okay. And you know probably it's not
+going to take the whole class. So I
+might I might just throw in you know a
+little customization technique for the
+uh system in the end but I want you to
+you know spend the time uh you know
+talking about what you found that that's
+the main uh topic for that uh particular
+class. Okay. And and 15th of January
+will be the last week that we're
+together. So then the week after that
+will be the new instructor that will be
+giving you SAP tutorial. It will be
+nice. Actually, if I have time, I will
+come and sit in because I want to see
+what's the difference between, you know,
+like something like open source ERP
+compared to SAP because I I don't I
+never had a chance to do it because I I
+cannot pay for it. It's too expensive.
+So, I never use it. So, I'm kind of
+interested to see okay if I have time,
+right? Okay. Um and then uh I I so so I
+guess I I want to ask you this because
+uh it would be nice if you can present
+from the central laptop. For example, my
+laptop. So if you can if you can you
+know can you put everything into usually
+Canva like including if you have video
+and everything just put it online and
+then just send me the link uh and then
+I'll just open the format on my laptop.
+If you don't have any special
+requirement I uh I'm I'm asking you if
+that's uh that's okay that's an okay
+format for you present from my laptop.
+Okay. And in that way uh I can uh record
+the screen and your voice for uh
+internal review because I think the uh
+the the head of the department want
+probably want some you know record of
+your performance. So I will ask you so
+this one will not be shared. Okay just
+for internal review okay so that that's
+why it will be better to present from
+the central laptop instead of your
+laptop. Okay. So no no your face will
+not be on the video just the screen and
+your voice that's all. Okay. Right.
+Good.
+Okay. And uh after you uh do the
+presentation maybe uh there are
+something you have to submit for to me.
+So you know you're going to have the
+live ERP next instance. So you don't
+have to submit anything because you are
+working on the live instance anyway. But
+then that's for me to review. Okay. Uh
+and if you made presentation can you
+make into PDF? Send it to me. uh the uh
+I guess um I don't want to uh be dealing
+with Canva. It's just too complicated.
+So if we only have seven students, just
+uh send me through Microsoft Team chat.
+That will be suffice. Okay. So uh at
+some point after presentation, you can
+send me you can even send me before uh
+but I I will need the uh the
+presentation slide, you know. Uh as PDF
+would be the the best way. Okay. All
+right. And then how do I evaluate this
+uh this particular work? Uh that will be
+business scenario. Okay, 20% and then
+the master data. Okay, so make sure it
+looks you know somewhat realistic, you
+know, not just like customer A which is
+very fictional, right? So try try to be
+as realistic as you want as you can be
+and then the uh the the the process that
+you simulate like the sale then purchase
+and things like that. Okay. And then uh
+I'm also looking for your analysis of
+the accounting to see if you uh can
+relate what you are doing back to
+whatever you learned your expertise so
+far. So I'm I'm I'm interested to see
+that and also just the not maybe not the
+team work because this is individual
+project but just the presentation
+quality overall. Okay.
+Okay. So uh if you ever run into a
+problem and you want to reset your ERP
+instance so feel free to contact me. So
+I guess for me the best way uh would be
+through the uh Microsoft team chat.
+Okay. Just mention that you are from
+this class and I can do uh I can set
+things for you. Okay. Uh yeah I think
+that's for the presentation. So you do
+have couple weeks to do. I just want to
+let you know uh in advance because we're
+going to have like new year stuff. So
+you know spend some time celebrating but
+think about ERP just for a little bit
+that will be uh that would be awesome.
+Okay
+team work
+&gt;&gt; uh sorry team work I should delete that.
+No team work in individual project. Okay
+that that's that's the old one. Okay.
+Okay. Uh I guess uh if you have any
+question you can ask me anytime. Okay.
+But this just want to uh get it
+everything sorted out first. Okay.

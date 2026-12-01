@@ -1,0 +1,14 @@
+[project]
+name = "lectures-69"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nirand Pisutha-Arnond", email = "nnnpooh@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pytest-playwright>=0.10.0",
+]
+
+
