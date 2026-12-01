@@ -1,0 +1,14 @@
+flowchart TB
+  ACC[Accounting]:::m
+  SAL[Sales]:::m
+  PUR[Purchasing]:::m
+  INV[Inventory]:::m
+  DB[(Common Database)]:::db
+  MFG[Manufacturing]:::m
+  HR[HR & Payroll]:::m
+  CRM[CRM]:::m
+  PRJ[Projects]:::m
+  ACC & SAL & PUR & INV <--> DB
+  DB <--> MFG & HR & CRM & PRJ
+  classDef db fill:#D57E7E,stroke:#fff,color:#1b1b1b,font-weight:bold
+  classDef m fill:#3a3f4b,stroke:#D57E7E,color:#f2f2f2
