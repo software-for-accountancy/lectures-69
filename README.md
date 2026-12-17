@@ -1,3 +1,7 @@
+# VDO
+
+- [Youtube Playlist](https://www.youtube.com/playlist?list=PLU-UdLK1YadE)
+
 # Introduction to ERPNext
 
 - [HTML Slides](./src/T01_erpnext/T01.html)
