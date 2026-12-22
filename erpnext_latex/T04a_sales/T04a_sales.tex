@@ -35,7 +35,8 @@ billing and delivering in parts, customers who pay in instalments, and goods
 that come back.
 
 We continue where Chapter~3 ended: 500 pens and 950 pencils in the
-\texttt{Stores} warehouse, and 42,000 in cash.
+\texttt{Stores} warehouse, 43,000 in cash, and 750 still owed to Pencil
+Factory.
 
 % ══════════════════════════════════════════════════════════════════════════════
 \section{The Sales Cycle}
@@ -115,8 +116,7 @@ The Stock Summary shows the quantity of each item in each warehouse.
 \begin{notebox}
   The valuation rate includes everything that went into the stock: the
   purchase price of every receipt (averaged when prices differ) and, later,
-  costs such as freight. The rejected pencils have a valuation of 0
-  (Chapter~3).
+  costs such as freight.
 \end{notebox}
 
 % ══════════════════════════════════════════════════════════════════════════════
@@ -375,9 +375,10 @@ every unpaid invoice \badge{1} with its age in days and ageing buckets (0--30,
 % ══════════════════════════════════════════════════════════════════════════════
 \section{Returns and Credit Notes}
 
-Pen Shop brings back 5 pens from the first delivery. A return has two sides:
-the goods come back (\emph{Sales Return}) and the customer gets money or
-credit back (\emph{Credit Note}).
+Pen Shop brings back 5 pens from the first delivery. As with purchase returns
+in Chapter~3, a return has two sides: the goods come back (\emph{Sales
+Return}, made from the Delivery Note) and the customer gets money or credit
+back (\emph{Credit Note}, made from the Sales Invoice).
 
 \subsection{The goods: Sales Return}
 
@@ -508,10 +509,10 @@ against this new invoice.
     \toprule
     \textbf{Account} & \textbf{Balance} \\
     \midrule
-    Cash                           & 44,600 Dr \\
+    Cash                           & 45,600 Dr \\
     Debtors                        &    600 Dr \\
     Stock In Hand                  &  8,400 Dr \\
-    Stock Received But Not Billed  &    250 Dr \\
+    Creditors                      &    750 Cr \\
     Capital Stock                  & 30,000 Cr \\
     John                           & 20,000 Cr \\
     Sales                          &  3,200 Cr \\
@@ -527,13 +528,12 @@ against this new invoice.
     \midrule
     Pen    & Stores             & 365 \\
     Pencil & Stores             & 950 \\
-    Pencil & rejected warehouse &  50 \\
     \bottomrule
   \end{tabular}
 \end{center}
 
-Open documents: the 600 invoice is unpaid, and the second Sales Order still
-has 25 pens to deliver. The next chapter adds taxes and other charges to
+Open documents: the 600 sales invoice is unpaid, the second Sales Order still
+has 25 pens to deliver, and we still owe Pencil Factory 750 from Chapter~3. The next chapter adds taxes and other charges to
 sales and purchases.
 
 % ══════════════════════════════════════════════════════════════════════════════

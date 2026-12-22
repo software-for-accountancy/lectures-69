@@ -170,8 +170,8 @@ localisation apps fill the gaps. Ask students what exists for their country.
 - Period Closing Voucher shown unsaved (fiscal year, Retained Earnings).
 
 ## End state (verified)
-Cash 39,248 Dr; Debtors 600 Dr; Stock In Hand 9,325 Dr; SRBNB 250 Dr; VAT 14 Cr;
-WHT Payable 150 Cr; Capital Stock 30,000 Cr; John 20,000 Cr; Sales 3,734 Cr;
-Service 2,550 Cr; COGS 1,525 Dr; Cleaning Expense 5,000 Dr; Office Rent 500 Dr.
-Stock: Pen 360, Pencil 947 (Stores), Pencil 50 (rejected).
+Cash 40,248 Dr; Debtors 600 Dr; Creditors 750 Cr; Stock In Hand 9,325 Dr; SRBNB 0;
+VAT 14 Cr; WHT Payable 150 Cr; Capital Stock 30,000 Cr; John 20,000 Cr;
+Sales 3,734 Cr; Service 2,550 Cr; COGS 1,525 Dr; Cleaning Expense 5,000 Dr;
+Office Rent 500 Dr. Stock: Pen 360, Pencil 947 (Stores).
 Accounting dimensions enabled; POS profile Cashier 1; cost center Department 1.

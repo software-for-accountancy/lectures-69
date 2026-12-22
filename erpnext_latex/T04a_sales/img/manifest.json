@@ -9,7 +9,7 @@
   },
   "stock-summary": {
     "title": "Stock Summary",
-    "caption": "Stock Summary: 500 pens and 950 pencils in \\textbf{Stores}, plus the 50 rejected pencils from Chapter 3 in their own warehouse.",
+    "caption": "Stock Summary: 500 pens and 950 pencils in \\textbf{Stores}. The 50 rejected pencils went back to the supplier in Chapter 3.",
     "labels": []
   },
   "stock-balance-generate": {

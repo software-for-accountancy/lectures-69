@@ -9,14 +9,14 @@
   },
   "pr2-partial": {
     "title": "Partial receipt: 900 of 1,000",
-    "caption": "Only 900 of the 1,000 pencils are accepted on the first delivery.",
+    "caption": "Only 900 of the 1,000 pencils arrive with the first delivery.",
     "labels": [
       "1"
     ]
   },
   "po-list-partial": {
     "title": "Purchase Order 90\\% received",
-    "caption": "The second Purchase Order is still \\textbf{To Receive}: 90\\% has been received.",
+    "caption": "The second Purchase Order is fully billed but still \\textbf{To Receive}: 90\\% has arrived.",
     "labels": [
       "1"
     ]
@@ -31,14 +31,6 @@
   "pr3-rejected": {
     "title": "Accepted and rejected quantities",
     "caption": "Accept 50 and reject 50. Accepted + rejected must equal the quantity delivered.",
-    "labels": [
-      "1",
-      "2"
-    ]
-  },
-  "pr3-sle-menu": {
-    "title": "Opening the stock ledger",
-    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Stock Ledger}.",
     "labels": [
       "1",
       "2"
@@ -351,6 +343,175 @@
       "2",
       "3",
       "4"
+    ]
+  },
+  "buying-settings-rejected": {
+    "title": "Rejected goods are not billed",
+    "caption": "Search for \\textbf{Buying Settings} and untick \\textbf{Bill for rejected quantity in Purchase Invoice}: rejected goods go back to the supplier, so nobody will bill us for them. Save.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pr3-create-return": {
+    "title": "Creating a Purchase Return",
+    "caption": "The receipt is \\badge{1} \\textbf{Completed}. To send the rejected 50 back: \\badge{2} \\textbf{Create} $\\rightarrow$ \\badge{3} \\textbf{Purchase Return}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "pr-return-prompt": {
+    "title": "Return from the rejected warehouse",
+    "caption": "Keep \\badge{1} \\textbf{Return Qty from Rejected Warehouse} ticked and click \\badge{2} \\textbf{Make Return Entry}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pr-return-items": {
+    "title": "The Purchase Return",
+    "caption": "A Purchase Return is a Purchase Receipt with a \\badge{1} \\textbf{negative} quantity, taken from \\badge{2} the rejected warehouse.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pr-return-sle-menu": {
+    "title": "Opening the stock ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Stock Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pr-return-sle": {
+    "title": "Purchase Return: stock ledger",
+    "caption": "Stock Ledger: the 50 rejected pencils leave the rejected warehouse. Their value is 0, so the return makes no accounting entries.",
+    "labels": []
+  },
+  "pi-create-debit-note": {
+    "title": "Creating a Debit Note",
+    "caption": "Open the invoice we still owe 1,000 on: \\textbf{Create} $\\rightarrow$ \\textbf{Return / Debit Note}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-header": {
+    "title": "Debit Note",
+    "caption": "A Debit Note is a Purchase Invoice with \\badge{1} \\textbf{Is Return (Debit Note)} ticked and \\badge{2} \\textbf{Return Against} the original invoice. Untick \\badge{3} \\textbf{Update Outstanding for Self}, so the credit reduces what we owe on that invoice.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "dn-items": {
+    "title": "Debit Note quantity",
+    "caption": "Only the 50 rejected pencils: $-50 \\times 5 = -250$. Leave \\textbf{Update Stock} unticked --- the goods already went back with the Purchase Return.",
+    "labels": [
+      "1"
+    ]
+  },
+  "dn-gl-menu": {
+    "title": "Opening the accounting ledger",
+    "caption": "Open \\textbf{View} $\\rightarrow$ \\textbf{Accounting Ledger}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "dn-gl": {
+    "title": "Debit Note: ledger entries",
+    "caption": "The Debit Note clears the 250 left in \\textbf{Stock Received But Not Billed} and lowers \\textbf{Creditors}: we owe the supplier 250 less.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "po2-close": {
+    "title": "Closing the Purchase Order",
+    "caption": "After the return the order is \\badge{1} \\textbf{To Receive} again: 50 pencils never arrived in good condition. We won't receive them, so \\badge{2} \\textbf{Status} $\\rightarrow$ \\badge{3} \\textbf{Close}.",
+    "labels": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "gl-srbnb": {
+    "title": "Stock Received But Not Billed is clear",
+    "caption": "The General Ledger filtered by \\textbf{Stock Received But Not Billed}: every receipt and every invoice has been matched. The balance is zero.",
+    "labels": []
+  },
+  "po2-update-items-btn": {
+    "title": "Update Items",
+    "caption": "The supplier offers the full batch of 1,000. A submitted order can still be changed with \\textbf{Update Items}, as long as nothing has been received or billed.",
+    "labels": [
+      "1"
+    ]
+  },
+  "po2-update-items": {
+    "title": "Changing the quantity",
+    "caption": "Change the quantity to 1,000 and click \\textbf{Update}.",
+    "labels": [
+      "1",
+      "2"
+    ]
+  },
+  "pi2-partial": {
+    "title": "The first supplier invoice",
+    "caption": "The supplier bills 600 pencils first (3,000).",
+    "labels": [
+      "1"
+    ]
+  },
+  "po2-partly-billed": {
+    "title": "Purchase Order partly billed",
+    "caption": "The order knows that only part of it has been billed.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pi3-rest": {
+    "title": "The second supplier invoice",
+    "caption": "The second invoice from the order is pre-filled with the 400 pencils not yet billed (2,000).",
+    "labels": [
+      "1"
+    ]
+  },
+  "pe-partial": {
+    "title": "Paying part of an invoice",
+    "caption": "We pay only 1,000 of the 2,000 now: change \\textbf{Paid Amount}.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pi3-partly-paid": {
+    "title": "Invoice partly paid",
+    "caption": "The second invoice is \\textbf{Partly Paid}: we still owe 1,000.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pi-list": {
+    "title": "Purchase Invoice list",
+    "caption": "The Purchase Invoice list shows each invoice's status: Paid, Partly Paid or Unpaid.",
+    "labels": []
+  },
+  "ap": {
+    "title": "Accounts Payable",
+    "caption": "\\textbf{Accounts Payable}: the second pencil invoice still has 1,000 open, with its age in days.",
+    "labels": [
+      "1"
+    ]
+  },
+  "pi3-after-debit-note": {
+    "title": "Invoice after the Debit Note",
+    "caption": "The original invoice now has only 750 outstanding (1,000 $-$ 250).",
+    "labels": [
+      "1",
+      "2"
     ]
   }
 }

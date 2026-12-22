@@ -1,0 +1,15 @@
+{
+ "db_name": "_65bb5dc28aed8eeb",
+ "db_password": "yoPa8fsuzz1VCkMz",
+ "db_type": "mariadb",
+ "db_user": "_65bb5dc28aed8eeb",
+ "flow_server_secret": "ac7cd1135fd129c211505fb895695b3ad6685bcfe80ebac5",
+ "installed_apps": [
+  "frappe",
+  "erpnext",
+  "hrms"
+ ],
+ "maintenance_mode": 0,
+ "pause_scheduler": 0,
+ "server_script_enabled": true
+}

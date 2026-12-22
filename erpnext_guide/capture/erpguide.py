@@ -167,6 +167,15 @@ class Guide:
             f"document.addEventListener('DOMContentLoaded',()=>{{const s=document.createElement('style');"
             f"s.textContent={json.dumps(CLEAN_CSS)};document.head.appendChild(s);}});"
         )
+        # The desk shows a "New updates are available" dialog at random moments; close it whenever it appears.
+        self.ctx.add_init_script(
+            "document.addEventListener('DOMContentLoaded',()=>{new MutationObserver(()=>{"
+            "for (const t of document.querySelectorAll('.modal.show .modal-title')) {"
+            "  if (t.textContent.includes('New updates are available')) {"
+            "    const m = t.closest('.modal'); (m.querySelector('.btn-modal-close') || m).click();"
+            "    if (window.cur_dialog && cur_dialog.hide) cur_dialog.hide(); } }"
+            "}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class']});});"
+        )
         self.login()
         self.page: Page = self.ctx.new_page()
         self.page.set_default_timeout(15000)
@@ -204,6 +213,14 @@ class Guide:
         site = self.page.evaluate("frappe.boot.sitename")
         assert site == SITE, f"connected to site {site!r}, expected {SITE!r} — refusing to continue"
         self.settle()
+        self.close_update_notice()
+
+    def close_update_notice(self):
+        """Close the 'New updates are available' dialog the desk shows once per session."""
+        notice = self.page.locator(".modal.show .modal-title").filter(has_text="New updates are available")
+        if notice.count():
+            self.page.keyboard.press("Escape")
+            self.page.wait_for_timeout(400)
 
     def route(self, route: str):
         """Client-side navigation (no full reload), like clicking a link."""
@@ -251,6 +268,25 @@ class Guide:
     def open_tab(self, label: str):
         self.tab(label).click()
         self.settle()
+
+    def reveal(self, fieldname: str) -> Locator:
+        """Open the form tab (and collapsed section) that holds `fieldname`, and return the field."""
+        if not self.field(fieldname).count():
+            for label in self.js("() => [...document.querySelectorAll('.form-tabs .nav-link')]"
+                                 ".filter(e => e.offsetParent).map(e => e.innerText.trim())"):
+                self.open_tab(label)
+                if self.field(fieldname).count():
+                    break
+        self.js("""f => { const h = cur_frm.fields_dict[f].$wrapper.closest('.form-section').find('.section-head.collapsed');
+                          if (h.length) h.click(); }""", fieldname)
+        self.settle()
+        return self.field(fieldname)
+
+    def dismiss_message(self):
+        """Close an informational message dialog (not a confirmation) if one is open."""
+        if self.page.locator(".modal.show .modal-content:visible").count():
+            self.page.keyboard.press("Escape")
+            self.settle()
 
     def grid(self, table: str) -> Locator:
         return self.field(table)

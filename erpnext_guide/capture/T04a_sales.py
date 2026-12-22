@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from erpguide import BASE_URL, Guide, Mark, run_chapter, view_ledger  # noqa: E402
 
 TOPIC = "04a"
-START = "T03_C08_partial_and_rejected"  # last checkpoint of Chapter 03
+START = "T03_C10_return"  # last checkpoint of Chapter 03
 
 CUSTOMER = "Pen Shop"
 
@@ -100,8 +100,8 @@ def s1_stock(g: Guide):
                 title="Searching for Stock Summary",
                 caption="Before selling, check what is in the warehouse: search for \\textbf{Stock Summary}.")
     g.shot("stock-summary", [], crop="full", title="Stock Summary",
-           caption="Stock Summary: 500 pens and 950 pencils in \\textbf{Stores}, plus the 50 rejected pencils "
-                   "from Chapter 3 in their own warehouse.")
+           caption="Stock Summary: 500 pens and 950 pencils in \\textbf{Stores}. The 50 rejected pencils went "
+                   "back to the supplier in Chapter 3.")
 
     g.goto("/app/query-report/Stock Balance")
     g.settle(2500)

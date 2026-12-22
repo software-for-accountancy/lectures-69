@@ -1,16 +1,24 @@
-\contentsline {section}{\numberline {1}The Purchase Cycle}{3}{section.1}%
-\contentsline {section}{\numberline {2}Create a Supplier}{3}{section.2}%
-\contentsline {section}{\numberline {3}Create a Purchase Order}{6}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Send the order to the supplier}{11}{subsection.3.1}%
-\contentsline {section}{\numberline {4}Record the Supplier's Bill (Purchase Invoice)}{14}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Attach the original document}{16}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}What happened in the ledger?}{18}{subsection.4.2}%
-\contentsline {section}{\numberline {5}Pay the Supplier (Payment Entry)}{18}{section.5}%
-\contentsline {section}{\numberline {6}Receive the Goods (Purchase Receipt)}{21}{section.6}%
-\contentsline {subsection}{\numberline {6.1}The whole picture}{24}{subsection.6.1}%
-\contentsline {section}{\numberline {7}When Things Don't Go Perfectly}{26}{section.7}%
-\contentsline {subsection}{\numberline {7.1}Create the supplier from the order}{26}{subsection.7.1}%
-\contentsline {subsection}{\numberline {7.2}Partial receipt}{26}{subsection.7.2}%
-\contentsline {subsection}{\numberline {7.3}Rejected goods}{27}{subsection.7.3}%
-\contentsline {section}{\numberline {8}Where We Ended}{30}{section.8}%
-\contentsline {section}{\numberline {9}Exercises}{30}{section.9}%
+\contentsline {section}{\numberline {1}The Purchase Cycle}{4}{section.1}%
+\contentsline {section}{\numberline {2}Create a Supplier}{4}{section.2}%
+\contentsline {section}{\numberline {3}Create a Purchase Order}{7}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Send the order to the supplier}{12}{subsection.3.1}%
+\contentsline {section}{\numberline {4}Record the Supplier's Bill (Purchase Invoice)}{15}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Attach the original document}{17}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}What happened in the ledger?}{19}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Pay the Supplier (Payment Entry)}{19}{section.5}%
+\contentsline {section}{\numberline {6}Receive the Goods (Purchase Receipt)}{22}{section.6}%
+\contentsline {subsection}{\numberline {6.1}The whole picture}{25}{subsection.6.1}%
+\contentsline {section}{\numberline {7}When It Isn't All at Once}{27}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Create the supplier from the order}{27}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Change a submitted order}{27}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Two supplier invoices}{28}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Pay in instalments}{29}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Receive in parts}{30}{subsection.7.5}%
+\contentsline {subsection}{\numberline {7.6}Rejected goods}{31}{subsection.7.6}%
+\contentsline {section}{\numberline {8}Who Do We Still Owe?}{35}{section.8}%
+\contentsline {section}{\numberline {9}Returns and Debit Notes}{36}{section.9}%
+\contentsline {subsection}{\numberline {9.1}The goods: Purchase Return}{36}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}The money: Debit Note}{39}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Close the order}{43}{subsection.9.3}%
+\contentsline {section}{\numberline {10}Where We Ended}{44}{section.10}%
+\contentsline {section}{\numberline {11}Exercises}{44}{section.11}%

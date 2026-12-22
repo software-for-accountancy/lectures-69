@@ -1,10 +1,10 @@
 # Chapter 04a — Sales cycle (outline)
 
 Source: `_transciptions/sa69_04_ERPNext - Sales.en.txt` (first ~40% + returns)
-Start snapshot: `T03_C08_partial_and_rejected`  →  End snapshot: `T04a_C08_return` (= T04b START)
+Start snapshot: `T03_C10_return`  →  End snapshot: `T04a_C08_return` (= T04b START)
 Script: `erpnext_guide/capture/T04a_sales.py` (captured on v16.61)
 
-Stock at start (from T03): Pen 500 @ ฿10; Pencil 950 accepted + 50 rejected (valued at 0).
+Stock at start (from T03): Pen 500 @ ฿10; Pencil 950. Creditors 750 open (Pencil Factory).
 
 ## 0. The sales cycle (diagram, no screenshot)
 - Mirror of the purchase cycle: Sales Order → (money) Sales Invoice →
@@ -109,8 +109,7 @@ Stock at start (from T03): Pen 500 @ ฿10; Pencil 950 accepted + 50 rejected (v
 - Empty grid row: tabbing out of the last item cell adds a blank row (script removes it).
 
 ## End state (verified)
-Cash 44,600 Dr; Debtors 600 Dr (invoice of 600 unpaid); Stock In Hand 8,400 Dr;
-SRBNB 250 Dr; Sales 3,200 Cr; COGS 1,350 Dr; Capital Stock 30,000 Cr; John 20,000 Cr;
-Service 2,500 Cr; Office Rent 500 Dr.
-Stock: Pen 365 (Stores), Pencil 950 (Stores), Pencil 50 (rejected, Finished Goods).
+Cash 45,600 Dr; Debtors 600 Dr; Creditors 750 Cr; Stock In Hand 8,400 Dr; SRBNB 0;
+Sales 3,200 Cr; COGS 1,350 Dr; Capital Stock 30,000 Cr; John 20,000 Cr;
+Service 2,500 Cr; Office Rent 500 Dr. Stock: Pen 365, Pencil 950 (Stores).
 Open: SO2 has 25 pens to deliver; SO1 closed; SO3 completed.

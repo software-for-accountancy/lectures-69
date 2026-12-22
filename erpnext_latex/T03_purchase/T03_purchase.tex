@@ -370,10 +370,10 @@ full cycle:
 \end{patternbox}
 
 % ══════════════════════════════════════════════════════════════════════════════
-\section{When Things Don't Go Perfectly}
+\section{When It Isn't All at Once}
 
-Real deliveries are not always complete or perfect. Let us buy 1,000 pencils
-at 5 THB from a new supplier, and receive them in two parts.
+Real purchases change, arrive in parts and get paid in instalments. Let us buy
+pencils from a new supplier and see how ERPNext keeps track.
 
 \subsection{Create the supplier from the order}
 
@@ -382,22 +382,84 @@ On a new Purchase Order, type \texttt{Pencil Factory} in the \badge{1}
 Every link field works this way.
 \shot{po2-create-supplier}
 
-Finish the order (item \texttt{Pencil}, group \texttt{Products}, 1,000 $\times$
-5 THB), submit it, then create and submit the Purchase Invoice and the
-Payment Entry exactly as before.
+Finish the order --- item \texttt{Pencil} (group \texttt{Products}), 800
+$\times$ 5 THB --- and submit it.
 
-\subsection{Partial receipt}
+\subsection{Change a submitted order}
 
-Only 900 good pencils arrive. Create a Purchase Receipt from the order and set
-the \badge{1} \textbf{Accepted Quantity} to 900.
+\begin{enumerate}[leftmargin=*]
+  \item The supplier offers the full batch of 1,000. As long as nothing has
+        been received or billed, click \badge{1} \textbf{Update Items}.
+\end{enumerate}
+\shot{po2-update-items-btn}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Change \badge{1} the quantity to 1,000 and click \badge{2}
+        \textbf{Update}. No need to cancel and amend.
+\end{enumerate}
+\shot{po2-update-items}
+
+\subsection{Two supplier invoices}
+
+\begin{enumerate}[leftmargin=*]
+  \item The supplier bills in two parts. \textbf{Create} $\rightarrow$
+        \textbf{Purchase Invoice}, change \badge{1} the quantity to 600
+        (3,000), save and submit. Pay it in full (\textbf{Create}
+        $\rightarrow$ \textbf{Payment}, Cash).
+\end{enumerate}
+\shot{pi2-partial}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The order remembers \badge{1} that it is only partly billed.
+\end{enumerate}
+\shot{po2-partly-billed}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A second \textbf{Create} $\rightarrow$ \textbf{Purchase Invoice} is
+        pre-filled with \badge{1} the 400 pencils not yet billed (2,000).
+        Save and submit.
+\end{enumerate}
+\shot{pi3-rest}
+
+\subsection{Pay in instalments}
+
+\begin{enumerate}[leftmargin=*]
+  \item From the second invoice, \textbf{Create} $\rightarrow$
+        \textbf{Payment}. We pay only 1,000 now: change \badge{1}
+        \textbf{Paid Amount}. Save and submit.
+\end{enumerate}
+\shot{pe-partial}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The invoice is \badge{1} \textbf{Partly Paid}: we still owe 1,000.
+\end{enumerate}
+\shot{pi3-partly-paid}
+
+\subsection{Receive in parts}
+
+\begin{enumerate}[leftmargin=*]
+  \item Only 900 pencils arrive. Create a Purchase Receipt from the order and
+        set \badge{1} the \textbf{Accepted Quantity} to 900.
+\end{enumerate}
 \shot{pr2-partial}
 
-Back in the Purchase Order list, the order is \badge{1} still
-\textbf{To Receive}, and the \textbf{\% Received} bar shows 90\%. ERPNext
-keeps track of what is still outstanding.
+In the Purchase Order list the order is \badge{1} fully billed but still
+\textbf{To Receive}: the \textbf{\% Received} bar shows 90\%.
 \shot{po-list-partial}
 
 \subsection{Rejected goods}
+
+Before receiving the rest, check one setting. When goods are rejected, ERPNext
+by default still expects the supplier to bill us for them. Our supplier will
+take them back instead, so search for \textbf{Buying Settings} and untick
+\badge{1} \textbf{Bill for rejected quantity in Purchase Invoice}. Save.
+\shot{buying-settings-rejected}
+
+\begin{notebox}
+  With this option ticked, the receipt below would count the rejected pencils
+  as \emph{still to be billed} and stay \textbf{Partly Billed} forever, even
+  after the goods go back.
+\end{notebox}
 
 When the rest arrives, create another Purchase Receipt from the order. It is
 \badge{1} pre-filled with the 100 pencils still outstanding.
@@ -411,8 +473,6 @@ Warehouse}.
 \begin{warnbox}
   \begin{itemize}[nosep, leftmargin=*]
     \item Accepted + Rejected must equal the quantity delivered (100 here).
-          Entering 100 accepted \emph{and} 50 rejected gives an
-          over-receipt error.
     \item The rejected warehouse must be different from the accepted warehouse.
   \end{itemize}
 \end{warnbox}
@@ -424,11 +484,171 @@ The Stock Ledger shows the two warehouses: accepted pencils go to
 \begin{notebox}
   Rejected goods are recorded at \textbf{zero value}: only the 950 accepted
   pencils are added to \textbf{Stock In Hand}. We were billed for all 1,000,
-  so the 250 for the rejected pencils stays in \textbf{Stock Received But Not
-  Billed} until it is settled with the supplier (a return or a debit note).
-  If you want rejected goods valued too, tick \textbf{Set valuation rate for
-  rejected Materials} in \textbf{Buying Settings}.
+  so 250 is left in \textbf{Stock Received But Not Billed}. Section~\ref{sec:returns}
+  settles it.
 \end{notebox}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Who Do We Still Owe?}
+
+The Purchase Invoice list shows each invoice's status. The second pencil
+invoice is \textbf{Partly Paid}.
+\shot{pi-list}
+
+The \textbf{Accounts Payable} report (Accounts $\rightarrow$ Reports) lists
+every unpaid supplier invoice \badge{1} with its age in days and ageing
+buckets. This is the report you use to plan payments.
+\shot{ap}
+
+% ══════════════════════════════════════════════════════════════════════════════
+\section{Returns and Debit Notes}
+\label{sec:returns}
+
+The 50 defective pencils go back to Pencil Factory, and we don't want to pay
+for them. As with sales returns (Chapter~4a), a return has two sides, each
+made from a different document:
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{p{2.2cm}p{4.6cm}p{3.6cm}}
+    \toprule
+    & \textbf{Made from} & \textbf{Document} \\
+    \midrule
+    The goods & the Purchase Receipt & Purchase Return \\
+    The money & the Purchase Invoice & Debit Note \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+\subsection{The goods: Purchase Return}
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the receipt with the rejected pencils. Thanks to the setting
+        above it is \badge{1} \textbf{Completed}. Choose \badge{2}
+        \textbf{Create} $\rightarrow$ \badge{3} \textbf{Purchase Return}.
+\end{enumerate}
+\shot{pr3-create-return}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Keep \badge{1} \textbf{Return Qty from Rejected Warehouse} ticked
+        and click \badge{2} \textbf{Make Return Entry}.
+\end{enumerate}
+\shot[0.7]{pr-return-prompt}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item The return is a Purchase Receipt with \badge{1} $-50$ pencils taken
+        from \badge{2} the rejected warehouse. Save and submit.
+\end{enumerate}
+\shot{pr-return-items}
+
+The pencils leave the rejected warehouse. They were valued at 0, so the
+return makes no accounting entries.
+\shot{pr-return-sle-menu}
+\shot{pr-return-sle}
+
+\subsection{The money: Debit Note}
+
+\begin{enumerate}[leftmargin=*]
+  \item Open the second pencil invoice --- the one we still owe 1,000 on ---
+        and choose \badge{1} \textbf{Create} $\rightarrow$ \badge{2}
+        \textbf{Return / Debit Note}.
+\end{enumerate}
+\shot{pi-create-debit-note}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item A Debit Note is a Purchase Invoice with \badge{1} \textbf{Is Return
+        (Debit Note)} ticked and \badge{2} \textbf{Return Against} the
+        original invoice. Untick \badge{3} \textbf{Update Outstanding for
+        Self}: the credit then reduces what we owe on that invoice.
+\end{enumerate}
+\shot{dn-header}
+
+\begin{notebox}
+  \textbf{What does ``Update Outstanding for Self'' do?} The Debit Note's
+  ledger lines are the same either way (Dr Creditors 250 / Cr Stock Received
+  But Not Billed 250). The option only decides \emph{which invoice} the 250 is
+  booked against, and so whose outstanding amount changes:
+
+  \smallskip
+  \renewcommand{\arraystretch}{1.25}
+  \begin{tabular}{@{}p{2.6cm}p{5.2cm}p{5.2cm}@{}}
+    & \textbf{Ticked} (default) & \textbf{Unticked} (what we do) \\
+    \hline
+    Original invoice & still 1,000 outstanding & 750 outstanding \\
+    Debit Note       & its own balance of $-250$ & 0 outstanding \\
+    Accounts Payable & two lines, 1,000 and $-250$ & one line, 750 \\
+    Afterwards       & match them with \textbf{Payment Reconciliation} & nothing more to do \\
+  \end{tabular}
+
+  \smallskip
+  Untick it when the original invoice still has at least the Debit Note's
+  amount open. If it doesn't (for example, the invoice is already paid),
+  ERPNext ticks it again by itself and shows a message: the credit then waits
+  as its own balance, for a refund or the next invoice. Chapter~4a shows that
+  case with a customer.
+\end{notebox}
+
+\begin{enumerate}[leftmargin=*, resume]
+  \item Change \badge{1} the quantity to $-50$. Leave \textbf{Update Stock}
+        unticked: the goods already went back. Save and submit.
+\end{enumerate}
+\shot{dn-items}
+\shot{dn-gl-menu}
+\shot{dn-gl}
+
+\begin{center}
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    \textbf{Account} & \textbf{Debit} & \textbf{Credit} \\
+    \midrule
+    Creditors                      & 250 & \\
+    Stock Received But Not Billed  &     & 250 \\
+    \bottomrule
+  \end{tabular}
+\end{center}
+
+The 250 that was waiting in Stock Received But Not Billed is cleared, and we
+owe the supplier 250 less. The original invoice now has \badge{2} only 750
+outstanding.
+\shot{pi3-after-debit-note}
+
+\begin{warnbox}
+  Make the Debit Note from the \textbf{Purchase Invoice}, not from the Purchase
+  Return. ERPNext also offers \textbf{Create} $\rightarrow$ \textbf{Debit Note}
+  on the return, but because the rejected pencils carry no value, that Debit
+  Note credits \textbf{Cost of Goods Sold} instead: costs look 250 lower and
+  the 250 stays stuck in Stock Received But Not Billed.
+\end{warnbox}
+
+\begin{notebox}
+  \textbf{Three ways to settle a Debit Note.} Here we \emph{reduce an unpaid
+  invoice}. If everything was already paid, the supplier can \emph{refund}
+  the money: from the Debit Note, \textbf{Create} $\rightarrow$
+  \textbf{Payment} (type \textbf{Receive}). Or the supplier keeps it as
+  \emph{credit for the next order}, matched later with \textbf{Payment
+  Reconciliation} --- Chapter~4a does this for a customer.
+\end{notebox}
+
+\begin{notebox}
+  Goods that were \emph{accepted} and turn out faulty later are returned the
+  same way. The only difference: they have a value, so the Purchase Return
+  also moves that value out of \textbf{Stock In Hand}.
+\end{notebox}
+
+\subsection{Close the order}
+
+\begin{enumerate}[leftmargin=*]
+  \item After the return, the Purchase Order is \badge{1} \textbf{To
+        Receive} again: 50 pencils never arrived in good condition. We won't
+        receive them, so \badge{2} \textbf{Status} $\rightarrow$ \badge{3}
+        \textbf{Close}.
+\end{enumerate}
+\shot{po2-close}
+
+Finally, the General Ledger filtered by \textbf{Stock Received But Not Billed}
+shows a balance of zero: every receipt has been matched by an invoice.
+\shot{gl-srbnb}
 
 % ══════════════════════════════════════════════════════════════════════════════
 \section{Where We Ended}
@@ -439,10 +659,10 @@ The Stock Ledger shows the two warehouses: accepted pencils go to
     \toprule
     \textbf{Account} & \textbf{Balance} \\
     \midrule
-    Cash                           & 42,000 Dr \\
+    Cash                           & 43,000 Dr \\
     Stock In Hand                  &  9,750 Dr \\
-    Stock Received But Not Billed  &    250 Dr \\
-    Creditors                      &      0    \\
+    Stock Received But Not Billed  &      0    \\
+    Creditors                      &    750 Cr \\
     Capital Stock                  & 30,000 Cr \\
     John                           & 20,000 Cr \\
     Service                        &  2,500 Cr \\
@@ -456,12 +676,12 @@ The Stock Ledger shows the two warehouses: accepted pencils go to
     \midrule
     Pen    & Stores            & 500 \\
     Pencil & Stores            & 950 \\
-    Pencil & rejected warehouse &  50 \\
     \bottomrule
   \end{tabular}
 \end{center}
 
-The next chapter sells some of these pens and pencils.
+Still open: the second pencil invoice has 750 left to pay. The next chapter
+sells some of these pens and pencils.
 
 % ══════════════════════════════════════════════════════════════════════════════
 \section{Exercises}

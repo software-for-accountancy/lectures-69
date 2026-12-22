@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.1)  1 DEC 2026 14:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.1)  22 DEC 2026 13:12
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -909,7 +909,7 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 <img/stock-summary-search.png, id=241, 2890.8pt x 843.15pt>
 File: img/stock-summary-search.png Graphic file (type png)
 <use img/stock-summary-search.png>
-Package pdftex.def Info: img/stock-summary-search.png  used on input line 96.
+Package pdftex.def Info: img/stock-summary-search.png  used on input line 97.
 (pdftex.def)             Requested size: 432.48051pt x 126.13254pt.
  [4
 
@@ -917,12 +917,12 @@ Package pdftex.def Info: img/stock-summary-search.png  used on input line 96.
 <img/stock-summary.png, id=252, 2890.8pt x 1806.75pt>
 File: img/stock-summary.png Graphic file (type png)
 <use img/stock-summary.png>
-Package pdftex.def Info: img/stock-summary.png  used on input line 99.
+Package pdftex.def Info: img/stock-summary.png  used on input line 100.
 (pdftex.def)             Requested size: 432.48051pt x 270.28401pt.
 <img/stock-balance-generate.png, id=253, 2890.8pt x 843.15pt>
 File: img/stock-balance-generate.png Graphic file (type png)
 <use img/stock-balance-generate.png>
-Package pdftex.def Info: img/stock-balance-generate.png  used on input line 106
+Package pdftex.def Info: img/stock-balance-generate.png  used on input line 107
 .
 (pdftex.def)             Requested size: 432.48051pt x 126.13254pt.
  [5 <./img/stock-summary-search.png (PNG copy)> <./img/stock-summary.png (PNG c
@@ -930,7 +930,7 @@ opy)>]
 <img/stock-balance.png, id=259, 2358.8125pt x 935.495pt>
 File: img/stock-balance.png Graphic file (type png)
 <use img/stock-balance.png>
-Package pdftex.def Info: img/stock-balance.png  used on input line 113.
+Package pdftex.def Info: img/stock-balance.png  used on input line 114.
 (pdftex.def)             Requested size: 432.48051pt x 171.50793pt.
 <img/selling-sidebar.png, id=260, 2890.8pt x 859.21pt>
 File: img/selling-sidebar.png Graphic file (type png)
@@ -1143,40 +1143,40 @@ Package pdftex.def Info: img/ar.png  used on input line 373.
 <img/dn-create-return.png, id=395, 2326.6925pt x 843.15pt>
 File: img/dn-create-return.png Graphic file (type png)
 <use img/dn-create-return.png>
-Package pdftex.def Info: img/dn-create-return.png  used on input line 388.
+Package pdftex.def Info: img/dn-create-return.png  used on input line 389.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
  [24 <./img/ar.png (PNG copy)> <./img/dn-create-return.png (PNG copy)>]
 <img/dn-return-items.png, id=401, 2326.6925pt x 1453.43pt>
 File: img/dn-return-items.png Graphic file (type png)
 <use img/dn-return-items.png>
-Package pdftex.def Info: img/dn-return-items.png  used on input line 394.
+Package pdftex.def Info: img/dn-return-items.png  used on input line 395.
 (pdftex.def)             Requested size: 432.48051pt x 270.14445pt.
 <img/dn-return-sle-menu.png, id=402, 2326.6925pt x 843.15pt>
 File: img/dn-return-sle-menu.png Graphic file (type png)
 <use img/dn-return-sle-menu.png>
-Package pdftex.def Info: img/dn-return-sle-menu.png  used on input line 397.
+Package pdftex.def Info: img/dn-return-sle-menu.png  used on input line 398.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
 <img/dn-return-sle.png, id=403, 2358.8125pt x 688.5725pt>
 File: img/dn-return-sle.png Graphic file (type png)
 <use img/dn-return-sle.png>
-Package pdftex.def Info: img/dn-return-sle.png  used on input line 398.
+Package pdftex.def Info: img/dn-return-sle.png  used on input line 399.
 (pdftex.def)             Requested size: 432.48051pt x 126.23868pt.
  [25 <./img/dn-return-items.png (PNG copy)> <./img/dn-return-sle-menu.png (PNG 
 copy)>]
 <img/dn-return-gl-menu.png, id=410, 2326.6925pt x 843.15pt>
 File: img/dn-return-gl-menu.png Graphic file (type png)
 <use img/dn-return-gl-menu.png>
-Package pdftex.def Info: img/dn-return-gl-menu.png  used on input line 402.
+Package pdftex.def Info: img/dn-return-gl-menu.png  used on input line 403.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
 <img/dn-return-gl.png, id=411, 2358.8125pt x 718.685pt>
 File: img/dn-return-gl.png Graphic file (type png)
 <use img/dn-return-gl.png>
-Package pdftex.def Info: img/dn-return-gl.png  used on input line 403.
+Package pdftex.def Info: img/dn-return-gl.png  used on input line 404.
 (pdftex.def)             Requested size: 432.48051pt x 131.75932pt.
 <img/si-create-credit-note.png, id=412, 2326.6925pt x 843.15pt>
 File: img/si-create-credit-note.png Graphic file (type png)
 <use img/si-create-credit-note.png>
-Package pdftex.def Info: img/si-create-credit-note.png  used on input line 412.
+Package pdftex.def Info: img/si-create-credit-note.png  used on input line 413.
 
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
  [26 <./img/dn-return-sle.png (PNG copy)> <./img/dn-return-gl-menu.png (PNG cop
@@ -1184,71 +1184,71 @@ y)> <./img/dn-return-gl.png (PNG copy)>]
 <img/cn-header.png, id=418, 2326.6925pt x 843.15pt>
 File: img/cn-header.png Graphic file (type png)
 <use img/cn-header.png>
-Package pdftex.def Info: img/cn-header.png  used on input line 419.
+Package pdftex.def Info: img/cn-header.png  used on input line 420.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
 <img/cn-items.png, id=419, 2326.6925pt x 1806.75pt>
 File: img/cn-items.png Graphic file (type png)
 <use img/cn-items.png>
-Package pdftex.def Info: img/cn-items.png  used on input line 426.
+Package pdftex.def Info: img/cn-items.png  used on input line 427.
 (pdftex.def)             Requested size: 432.48051pt x 335.81494pt.
  [27 <./img/si-create-credit-note.png (PNG copy)> <./img/cn-header.png (PNG cop
 y)>]
 <img/cn-message.png, id=426, 1218.5525pt x 503.8825pt>
 File: img/cn-message.png Graphic file (type png)
 <use img/cn-message.png>
-Package pdftex.def Info: img/cn-message.png  used on input line 435.
+Package pdftex.def Info: img/cn-message.png  used on input line 436.
 (pdftex.def)             Requested size: 341.43307pt x 141.18608pt.
 <img/cn-gl-menu.png, id=427, 2326.6925pt x 843.15pt>
 File: img/cn-gl-menu.png Graphic file (type png)
 <use img/cn-gl-menu.png>
-Package pdftex.def Info: img/cn-gl-menu.png  used on input line 439.
+Package pdftex.def Info: img/cn-gl-menu.png  used on input line 440.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
 <img/cn-gl.png, id=428, 2358.8125pt x 718.685pt>
 File: img/cn-gl.png Graphic file (type png)
 <use img/cn-gl.png>
-Package pdftex.def Info: img/cn-gl.png  used on input line 440.
+Package pdftex.def Info: img/cn-gl.png  used on input line 441.
 (pdftex.def)             Requested size: 432.48051pt x 131.75932pt.
  [28 <./img/cn-items.png (PNG copy)> <./img/cn-message.png (PNG copy)>]
 <img/recon-get.png, id=435, 2326.6925pt x 843.15pt>
 File: img/recon-get.png Graphic file (type png)
 <use img/recon-get.png>
-Package pdftex.def Info: img/recon-get.png  used on input line 454.
+Package pdftex.def Info: img/recon-get.png  used on input line 455.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
 
 [29 <./img/cn-gl-menu.png (PNG copy)> <./img/cn-gl.png (PNG copy)>]
 <img/recon-entries.png, id=441, 2326.6925pt x 1806.75pt>
 File: img/recon-entries.png Graphic file (type png)
 <use img/recon-entries.png>
-Package pdftex.def Info: img/recon-entries.png  used on input line 460.
+Package pdftex.def Info: img/recon-entries.png  used on input line 461.
 (pdftex.def)             Requested size: 432.48051pt x 335.81494pt.
 <img/recon-ticked.png, id=442, 2326.6925pt x 1806.75pt>
 File: img/recon-ticked.png Graphic file (type png)
 <use img/recon-ticked.png>
-Package pdftex.def Info: img/recon-ticked.png  used on input line 466.
+Package pdftex.def Info: img/recon-ticked.png  used on input line 467.
 (pdftex.def)             Requested size: 432.48051pt x 335.81494pt.
  [30 <./img/recon-get.png (PNG copy)> <./img/recon-entries.png (PNG copy)>]
 <img/recon-allocation.png, id=449, 2326.6925pt x 1806.75pt>
 File: img/recon-allocation.png Graphic file (type png)
 <use img/recon-allocation.png>
-Package pdftex.def Info: img/recon-allocation.png  used on input line 477.
+Package pdftex.def Info: img/recon-allocation.png  used on input line 478.
 (pdftex.def)             Requested size: 432.48051pt x 335.81494pt.
  [31 <./img/recon-ticked.png (PNG copy)>]
 <img/pe-after-credit.png, id=456, 2326.6925pt x 1238.6275pt>
 File: img/pe-after-credit.png Graphic file (type png)
 <use img/pe-after-credit.png>
-Package pdftex.def Info: img/pe-after-credit.png  used on input line 484.
+Package pdftex.def Info: img/pe-after-credit.png  used on input line 485.
 (pdftex.def)             Requested size: 432.48051pt x 230.21979pt.
  [32 <./img/recon-allocation.png (PNG copy)> <./img/pe-after-credit.png (PNG co
 py)>]
 <img/so1-close.png, id=462, 2326.6925pt x 843.15pt>
 File: img/so1-close.png Graphic file (type png)
 <use img/so1-close.png>
-Package pdftex.def Info: img/so1-close.png  used on input line 499.
+Package pdftex.def Info: img/so1-close.png  used on input line 500.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
 <img/so1-closed.png, id=463, 2326.6925pt x 843.15pt>
 File: img/so1-closed.png Graphic file (type png)
 <use img/so1-closed.png>
-Package pdftex.def Info: img/so1-closed.png  used on input line 500.
+Package pdftex.def Info: img/so1-closed.png  used on input line 501.
 (pdftex.def)             Requested size: 432.48051pt x 156.71362pt.
  [33 <./img/so1-close.png (PNG copy)> <./img/so1-closed.png (PNG copy)>] [34] (
 ./T04a_sales.aux)
@@ -1276,7 +1276,7 @@ sr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></us
 r/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr
 /local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb></usr/
 local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb>
-Output written on T04a_sales.pdf (34 pages, 6491809 bytes).
+Output written on T04a_sales.pdf (34 pages, 6488967 bytes).
 PDF statistics:
  551 PDF objects out of 1000 (max. 8388607)
  433 compressed objects within 5 object streams

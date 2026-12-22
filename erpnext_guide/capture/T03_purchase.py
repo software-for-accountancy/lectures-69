@@ -10,6 +10,7 @@ erpnext_latex/T03_purchase/T03_purchase.tex.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -245,8 +246,24 @@ def s5b_chart_of_accounts(g: Guide):
         g.page.set_viewport_size({"width": 1440, "height": 900})
 
 
-def s6_partial_and_rejected(g: Guide):
-    # Second Purchase Order — create the supplier from the link field this time.
+def pencil_docs(g: Guide, doctype: str, **filters) -> list[str]:
+    """Names of submitted Pencil Factory documents, oldest first."""
+    flt = [["supplier", "=", "Pencil Factory"], ["docstatus", "=", 1]] + [[k, "=", v] for k, v in filters.items()]
+    r = g.ctx.request.get(f"{BASE_URL}/api/resource/{doctype}", params={
+        "filters": json.dumps(flt), "order_by": "creation asc", "limit_page_length": 50})
+    return [d["name"] for d in r.json()["data"]]
+
+
+def gl_for_account(g: Guide, account: str):
+    g.goto("/app/query-report/General Ledger")
+    g.settle(2000)
+    g.js("(a) => frappe.query_report.set_filter_value('account', [a])", account)
+    g.settle(2500)
+    g.page.locator(".dt-row:visible").first.wait_for()
+
+
+def s6_partial(g: Guide):
+    # A second Purchase Order — create the supplier and the item from the link fields.
     g.goto("/app/purchase-order/new")
     inp = g.input("supplier")
     g.type_link(inp, "Pencil Factory")
@@ -270,35 +287,94 @@ def s6_partial_and_rejected(g: Guide):
     g.set_link("item_group", "Products")
     g.button("Save").click()
     g.settle(1200)
-    g.set_grid("items", 1, "qty", 1000)
+    g.set_grid("items", 1, "qty", 800)
     g.set_grid("items", 1, "rate", 5)
     g.page.keyboard.press("Escape")
     g.save()
     g.submit()
     po2 = g.docname()
 
-    # Invoice + payment (happy path, no screenshots needed).
+    # Change the submitted order: 800 -> 1,000.
+    g.top()
+    upd = g.page.locator(".page-head:visible button").filter(has_text=re.compile(r"^\s*Update Items\s*$")).first
+    g.shot("po2-update-items-btn", [Mark(upd, "1")], title="Update Items",
+           caption="The supplier offers the full batch of 1,000. A submitted order can still be changed with "
+                   "\\textbf{Update Items}, as long as nothing has been received or billed.")
+    upd.click()
+    g.settle(1000)
+    dlg = g.page.locator(".modal.show .modal-content").last
+    qty = dlg.locator('.grid-row[data-idx="1"] [data-fieldname="qty"]').first
+    qty.click()
+    qi = qty.locator("input:visible").first
+    qi.fill("1000")
+    qi.press("Tab")
+    g.settle()
+    g.shot("po2-update-items", [Mark(qty, "1"), Mark(g.button("Update"), "2")], crop=dlg,
+           title="Changing the quantity", caption="Change the quantity to 1,000 and click \\textbf{Update}.")
+    g.button("Update").click()
+    g.settle(2000)
+
+    # Bill in two parts.
     g.open_group("Create"); g.group_item("Purchase Invoice").click(); g.settle(1500)
+    g.set_grid("items", 1, "qty", 600)
+    g.page.keyboard.press("Escape")
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("pi2-partial", [Mark(g.grid_cell("items", 1, "qty"), "1")], title="The first supplier invoice",
+           caption="The supplier bills 600 pencils first (3,000).")
     g.save(); g.submit()
     g.open_group("Create"); g.group_item("Payment").click(); g.settle(1500)
     g.set_link("mode_of_payment", "Cash")
     g.save(); g.submit()
 
-    # First receipt: only 900 accepted.
+    g.goto(f"/app/purchase-order/{po2}")
+    g.top()
+    g.shot("po2-partly-billed", [Mark(g.status(), "1")], title="Purchase Order partly billed",
+           caption="The order knows that only part of it has been billed.")
+    g.open_group("Create"); g.group_item("Purchase Invoice").click(); g.settle(1500)
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("pi3-rest", [Mark(g.grid_cell("items", 1, "qty"), "1")], title="The second supplier invoice",
+           caption="The second invoice from the order is pre-filled with the 400 pencils not yet billed (2,000).")
+    g.save(); g.submit()
+
+    # Pay the second invoice in instalments: 1,000 now.
+    g.open_group("Create"); g.group_item("Payment").click(); g.settle(1500)
+    g.set_link("mode_of_payment", "Cash")
+    g.set_value("paid_amount", 1000)
+    g.field("paid_amount").scroll_into_view_if_needed()
+    g.shot("pe-partial", [Mark(g.field("paid_amount"), "1")], title="Paying part of an invoice",
+           caption="We pay only 1,000 of the 2,000 now: change \\textbf{Paid Amount}.")
+    g.save(); g.submit()
+    pi3 = pencil_docs(g, "Purchase Invoice", is_return=0)[1]
+    g.goto(f"/app/purchase-invoice/{pi3}")
+    g.top()
+    g.shot("pi3-partly-paid", [Mark(g.status(), "1")], title="Invoice partly paid",
+           caption="The second invoice is \\textbf{Partly Paid}: we still owe 1,000.")
+
+    # Receive in parts: 900 now.
     g.goto(f"/app/purchase-order/{po2}")
     g.open_group("Create"); g.group_item("Purchase Receipt").click(); g.settle(1500)
     g.set_grid("items", 1, "qty", 900)
     g.page.keyboard.press("Escape")
     g.shot("pr2-partial", [Mark(g.grid_cell("items", 1, "qty"), "1")],
-           title="Partial receipt: 900 of 1,000", caption="Only 900 of the 1,000 pencils are accepted on the first delivery.")
+           title="Partial receipt: 900 of 1,000", caption="Only 900 of the 1,000 pencils arrive with the first delivery.")
     g.save(); g.submit()
 
     g.goto("/app/purchase-order")
     row = g.page.locator(".list-row-container:visible, .list-row:visible").filter(has_text="Pencil Factory").first
     g.shot("po-list-partial", [Mark(row, "1")], crop="main",
-           title="Purchase Order 90\\% received", caption="The second Purchase Order is still \\textbf{To Receive}: 90\\% has been received.")
+           title="Purchase Order 90\\% received", caption="The second Purchase Order is fully billed but still \\textbf{To Receive}: 90\\% has arrived.")
 
-    # Second receipt: remaining 100 → 50 accepted, 50 rejected.
+    # The supplier won't bill us for rejected goods, so they must not count as "to be billed".
+    g.goto("/app/buying-settings")
+    opt = g.reveal("bill_for_rejected_quantity_in_purchase_invoice")
+    g.set_check("bill_for_rejected_quantity_in_purchase_invoice", False)
+    g.shot("buying-settings-rejected", [Mark(opt, "1")],
+           title="Rejected goods are not billed",
+           caption="Search for \\textbf{Buying Settings} and untick \\textbf{Bill for rejected quantity in Purchase "
+                   "Invoice}: rejected goods go back to the supplier, so nobody will bill us for them. Save.")
+    g.save()
+
+    # The rest: 50 accepted, 50 rejected.
     g.goto(f"/app/purchase-order/{po2}")
     g.open_group("Create"); g.group_item("Purchase Receipt").click(); g.settle(1500)
     g.field("items").scroll_into_view_if_needed()
@@ -317,8 +393,116 @@ def s6_partial_and_rejected(g: Guide):
                 title="Stock ledger: accepted and rejected pencils", caption="Stock Ledger: accepted and rejected pencils go into different warehouses.")
 
 
+def s7_payable(g: Guide):
+    g.goto("/app/purchase-invoice")
+    g.settle(1200)
+    g.shot("pi-list", [], crop="main", title="Purchase Invoice list",
+           caption="The Purchase Invoice list shows each invoice's status: Paid, Partly Paid or Unpaid.")
+    g.goto("/app/query-report/Accounts Payable")
+    g.settle(2500)
+    g.page.locator(".dt-row:visible").first.wait_for()
+    g.shot("ap", [Mark(g.report_row("Pencil Factory", "Party"), "1", pad=-2)], crop=g.report_area(), scroll=False,
+           within=g.page.locator(".dt-scrollable:visible").first, title="Accounts Payable",
+           caption="\\textbf{Accounts Payable}: the second pencil invoice still has 1,000 open, with its age in days.")
+
+
+def s8_return(g: Guide):
+    r = g.ctx.request.get(f"{BASE_URL}/api/resource/Purchase Receipt", params={
+        "filters": json.dumps([["Purchase Receipt Item", "rejected_qty", ">", 0], ["docstatus", "=", 1], ["is_return", "=", 0]]),
+        "limit_page_length": 1})
+    pr = r.json()["data"][0]["name"]
+    pi3 = pencil_docs(g, "Purchase Invoice", is_return=0)[1]
+    po2 = pencil_docs(g, "Purchase Order")[0]
+
+    # 1. The goods: return the rejected pencils from the receipt.
+    g.goto(f"/app/purchase-receipt/{pr}")
+    g.top()
+    btn = g.open_group("Create")
+    item = g.group_item("Purchase Return")
+    g.shot("pr3-create-return", [Mark(g.status(), "1"), Mark(btn, "2"), Mark(item, "3")],
+           title="Creating a Purchase Return",
+           caption="The receipt is \\badge{1} \\textbf{Completed}. To send the rejected 50 back: \\badge{2} "
+                   "\\textbf{Create} $\\rightarrow$ \\badge{3} \\textbf{Purchase Return}.")
+    item.click()
+    g.page.wait_for_timeout(1000)
+    chk = g.page.locator(".modal.show .frappe-control[data-fieldname='return_for_rejected_warehouse']").first
+    make = g.button("Make Return Entry")
+    g.shot("pr-return-prompt", [Mark(chk, "1"), Mark(make, "2")], crop=g.page.locator(".modal.show .modal-content").last,
+           title="Return from the rejected warehouse",
+           caption="Keep \\badge{1} \\textbf{Return Qty from Rejected Warehouse} ticked and click \\badge{2} "
+                   "\\textbf{Make Return Entry}.")
+    make.click()
+    g.settle(2500)
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("pr-return-items", [Mark(g.grid_cell("items", 1, "qty"), "1"), Mark(g.grid_cell("items", 1, "warehouse"), "2")],
+           title="The Purchase Return",
+           caption="A Purchase Return is a Purchase Receipt with a \\badge{1} \\textbf{negative} quantity, taken "
+                   "from \\badge{2} the rejected warehouse.")
+    g.save(); g.submit()
+    view_ledger(g, "Stock Ledger", "pr-return-sle", title="Purchase Return: stock ledger",
+                caption="Stock Ledger: the 50 rejected pencils leave the rejected warehouse. Their value is 0, so the "
+                        "return makes no accounting entries.")
+
+    # 2. The money: a Debit Note against the invoice we still owe on.
+    g.goto(f"/app/purchase-invoice/{pi3}")
+    g.top()
+    btn = g.open_group("Create")
+    item = g.group_item("Return / Debit Note")
+    g.shot("pi-create-debit-note", [Mark(btn, "1"), Mark(item, "2")], title="Creating a Debit Note",
+           caption="Open the invoice we still owe 1,000 on: \\textbf{Create} $\\rightarrow$ \\textbf{Return / Debit Note}.")
+    item.click()
+    g.settle(1500)
+    g.set_grid("items", 1, "qty", -50)
+    g.page.keyboard.press("Escape")
+    g.settle()
+    g.set_check("update_outstanding_for_self", False)
+    g.top()
+    g.shot("dn-header", [Mark(g.field("is_return"), "1"), Mark(g.field("return_against"), "2"),
+                         Mark(g.field("update_outstanding_for_self"), "3")],
+           title="Debit Note",
+           caption="A Debit Note is a Purchase Invoice with \\badge{1} \\textbf{Is Return (Debit Note)} ticked and "
+                   "\\badge{2} \\textbf{Return Against} the original invoice. Untick \\badge{3} \\textbf{Update "
+                   "Outstanding for Self}, so the credit reduces what we owe on that invoice.")
+    g.field("items").scroll_into_view_if_needed()
+    g.shot("dn-items", [Mark(g.grid_cell("items", 1, "qty"), "1")], title="Debit Note quantity",
+           caption="Only the 50 rejected pencils: $-50 \\times 5 = -250$. Leave \\textbf{Update Stock} unticked "
+                   "--- the goods already went back with the Purchase Return.")
+    g.save(); g.dismiss_message()
+    g.submit(); g.dismiss_message()
+    view_ledger(g, "Accounting Ledger", "dn-gl", rows=["Creditors", "Stock Received But"],
+                title="Debit Note: ledger entries",
+                caption="The Debit Note clears the 250 left in \\textbf{Stock Received But Not Billed} and lowers "
+                        "\\textbf{Creditors}: we owe the supplier 250 less.")
+
+    g.goto(f"/app/purchase-invoice/{pi3}")
+    g.top()
+    g.field("outstanding_amount").scroll_into_view_if_needed() if g.field("outstanding_amount").count() else None
+    marks = [Mark(g.status(), "1")]
+    if g.field("outstanding_amount").count():
+        marks.append(Mark(g.field("outstanding_amount"), "2"))
+    g.shot("pi3-after-debit-note", marks, title="Invoice after the Debit Note",
+           caption="The original invoice now has only 750 outstanding (1,000 $-$ 250).")
+
+    # 3. The order: close it.
+    g.goto(f"/app/purchase-order/{po2}")
+    g.top()
+    btn = g.open_group("Status")
+    close = g.group_item("Close")
+    g.shot("po2-close", [Mark(g.status(), "1"), Mark(btn, "2"), Mark(close, "3")], title="Closing the Purchase Order",
+           caption="After the return the order is \\badge{1} \\textbf{To Receive} again: 50 pencils never arrived in "
+                   "good condition. We won't receive them, so \\badge{2} \\textbf{Status} $\\rightarrow$ \\badge{3} "
+                   "\\textbf{Close}.")
+    close.click()
+    g.settle(1500)
+
+    gl_for_account(g, "Stock Received But Not Billed - IE")
+    g.shot("gl-srbnb", [], crop=g.report_area(), scroll=False, title="Stock Received But Not Billed is clear",
+           caption="The General Ledger filtered by \\textbf{Stock Received But Not Billed}: every receipt and every "
+                   "invoice has been matched. The balance is zero.")
+
+
 SECTIONS = [s1_supplier, s2_purchase_order, s2b_print, s3_purchase_invoice, s4_payment,
-            s5_purchase_receipt, s5b_chart_of_accounts, s6_partial_and_rejected]
+            s5_purchase_receipt, s5b_chart_of_accounts, s6_partial, s7_payable, s8_return]
 
 if __name__ == "__main__":
     run_chapter(TOPIC, "T03_purchase", START, SECTIONS, sys.argv[1:])
