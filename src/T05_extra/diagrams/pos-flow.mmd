@@ -1,0 +1,7 @@
+flowchart LR
+  OP["POS Opening Entry<br/><i>cash in the drawer</i>"]
+  S1["POS sale"]
+  S2["POS sale"]
+  CL["POS Closing Entry<br/><i>counted cash, difference</i>"]
+  OP --> S1 --> S2 --> CL
+  S1 -.- INV["each sale = one Sales Invoice<br/>Include Payment + Update Stock<br/><i>invoice + payment + delivery</i>"]

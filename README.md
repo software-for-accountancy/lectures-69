@@ -19,12 +19,18 @@
 
 # Purchase Module
 
+- [HTML Slides](./src/T03_purchase/T03.html)
+- [PDF Slides](./src/T03_purchase/T03.pdf)
 - [Guide](erpnext_latex\T03_purchase\T03_purchase.pdf)
 
 # Sales Module
 
+- [HTML Slides](./src/T04_sales/T04.html)
+- [PDF Slides](./src/T04_sales/T04.pdf)
 - [Guide](erpnext_latex\T04_sales\T04_sales.pdf)
 
 # Taxes, Charges, POS and Cost Centers
 
+- [HTML Slides](./src/T05_extra/T05.html)
+- [PDF Slides](./src/T05_extra/T05.pdf)
 - [Guide](erpnext_latex\T05_extra\T05_extra.pdf)

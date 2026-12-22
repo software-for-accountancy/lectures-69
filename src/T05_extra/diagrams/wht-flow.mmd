@@ -1,0 +1,8 @@
+flowchart LR
+  INV["Clean Co. invoice<br/>Cleaning 5,000"]
+  SUP["Clean Co.<br/>receives 4,850"]
+  WHT["WHT Payable<br/>150 (3%)"]
+  GOV["Revenue Department"]
+  INV -->|"pay 97%"| SUP
+  INV -->|"withhold 3%"| WHT
+  WHT -->|"file and pay later"| GOV

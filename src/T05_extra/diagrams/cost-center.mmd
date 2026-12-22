@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph ACC["Account: what the money is for"]
+    direction TB
+    A1["Sales"]
+    A2["Cost of Goods Sold"]
+  end
+  subgraph CC["Cost Center: which part of the business"]
+    direction TB
+    C0["IE CMU (group)"] --> C1["Main"]
+    C0 --> C2["Department 1"]
+  end
+  ROW["Each item row<br/>posts to an account<br/>and a cost center"] --> ACC
+  ROW --> CC

@@ -1,0 +1,4 @@
+flowchart LR
+  SI["Sales Invoice<br/>100 + VAT 7"] -->|"Cr 7<br/><i>we collected it</i>"| VAT["VAT<br/><i>liability</i>"]
+  PI["Purchase Invoice<br/>100 + VAT 7"] -->|"Dr 7<br/><i>we can claim it back</i>"| VAT
+  VAT -->|"balance = collected − paid<br/>monthly VAT return"| GOV["Revenue Department"]
