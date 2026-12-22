@@ -5,7 +5,7 @@ Snapshot names are T<topic>_C<checkpoint>_<name>, e.g.
     T00_C01_fresh                 freshly set-up site
     T03_C01_supplier              topic 03 (Purchase), after section 1
     T03_C08_partial_and_rejected  last checkpoint of topic 03 = start of the next topic
-    T04a_C01_stock                sub-topic 04a (topic given as the string "04a")
+    T04_C01_stock                 topic 04 (Sales)
 
 A chapter script saves one checkpoint per section, so any section can be
 re-run from the checkpoint before it.

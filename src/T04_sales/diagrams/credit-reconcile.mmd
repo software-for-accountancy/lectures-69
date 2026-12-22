@@ -1,0 +1,9 @@
+flowchart LR
+  CN["Credit Note<br/>−100<br/><i>Pen Shop's credit</i>"]
+  NEW["New Sales Invoice<br/>200"]
+  OLD["Older Sales Invoice<br/>600"]
+  PR{{"Payment Reconciliation<br/>tick both"}}
+  CN --> PR
+  NEW --> PR
+  PR -->|"allocate 100"| R["New invoice:<br/>100 left to pay"]
+  OLD -.-|"oldest first if you<br/>don't choose"| PR

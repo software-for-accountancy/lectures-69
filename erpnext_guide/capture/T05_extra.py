@@ -1,9 +1,9 @@
-"""Chapter 04b — Taxes, charges, POS and cost centers. Captures every screenshot used in
-erpnext_latex/T04b_taxes_pos/T04b_taxes_pos.tex.
+"""Chapter 05 — Taxes, charges, POS and cost centers. Captures every screenshot used in
+erpnext_latex/T05_extra/T05_extra.tex.
 
-    uv run erpnext_guide/capture/T04b_taxes_pos.py              # restore START, capture, checkpoint T04b_C01..
-    uv run erpnext_guide/capture/T04b_taxes_pos.py --from 5     # restore T04b_C04_*, run sections 5..end
-    uv run erpnext_guide/capture/T04b_taxes_pos.py --no-restore # capture on the current site state, save nothing
+    uv run erpnext_guide/capture/T05_extra.py              # restore START, capture, checkpoint T05_C01..
+    uv run erpnext_guide/capture/T05_extra.py --from 5     # restore T05_C04_*, run sections 5..end
+    uv run erpnext_guide/capture/T05_extra.py --no-restore # capture on the current site state, save nothing
 """
 
 from __future__ import annotations
@@ -18,8 +18,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from erpguide import BASE_URL, USER, Guide, Mark, run_chapter, view_ledger  # noqa: E402
 
-TOPIC = "04b"
-START = "T04a_C08_return"  # last checkpoint of Chapter 04a
+TOPIC = 5
+START = "T04_C08_return"  # last checkpoint of Chapter 04
 
 CUSTOMER = "Pen Shop"
 SUPPLIER = "Pen Factory"
@@ -732,4 +732,4 @@ SECTIONS = [s1_vat_sales, s2_vat_included, s3_tax_template, s4_vat_purchase, s5_
             s6_shipping, s7_pos, s8_cost_center, s9_period_closing]
 
 if __name__ == "__main__":
-    run_chapter(TOPIC, "T04b_taxes_pos", START, SECTIONS, sys.argv[1:])
+    run_chapter(TOPIC, "T05_extra", START, SECTIONS, sys.argv[1:])

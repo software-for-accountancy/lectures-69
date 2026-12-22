@@ -64,7 +64,7 @@ Script: `erpnext_guide/capture/T02_accounting.py` (captured on v16.61)
 1. Financial Reports: **Trial Balance**, **Profit and Loss Statement**,
    **Cash Flow**.
 2. Receivables / Payables: **Accounts Receivable**, **Accounts Payable**
-   with ageing columns (empty for now; Chapter 04a fills them).
+   with ageing columns (empty for now; Chapter 04 fills them).
 
 ## 8. Fixing mistakes: cancel, amend, delete
 1. Open the Service entry (2,000) → **Cancel**. It stays in the list as

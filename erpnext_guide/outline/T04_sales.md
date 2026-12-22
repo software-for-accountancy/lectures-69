@@ -1,8 +1,8 @@
-# Chapter 04a — Sales cycle (outline)
+# Chapter 04 — Sales cycle (outline)
 
 Source: `_transciptions/sa69_04_ERPNext - Sales.en.txt` (first ~40% + returns)
-Start snapshot: `T03_C10_return`  →  End snapshot: `T04a_C08_return` (= T04b START)
-Script: `erpnext_guide/capture/T04a_sales.py` (captured on v16.61)
+Start snapshot: `T03_C10_return`  →  End snapshot: `T04_C08_return` (= T05 START)
+Script: `erpnext_guide/capture/T04_sales.py` (captured on v16.61)
 
 Stock at start (from T03): Pen 500 @ ฿10; Pencil 950. Creditors 750 open (Pencil Factory).
 
@@ -91,8 +91,8 @@ Stock at start (from T03): Pen 500 @ ฿10; Pencil 950. Creditors 750 open (Penc
   keeping a credit (Payment Entry type Pay against the credit note).
 
 ## Checkpoints
-`T04a_C01_stock`, `T04a_C02_sales_order`, `T04a_C03_sales_invoice`, `T04a_C04_payment`,
-`T04a_C05_delivery_note`, `T04a_C06_partial`, `T04a_C07_receivable`, `T04a_C08_return`
+`T04_C01_stock`, `T04_C02_sales_order`, `T04_C03_sales_invoice`, `T04_C04_payment`,
+`T04_C05_delivery_note`, `T04_C06_partial`, `T04_C07_receivable`, `T04_C08_return`
 
 ## What v16 actually does (found during capture)
 - **Stock Balance** is a background report: click **Generate New Report**, wait.

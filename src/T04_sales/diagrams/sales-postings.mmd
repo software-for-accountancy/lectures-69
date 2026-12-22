@@ -1,0 +1,21 @@
+flowchart LR
+  subgraph DOCS["Documents"]
+    direction TB
+    SI["Sales Invoice"]
+    PE["Payment Entry"]
+    DN["Delivery Note"]
+  end
+  subgraph ACC["Accounts"]
+    direction TB
+    DEB["Debtors<br/><i>asset</i>"]
+    SALES["Sales<br/><i>income</i>"]
+    CASH["Cash<br/><i>asset</i>"]
+    COGS["Cost of Goods Sold<br/><i>expense</i>"]
+    STOCK["Stock In Hand<br/><i>asset</i>"]
+  end
+  SI -->|Dr| DEB
+  SI -.->|Cr| SALES
+  PE -->|Dr| CASH
+  PE -.->|Cr| DEB
+  DN -->|Dr| COGS
+  DN -.->|Cr| STOCK

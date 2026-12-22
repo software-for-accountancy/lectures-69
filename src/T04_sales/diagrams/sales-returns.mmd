@@ -1,0 +1,3 @@
+flowchart LR
+  DN["Delivery Note"] -->|"Create → Sales Return"| RET["Sales Return<br/><i>goods come back</i><br/>Dr Stock / Cr COGS"]
+  SI["Sales Invoice"] -->|"Create → Return / Credit Note"| CN["Credit Note<br/><i>customer gets credit</i><br/>Dr Sales / Cr Debtors"]

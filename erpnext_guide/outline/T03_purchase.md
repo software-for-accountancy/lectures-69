@@ -1,7 +1,7 @@
 # Chapter 03 — Purchase (outline)
 
 Source: `_transciptions/sa69_03_ERPNext - Purchase.en.txt`
-Start snapshot: `T02_C08_cancel_amend_delete`  →  End snapshot: `T03_C10_return` (= T04a START)
+Start snapshot: `T02_C08_cancel_amend_delete`  →  End snapshot: `T03_C10_return` (= T04 START)
 
 The transcript opens with cancel / amend / delete of a Journal Entry and the
 "delete linked transactions" setting. That belongs to Chapter 02 (Accounting)
@@ -52,7 +52,7 @@ and is left out here.
 4. Chart of Accounts: SRBNB cleared, Stock Assets up 5,000.
 5. Recap diagram: how value moves Cash → Creditors, SRBNB → Stock.
 
-## 6. When it isn't all at once (mirrors T04a §7)
+## 6. When it isn't all at once (mirrors T04 §7)
 1. New supplier Pencil Factory from the link field; PO 800 × 5 → submit.
 2. **Update Items** on the submitted PO: 800 → 1,000.
 3. Two supplier invoices: 600 (3,000) paid in full; 400 (2,000) pre-filled.
@@ -61,10 +61,10 @@ and is left out here.
    **Bill for rejected quantity in Purchase Invoice** (default on; otherwise the
    receipt stays Partly Billed forever), then 50 accepted / 50 rejected.
 
-## 7. Who do we still owe? (mirrors T04a §8)
+## 7. Who do we still owe? (mirrors T04 §8)
 - Purchase Invoice list; **Accounts Payable** shows the 1,000 open with ageing.
 
-## 8. Returns and debit notes (mirrors T04a §9)
+## 8. Returns and debit notes (mirrors T04 §9)
 1. Receipt → Create → **Purchase Return** → prompt "Return Qty from Rejected
    Warehouse" → −50 from the rejected warehouse (value 0, no GL).
 2. Second invoice → Create → **Return / Debit Note**, −50, untick
@@ -73,7 +73,7 @@ and is left out here.
    - Warnbox: a Debit Note made from the *return receipt* credits Cost of Goods
      Sold (zero-valued rejected goods) and leaves 250 stuck in SRBNB.
    - Notebox: three settlements — reduce unpaid invoice (here), refund
-     (Payment type Receive), credit for next order (Payment Reconciliation, T04a).
+     (Payment type Receive), credit for next order (Payment Reconciliation, T04).
 3. PO back to To Receive → Status → **Close**. General Ledger on SRBNB = 0.
 
 ## Checkpoints

@@ -1,8 +1,8 @@
-# Chapter 04b — Taxes, charges, POS and cost centers (outline)
+# Chapter 05 — Taxes, charges, POS and cost centers (outline)
 
 Source: `_transciptions/sa69_04_ERPNext - Sales.en.txt` (second half)
-Start snapshot: `T04a_C08_return`  →  End snapshot: `T04b_C09_period_closing` (= T05 START)
-Script: `erpnext_guide/capture/T04b_taxes_pos.py` (captured on v16.61)
+Start snapshot: `T04_C08_return`  →  End snapshot: `T05_C09_period_closing` (= T06 START)
+Script: `erpnext_guide/capture/T05_extra.py` (captured on v16.61)
 
 Everything here is stock ERPNext (no localisation app).
 
@@ -147,9 +147,9 @@ localisation apps fill the gaps. Ask students what exists for their country.
 - Create Department 2, run a sale through it, compare the two in P&L.
 
 ## Checkpoints
-`T04b_C01_vat_sales`, `T04b_C02_vat_included`, `T04b_C03_tax_template`, `T04b_C04_vat_purchase`,
-`T04b_C05_withholding`, `T04b_C06_shipping`, `T04b_C07_pos`, `T04b_C08_cost_center`,
-`T04b_C09_period_closing`
+`T05_C01_vat_sales`, `T05_C02_vat_included`, `T05_C03_tax_template`, `T05_C04_vat_purchase`,
+`T05_C05_withholding`, `T05_C06_shipping`, `T05_C07_pos`, `T05_C08_cost_center`,
+`T05_C09_period_closing`
 
 ## What v16 actually does (found during capture)
 - Tax Withholding Category needs a record **Name** besides Category Name; rates and

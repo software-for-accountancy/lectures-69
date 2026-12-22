@@ -1,0 +1,11 @@
+flowchart LR
+  SO["Sales Order<br/><i>agreement only</i>"]
+  subgraph FIN["financial path"]
+    direction LR
+    SI["Sales Invoice<br/><i>customer owes us</i>"] --> PE["Payment Entry<br/><i>customer pays</i>"]
+  end
+  subgraph GOODS["goods path"]
+    DN["Delivery Note<br/><i>goods leave</i>"]
+  end
+  SO --> SI
+  SO --> DN

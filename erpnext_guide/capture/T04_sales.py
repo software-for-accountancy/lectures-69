@@ -1,9 +1,9 @@
-"""Chapter 04a — The sales cycle. Captures every screenshot used in
-erpnext_latex/T04a_sales/T04a_sales.tex.
+"""Chapter 04 — The sales cycle. Captures every screenshot used in
+erpnext_latex/T04_sales/T04_sales.tex.
 
-    uv run erpnext_guide/capture/T04a_sales.py              # restore START, capture, checkpoint T04a_C01..
-    uv run erpnext_guide/capture/T04a_sales.py --from 4     # restore T04a_C03_*, run sections 4..end
-    uv run erpnext_guide/capture/T04a_sales.py --no-restore # capture on the current site state, save nothing
+    uv run erpnext_guide/capture/T04_sales.py              # restore START, capture, checkpoint T04_C01..
+    uv run erpnext_guide/capture/T04_sales.py --from 4     # restore T04_C03_*, run sections 4..end
+    uv run erpnext_guide/capture/T04_sales.py --no-restore # capture on the current site state, save nothing
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from erpguide import BASE_URL, Guide, Mark, run_chapter, view_ledger  # noqa: E402
 
-TOPIC = "04a"
+TOPIC = 4
 START = "T03_C10_return"  # last checkpoint of Chapter 03
 
 CUSTOMER = "Pen Shop"
@@ -496,4 +496,4 @@ SECTIONS = [s1_stock, s2_sales_order, s3_sales_invoice, s4_payment, s5_delivery_
             s6_partial, s7_receivable, s8_return]
 
 if __name__ == "__main__":
-    run_chapter(TOPIC, "T04a_sales", START, SECTIONS, sys.argv[1:])
+    run_chapter(TOPIC, "T04_sales", START, SECTIONS, sys.argv[1:])

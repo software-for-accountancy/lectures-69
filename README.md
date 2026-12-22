@@ -23,5 +23,8 @@
 
 # Sales Module
 
-- [Guide Part 1](erpnext_latex\T04a_sales\T04a_sales.pdf)
-- [Guide Part 2](erpnext_latex\T04b_taxes_pos\T04b_taxes_pos.pdf)
+- [Guide](erpnext_latex\T04_sales\T04_sales.pdf)
+
+# Taxes, Charges, POS and Cost Centers
+
+- [Guide](erpnext_latex\T05_extra\T05_extra.pdf)
