@@ -118,7 +118,7 @@ def restore(name: str) -> None:
         d = SITE_DIR / sub
         shutil.rmtree(d, ignore_errors=True)
         d.mkdir(parents=True)
-    for pattern in ("*-files.tgz", "*-private-files.tgz"):
+    for pattern in ("*-files.tgz", "*-files.tar", "*-private-files.tgz", "*-private-files.tar"):
         for tgz in glob.glob(str(src / pattern)):
             with tarfile.open(tgz) as tf:
                 tf.extractall(BENCH / "sites", filter="data")
