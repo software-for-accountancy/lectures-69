@@ -1,0 +1,7 @@
+flowchart LR
+  D["Draft"] -->|Submit| TRB["To Receive and Bill"]
+  TRB -->|"invoices done"| TR["To Receive"]
+  TRB -->|"receipts done"| TB["To Bill"]
+  TR -->|"receipts done"| C["Completed"]
+  TB -->|"invoices done"| C
+  TR -.->|"Status → Close"| X["Closed"]

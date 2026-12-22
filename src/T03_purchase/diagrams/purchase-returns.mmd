@@ -1,0 +1,3 @@
+flowchart LR
+  PR["Purchase Receipt"] -->|"Create → Purchase Return"| RET["Purchase Return<br/><i>goods go back</i><br/>Stock Ledger"]
+  PI["Purchase Invoice"] -->|"Create → Return / Debit Note"| DN["Debit Note<br/><i>we owe less</i><br/>Dr Creditors / Cr SRBNB"]

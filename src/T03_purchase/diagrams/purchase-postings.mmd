@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph DOCS["Documents"]
+    direction TB
+    PI["Purchase Invoice"]
+    PE["Payment Entry"]
+    PR["Purchase Receipt"]
+  end
+  subgraph ACC["Accounts"]
+    direction TB
+    SRBNB["Stock Received But Not Billed<br/><i>temporary</i>"]
+    CRED["Creditors<br/><i>liability</i>"]
+    CASH["Cash<br/><i>asset</i>"]
+    STOCK["Stock In Hand<br/><i>asset</i>"]
+  end
+  PI -->|Dr| SRBNB
+  PI -.->|Cr| CRED
+  PE -->|Dr| CRED
+  PE -.->|Cr| CASH
+  PR -->|Dr| STOCK
+  PR -.->|Cr| SRBNB

@@ -1,0 +1,11 @@
+flowchart LR
+  PO["Purchase Order<br/><i>agreement only</i>"]
+  subgraph FIN["financial path"]
+    direction LR
+    PI["Purchase Invoice<br/><i>we owe money</i>"] --> PE["Payment Entry<br/><i>we pay</i>"]
+  end
+  subgraph GOODS["goods path"]
+    PR["Purchase Receipt<br/><i>goods arrive</i>"]
+  end
+  PO --> PI
+  PO --> PR
